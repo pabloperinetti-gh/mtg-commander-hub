@@ -1,0 +1,220 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="color-scheme" content="light dark"/>
+<script>try{const s=localStorage.getItem("mtg-studio-color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
+<title>Budget — Giada, Font of Hope</title>
+<style>:root{color-scheme:light dark;--bg:light-dark(#f8fafc,#0b1120);--card:light-dark(#fff,#111827);--fg:light-dark(#0f172a,#f1f5f9);--muted:light-dark(#475569,#94a3b8);--b:light-dark(#e2e8f0,#1f2937);--acc:light-dark(#2563eb,#60a5fa)}
+:root:has(>head>meta[name="color-scheme"][content="dark"]){color-scheme:dark} :root:has(>head>meta[name="color-scheme"][content="light"]){color-scheme:light}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 18px 48px} a{color:var(--acc)} .top,.cta-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;border:1px solid var(--b);text-decoration:none;color:var(--fg);background:var(--card);font-size:13px;font-weight:700;cursor:pointer}
+.btn.active,.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+blockquote{margin:14px 0;padding:12px 16px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card));border-radius:8px}
+.tw{overflow-x:auto;margin:12px 0} table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card)} th,td{padding:7px 9px;border:1px solid var(--b);text-align:left} th{background:color-mix(in srgb,var(--b) 45%,transparent)}
+code{background:color-mix(in srgb,var(--b) 45%,transparent);padding:1px 5px;border-radius:4px;font-size:12.5px} pre{background:var(--card);border:1px solid var(--b);padding:12px;border-radius:10px;overflow-x:auto}
+#hc{position:fixed;display:none;z-index:999;pointer-events:none;background:var(--card);border:1px solid var(--b);border-radius:12px;padding:6px;box-shadow:0 12px 28px rgba(0,0,0,.35)} #hc img{width:240px;height:auto;border-radius:8px;display:block}
+#toast{position:fixed;bottom:18px;right:18px;background:#0f172a;color:#f8fafc;padding:10px 14px;border-radius:10px;font-size:13px;display:none;z-index:999}</style>
+</head><body><div class="wrap"><div class="top"><a class="btn" href="../../index.html">← Deck Hub</a><a class="btn" href="index.html">Studio Dashboard</a><a class="btn" href="report.html">Reporte 3 Capas</a><a class="btn" href="diff.html">Diff Budget</a><a class="btn" href="unlimited.html">Lista Unlimited</a><a class="btn active" href="budget.html">Lista Budget</a><a class="btn" href="summary.html">Resumen</a><button type="button" class="btn" id="btn-theme" style="margin-left:auto;cursor:pointer;">Tema</button></div><div class="cta-bar">
+          <button type="button" class="btn pri" id="btn-cp-mox">Copiar para Moxfield</button>
+          <button type="button" class="btn" id="btn-cp-print">Copiar para MTGPrint (Proxies)</button>
+          <button type="button" class="btn" id="btn-dl-list" data-fn="giada-font-of-hope-budget.txt">Descargar .txt</button>
+          <a class="btn" href="https://www.moxfield.com/decks/new" target="_blank" rel="noopener">Abrir Moxfield ↗</a>
+          <a class="btn" href="https://mtgprint.net/" target="_blank" rel="noopener">Abrir MTGPrint ↗</a>
+        </div><h1>Giada, Font of Hope — Track Budget</h1>
+<ul>
+<li><strong>Cartas:</strong> 100 | <strong>Tierras:</strong> 35 frontales + 3 MDFCs = <strong>38 efectivas</strong> | <strong>Precio estimado (paper cheapest):</strong> $469.79</li>
+<li><strong>Estado:</strong> <code>PASS</code> | <strong>Score:</strong> <strong>87/100</strong> | <strong>WinT7:</strong> 67.3% (c/Prot 58.6%) | <strong>Resiliencia 4v4:</strong> 89.9% | <strong>Cast en curva:</strong> 94.6%</li>
+<li><strong>Forge 360° 4v4 (Reglas Completas):</strong> <strong>18.75%</strong> (3/16 vs 25% mesa | CI95 [6.6, 43.0]% | Cobertura <code>360_CR_FULL</code>)</li>
+</ul>
+<h2>Commander (1)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/141/giada-font-of-hope" target="_blank" rel="noopener">Giada, Font of Hope</a></td><td>2</td><td>$0.52</td></tr>
+</tbody></table></div>
+<h2>Creatures (34)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/136/angel-of-finality" target="_blank" rel="noopener">Angel of Finality</a></td><td>4</td><td>$0.20</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/c19/61/angel-of-sanctions" target="_blank" rel="noopener">Angel of Sanctions</a></td><td>5</td><td>$0.25</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/706/angel-of-vitality" target="_blank" rel="noopener">Angel of Vitality</a></td><td>3</td><td>$0.20</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/ncc/12/angelic-sleuth" target="_blank" rel="noopener">Angelic Sleuth</a></td><td>3</td><td>$0.28</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/2xm/5/archangel-of-thune" target="_blank" rel="noopener">Archangel of Thune</a></td><td>5</td><td>$21.99</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/otj/2/archangel-of-tithes" target="_blank" rel="noopener">Archangel of Tithes</a></td><td>4</td><td>$2.55</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/clb/4/archivist-of-oghma" target="_blank" rel="noopener">Archivist of Oghma</a></td><td>2</td><td>$6.06</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mkm/4/aurelias-vindicator" target="_blank" rel="noopener">Aurelia&#x27;s Vindicator</a></td><td>4</td><td>$0.33</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/cmm/14/avacyn-angel-of-hope" target="_blank" rel="noopener">Avacyn, Angel of Hope</a></td><td>8</td><td>$44.67</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/clb/9/battle-angels-of-tyr" target="_blank" rel="noopener">Battle Angels of Tyr</a></td><td>4</td><td>$21.71</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/m20/8/bishop-of-wings" target="_blank" rel="noopener">Bishop of Wings</a></td><td>2</td><td>$0.99</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/inr/14/bruna-the-fading-light" target="_blank" rel="noopener">Bruna, the Fading Light</a></td><td>7</td><td>$4.75</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/znc/16/emeria-shepherd" target="_blank" rel="noopener">Emeria Shepherd</a></td><td>7</td><td>$0.60</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/733/exemplar-of-light" target="_blank" rel="noopener">Exemplar of Light</a></td><td>4</td><td>$1.08</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/soc/145/firemane-commando" target="_blank" rel="noopener">Firemane Commando</a></td><td>4</td><td>$0.62</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/inr/24/gisela-the-broken-blade" target="_blank" rel="noopener">Gisela, the Broken Blade</a></td><td>4</td><td>$24.64</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/j25/207/herald-of-war" target="_blank" rel="noopener">Herald of War</a></td><td>5</td><td>$0.84</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/736/inspiring-overseer" target="_blank" rel="noopener">Inspiring Overseer</a></td><td>3</td><td>$0.19</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/jmp/119/linvala-keeper-of-silence" target="_blank" rel="noopener">Linvala, Keeper of Silence</a></td><td>4</td><td>$24.28</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/738/lyra-dawnbringer" target="_blank" rel="noopener">Lyra Dawnbringer</a></td><td>5</td><td>$0.69</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fra/201/lyra-archangel-of-dawn" target="_blank" rel="noopener">Lyra, Archangel of Dawn</a></td><td>3</td><td>$1.23</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/clb/702/mother-of-runes" target="_blank" rel="noopener">Mother of Runes</a></td><td>1</td><td>$7.00</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/5/ob-nixilis-the-ascended" target="_blank" rel="noopener">Ob Nixilis, the Ascended</a></td><td>7</td><td>$0.80</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lci/32/resplendent-angel" target="_blank" rel="noopener">Resplendent Angel</a></td><td>3</td><td>$8.99</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/j25/246/righteous-valkyrie" target="_blank" rel="noopener">Righteous Valkyrie</a></td><td>3</td><td>$1.99</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/cmm/54/sephara-skys-blade" target="_blank" rel="noopener">Sephara, Sky&#x27;s Blade</a></td><td>7</td><td>$1.08</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/soc/169/serra-paragon" target="_blank" rel="noopener">Serra Paragon</a></td><td>4</td><td>$0.80</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/32/serras-emissary" target="_blank" rel="noopener">Serra&#x27;s Emissary</a></td><td>7</td><td>$0.55</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh2/32/solitude" target="_blank" rel="noopener">Solitude</a></td><td>5</td><td>$34.30</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/eoe/37/starfield-shepherd" target="_blank" rel="noopener">Starfield Shepherd</a></td><td>5</td><td>$0.45</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/khm/380/starnheim-aspirant" target="_blank" rel="noopener">Starnheim Aspirant</a></td><td>3</td><td>$2.27</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/j25/275/valkyrie-harbinger" target="_blank" rel="noopener">Valkyrie Harbinger</a></td><td>6</td><td>$4.48</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow" target="_blank" rel="noopener">Witch Enchanter</a> <code>[MDFC Land]</code></td><td>4</td><td>$3.92</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/149/youthful-valkyrie" target="_blank" rel="noopener">Youthful Valkyrie</a></td><td>2</td><td>$0.14</td></tr>
+</tbody></table></div>
+<h2>Instants (15)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lcc/125/akromas-will" target="_blank" rel="noopener">Akroma&#x27;s Will</a></td><td>4</td><td>$17.24</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/125/clever-concealment" target="_blank" rel="noopener">Clever Concealment</a></td><td>4</td><td>$5.24</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/128/destroy-evil" target="_blank" rel="noopener">Destroy Evil</a></td><td>2</td><td>$0.16</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/otj/11/final-showdown" target="_blank" rel="noopener">Final Showdown</a></td><td>1</td><td>$4.02</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/26/flare-of-fortitude" target="_blank" rel="noopener">Flare of Fortitude</a></td><td>4</td><td>$3.04</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/25/flawless-maneuver" target="_blank" rel="noopener">Flawless Maneuver</a></td><td>3</td><td>$9.85</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lcc/128/generous-gift" target="_blank" rel="noopener">Generous Gift</a></td><td>3</td><td>$1.11</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/khm/16/invoke-the-divine" target="_blank" rel="noopener">Invoke the Divine</a></td><td>3</td><td>$0.15</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/30/path-to-exile" target="_blank" rel="noopener">Path to Exile</a></td><td>1</td><td>$1.09</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/238/razorgrass-ambush-razorgrass-field" target="_blank" rel="noopener">Razorgrass Ambush</a> <code>[MDFC Land]</code></td><td>2</td><td>$0.33</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fin/30/restoration-magic" target="_blank" rel="noopener">Restoration Magic</a></td><td>1</td><td>$2.23</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/35/stroke-of-midnight" target="_blank" rel="noopener">Stroke of Midnight</a></td><td>3</td><td>$0.32</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/37/swords-to-plowshares" target="_blank" rel="noopener">Swords to Plowshares</a></td><td>1</td><td>$1.40</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/45/thraben-charm" target="_blank" rel="noopener">Thraben Charm</a></td><td>2</td><td>$0.27</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/145/valorous-stance" target="_blank" rel="noopener">Valorous Stance</a></td><td>2</td><td>$0.11</td></tr>
+</tbody></table></div>
+<h2>Sorceries (2)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/znr/12/emerias-call-emeria-shattered-skyclave" target="_blank" rel="noopener">Emeria&#x27;s Call</a> <code>[MDFC Land]</code></td><td>7</td><td>$4.12</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/dsk/32/split-up" target="_blank" rel="noopener">Split Up</a></td><td>3</td><td>$1.26</td></tr>
+</tbody></table></div>
+<h2>Artifacts (7)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/20/arcane-signet" target="_blank" rel="noopener">Arcane Signet</a></td><td>2</td><td>$0.39</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/soc/136/archaeomancers-map" target="_blank" rel="noopener">Archaeomancer&#x27;s Map</a></td><td>3</td><td>$1.30</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lcc/304/heralds-horn" target="_blank" rel="noopener">Herald&#x27;s Horn</a></td><td>3</td><td>$2.62</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/294/pearl-medallion" target="_blank" rel="noopener">Pearl Medallion</a></td><td>2</td><td>$10.46</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/frc/21/sol-ring" target="_blank" rel="noopener">Sol Ring</a></td><td>1</td><td>$1.42</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/297/urzas-incubator" target="_blank" rel="noopener">Urza&#x27;s Incubator</a></td><td>3</td><td>$21.60</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/plst/M3C-315/wayfarers-bauble" target="_blank" rel="noopener">Wayfarer&#x27;s Bauble</a></td><td>1</td><td>$0.26</td></tr>
+</tbody></table></div>
+<h2>Enchantments (6)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/fdn/137/authority-of-the-consuls" target="_blank" rel="noopener">Authority of the Consuls</a></td><td>1</td><td>$5.46</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/cmr/16/court-of-grace" target="_blank" rel="noopener">Court of Grace</a></td><td>4</td><td>$1.14</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/hoc/162/dawn-of-a-new-age" target="_blank" rel="noopener">Dawn of a New Age</a></td><td>2</td><td>$2.71</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/132/folk-hero" target="_blank" rel="noopener">Folk Hero</a></td><td>2</td><td>$1.50</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/a25/23/luminarch-ascension" target="_blank" rel="noopener">Luminarch Ascension</a></td><td>2</td><td>$14.60</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mkc/15/trouble-in-pairs" target="_blank" rel="noopener">Trouble in Pairs</a></td><td>4</td><td>$22.16</td></tr>
+</tbody></table></div>
+<h2>Lands (35)</h2>
+<div class='tw'><table><thead><tr><th>Qty</th><th>Carta (Scryfall)</th><th>MV</th><th>USD</th></tr></thead><tbody>
+<tr><td>1</td><td><a href="https://scryfall.com/card/tla/263/abandoned-air-temple" target="_blank" rel="noopener">Abandoned Air Temple</a></td><td>0</td><td>$7.44</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lcc/319/arch-of-orazca" target="_blank" rel="noopener">Arch of Orazca</a></td><td>0</td><td>$0.30</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/lci/269/cavern-of-souls" target="_blank" rel="noopener">Cavern of Souls</a></td><td>0</td><td>$47.82</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/neo/268/eiganjo-seat-of-the-empire" target="_blank" rel="noopener">Eiganjo, Seat of the Empire</a></td><td>0</td><td>$6.55</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/ltr/256/minas-tirith" target="_blank" rel="noopener">Minas Tirith</a></td><td>0</td><td>$5.97</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/mh3/222/monumental-henge" target="_blank" rel="noopener">Monumental Henge</a></td><td>0</td><td>$0.68</td></tr>
+<tr><td>25</td><td><a href="https://scryfall.com/card/mdd/292/plains" target="_blank" rel="noopener">Plains</a></td><td>0</td><td>$0.07</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/255/plaza-of-heroes" target="_blank" rel="noopener">Plaza of Heroes</a></td><td>0</td><td>$5.04</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/msc/263/scavenger-grounds" target="_blank" rel="noopener">Scavenger Grounds</a></td><td>0</td><td>$0.27</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/blb/260/three-tree-city" target="_blank" rel="noopener">Three Tree City</a></td><td>0</td><td>$29.70</td></tr>
+<tr><td>1</td><td><a href="https://scryfall.com/card/soc/422/war-room" target="_blank" rel="noopener">War Room</a></td><td>0</td><td>$1.27</td></tr>
+</tbody></table></div>
+<h2>Bloque Limpio para Moxfield (Copiar y Pegar)</h2>
+<pre><code>
+1 Giada, Font of Hope
+1 Abandoned Air Temple
+1 Akroma&#x27;s Will
+1 Angel of Finality
+1 Angel of Sanctions
+1 Angel of Vitality
+1 Angelic Sleuth
+1 Arcane Signet
+1 Arch of Orazca
+1 Archaeomancer&#x27;s Map
+1 Archangel of Thune
+1 Archangel of Tithes
+1 Archivist of Oghma
+1 Aurelia&#x27;s Vindicator
+1 Authority of the Consuls
+1 Avacyn, Angel of Hope
+1 Battle Angels of Tyr
+1 Bishop of Wings
+1 Bruna, the Fading Light
+1 Cavern of Souls
+1 Clever Concealment
+1 Court of Grace
+1 Dawn of a New Age
+1 Destroy Evil
+1 Eiganjo, Seat of the Empire
+1 Emeria Shepherd
+1 Emeria&#x27;s Call
+1 Exemplar of Light
+1 Final Showdown
+1 Firemane Commando
+1 Flare of Fortitude
+1 Flawless Maneuver
+1 Folk Hero
+1 Generous Gift
+1 Gisela, the Broken Blade
+1 Herald of War
+1 Herald&#x27;s Horn
+1 Inspiring Overseer
+1 Invoke the Divine
+1 Linvala, Keeper of Silence
+1 Luminarch Ascension
+1 Lyra Dawnbringer
+1 Lyra, Archangel of Dawn
+1 Minas Tirith
+1 Monumental Henge
+1 Mother of Runes
+1 Ob Nixilis, the Ascended
+1 Path to Exile
+1 Pearl Medallion
+25 Plains
+1 Plaza of Heroes
+1 Razorgrass Ambush
+1 Resplendent Angel
+1 Restoration Magic
+1 Righteous Valkyrie
+1 Scavenger Grounds
+1 Sephara, Sky&#x27;s Blade
+1 Serra Paragon
+1 Serra&#x27;s Emissary
+1 Sol Ring
+1 Solitude
+1 Split Up
+1 Starfield Shepherd
+1 Starnheim Aspirant
+1 Stroke of Midnight
+1 Swords to Plowshares
+1 Thraben Charm
+1 Three Tree City
+1 Trouble in Pairs
+1 Urza&#x27;s Incubator
+1 Valkyrie Harbinger
+1 Valorous Stance
+1 War Room
+1 Wayfarer&#x27;s Bauble
+1 Witch Enchanter
+1 Youthful Valkyrie
+</code></pre></div><div id="hc"><img alt=""/></div><div id="toast"></div>
+<script>
+const COPY_TXT = "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angel of Finality\n1 Angel of Sanctions\n1 Angel of Vitality\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Aurelia's Vindicator\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Destroy Evil\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Herald of War\n1 Herald's Horn\n1 Inspiring Overseer\n1 Invoke the Divine\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n25 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 Valorous Stance\n1 War Room\n1 Wayfarer's Bauble\n1 Witch Enchanter\n1 Youthful Valkyrie";
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200);}
+function cpSafe(txt,msg){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(()=>toast(msg)).catch(()=>{});}
+document.getElementById('btn-theme').onclick=()=>{const m=document.querySelector('meta[name="color-scheme"]');const nxt=(m.content==='dark'||(!m.content&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark';m.content=nxt;try{localStorage.setItem('mtg-studio-color-scheme',nxt);}catch{}};
+if(COPY_TXT){
+  document.getElementById('btn-cp-mox').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para Moxfield');
+  document.getElementById('btn-cp-print').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para MTGPrint (pegala en mtgprint.net)');
+  document.getElementById('btn-dl-list').onclick=(e)=>{const b=new Blob([COPY_TXT],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=e.target.dataset.fn||'deck.txt';a.click();};
+}
+const hc=document.getElementById('hc'), hcImg=hc.querySelector('img');
+document.querySelectorAll('a[href*="scryfall.com"]').forEach(a=>{
+  const nm=(a.textContent||'').trim(); if(!nm||nm.length>65)return;
+  const imgUrl='https://api.scryfall.com/cards/named?format=image&version=normal&exact='+encodeURIComponent(nm);
+  a.addEventListener('mouseenter',e=>{hcImg.src=imgUrl;hc.style.display='block';hc.style.left=Math.min(innerWidth-260,e.clientX+16)+'px';hc.style.top=Math.max(12,Math.min(innerHeight-360,e.clientY-40))+'px';});
+  a.addEventListener('mouseleave',()=>hc.style.display='none');
+});
+</script></body></html>

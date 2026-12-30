@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="color-scheme" content="light dark" />
+<title>MTG Commander Architect — Deck Hub (Bracket 3 Clash)</title>
+<style>
+  :root {
+    --bg: light-dark(#f8fafc, #0b1120);
+    --card: light-dark(#ffffff, #111827);
+    --fg: light-dark(#0f172a, #f1f5f9);
+    --muted: light-dark(#475569, #94a3b8);
+    --border: light-dark(#e2e8f0, #1f2937);
+    --acc: light-dark(#2563eb, #60a5fa);
+    --ok: light-dark(#15803d, #4ade80);
+    --err: light-dark(#dc2626, #f87171);
+    --warn: light-dark(#b45309, #fbbf24);
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.45; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 48px; }
+  header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:20px; }
+  h1 { margin:0; font-size: 24px; letter-spacing: -0.02em; }
+  .sub { color:var(--muted); font-size:13px; margin-top:4px; }
+  .bar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; align-items:center; }
+  input[type=search], select { padding:9px 12px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--fg); font-size:13.5px; }
+  input[type=search] { flex:1; min-width:220px; }
+  .cf-bar { display:flex; gap:6px; flex-wrap:wrap; }
+  .cf-btn { padding:5px 10px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--fg); font-size:12px; font-weight:700; cursor:pointer; }
+  .cf-btn.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; display:flex; flex-direction:column; gap:12px; transition: transform .12s ease, border-color .12s ease; }
+  .card:hover { transform: translateY(-2px); border-color: var(--acc); }
+  .chd { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+  .cname { font-size:17px; font-weight:800; }
+  .pill { display:inline-flex; align-items:center; padding:2px 8px; border-radius:999px; font-size:11.5px; font-weight:700; border:1px solid var(--border); }
+  .p-ok { color:var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+  .p-err { color:var(--err); border-color: color-mix(in srgb, var(--err) 40%, transparent); }
+  .p-acc { color:var(--acc); border-color: color-mix(in srgb, var(--acc) 40%, transparent); }
+  .kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; }
+  .kpi { background: color-mix(in srgb, var(--border) 35%, transparent); border-radius:10px; padding:8px; text-align:center; }
+  .kv { font-size:15px; font-weight:800; }
+  .kl { font-size:11px; color:var(--muted); }
+  .acts { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:7px 11px; border-radius:9px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--fg); background:transparent; cursor:pointer; }
+  .btn-pri { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .btn:hover { opacity:0.9; }
+  #toast { position:fixed; bottom:18px; right:18px; background:#0f172a; color:#f8fafc; padding:10px 14px; border-radius:10px; font-size:13px; display:none; z-index:99; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>MTG Commander Architect — Deck Hub</h1>
+      <div class="sub">Bracket 3 Clash (0 GC · 0 combos 2c · 0 MLD) · Studio v9.5.0 · Actualizado 2026-12-29 23:29</div>
+    </div>
+    <span class="pill p-acc" id="cnt-pill"></span>
+  </header>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Filtrar por comandante o color (ej. Giada, W, BG)..." />
+    <div class="cf-bar" id="cf-bar">
+      <button type="button" class="cf-btn active" data-c="">Todos</button>
+      <button type="button" class="cf-btn" data-c="W">W</button>
+      <button type="button" class="cf-btn" data-c="U">U</button>
+      <button type="button" class="cf-btn" data-c="B">B</button>
+      <button type="button" class="cf-btn" data-c="R">R</button>
+      <button type="button" class="cf-btn" data-c="G">G</button>
+      <button type="button" class="cf-btn" data-c="Colorless">C</button>
+    </div>
+    <select id="sort-by" aria-label="Ordenar por">
+      <option value="updated">Recientes</option>
+      <option value="score">Score ↓</option>
+      <option value="forge">Forge WR ↓</option>
+      <option value="price">Precio ↑</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+<div id="toast"></div>
+<script>
+const DECKS = [{"slug": "giada-font-of-hope", "commander": "Giada, Font of Hope", "cmd_art": "https://api.scryfall.com/cards/named?format=image&version=art_crop&exact=Giada%2C%20Font%20of%20Hope", "ci": "W", "visibility": "personal", "status": "PASS", "score": 88, "usd_unl": 801.5, "usd_bud": 469.79, "bud_cap": 500, "score_bud": 87, "win_t7": 76.8, "resil": 91.8, "cast_rate": 94.4, "forge_wr": 31.25, "forge_n": 16, "hands": 2500000, "updated": "2026-12-29 23:28", "has_dash": true, "has_rep": true, "has_diff": true, "mox_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Esper Sentinel\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Galadriel's Dismissal\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Gleaming Splendor\n1 Herald of War\n1 Herald's Horn\n1 Land Tax\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Nykthos, Shrine to Nyx\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n24 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Roaming Throne\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Ascendant\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 The Mind Stone\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 War Room\n1 Wayfarer's Bauble\n1 Winds of Abandon\n1 Witch Enchanter\n1 Youthful Valkyrie", "mox_bud_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angel of Finality\n1 Angel of Sanctions\n1 Angel of Vitality\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Aurelia's Vindicator\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Destroy Evil\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Herald of War\n1 Herald's Horn\n1 Inspiring Overseer\n1 Invoke the Divine\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n25 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 Valorous Stance\n1 War Room\n1 Wayfarer's Bauble\n1 Witch Enchanter\n1 Youthful Valkyrie"}];
+const qEl = document.getElementById('q');
+const sortEl = document.getElementById('sort-by');
+const grid = document.getElementById('grid');
+const cntPill = document.getElementById('cnt-pill');
+let activeCol = '';
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function toast(m){ const t=document.getElementById('toast'); t.textContent=m; t.style.display='block'; setTimeout(()=>t.style.display='none', 2400); }
+function copyTextSafe(txt, okMsg){
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(()=>toast(okMsg)).catch(()=>fallbackCopy(txt, okMsg));
+  } else { fallbackCopy(txt, okMsg); }
+}
+function fallbackCopy(txt, okMsg){
+  const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); toast(okMsg); } catch { toast('No se pudo copiar al portapapeles'); }
+  document.body.removeChild(ta);
+}
+function copyMox(slug, isBud){
+  const d = DECKS.find(x => x.slug === slug);
+  const txt = isBud ? d?.mox_bud_txt : d?.mox_txt;
+  if (!txt) return toast('Sin lista disponible');
+  copyTextSafe(txt, 'Lista ' + (isBud ? 'Budget' : 'Unlimited') + ' copiada (' + d.commander + ')');
+}
+document.querySelectorAll('.cf-btn').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.cf-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active'); activeCol = btn.dataset.c || ''; render();
+}));
+function render(){
+  const q = (qEl.value || '').trim().toLowerCase();
+  let list = DECKS.filter(d => {
+    if (activeCol && (activeCol === 'Colorless' ? d.ci !== 'Colorless' && d.ci !== 'C' : !String(d.ci).includes(activeCol))) return false;
+    return !q || d.commander.toLowerCase().includes(q) || d.ci.toLowerCase().includes(q) || d.slug.includes(q);
+  });
+  const sb = sortEl.value;
+  list = [...list].sort((a, b) => {
+    if (sb === 'score') return (b.score||0) - (a.score||0);
+    if (sb === 'forge') return (b.forge_wr??-1) - (a.forge_wr??-1);
+    if (sb === 'price') return (a.usd_bud ?? a.usd_unl ?? 9999) - (b.usd_bud ?? b.usd_unl ?? 9999);
+    return String(b.updated).localeCompare(String(a.updated));
+  });
+  cntPill.textContent = list.length + ' mazos publicados';
+  grid.innerHTML = list.map(d => {
+    const stCls = d.status === 'PASS' ? 'p-ok' : 'p-err';
+    const bCap = d.bud_cap || 500;
+    const kpi3 = d.forge_n > 0 && d.forge_wr != null
+      ? `<div class="kpi"><div class="kv">${d.forge_wr}%</div><div class="kl">Forge (${d.forge_n}g)</div></div>`
+      : `<div class="kpi"><div class="kv">${d.cast_rate}%</div><div class="kl">Cast en Curva</div></div>`;
+    return `<article class="card">
+      ${d.cmd_art ? `<img src="${esc(d.cmd_art)}" alt="" loading="lazy" onerror="this.style.display='none'" style="width:100%;height:126px;object-fit:cover;border-radius:10px;border:1px solid var(--border);"/>` : ''}
+      <div class="chd">
+        <div>
+          <div class="cname">${esc(d.commander)}</div>
+          <div class="sub">CI: ${esc(d.ci)} · Actualizado ${esc(d.updated)}</div>
+        </div>
+        <span class="pill ${stCls}">${esc(d.status)} · ${d.score}/100</span>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><div class="kv">${d.win_t7}%</div><div class="kl">Win / Letal T7</div></div>
+        <div class="kpi"><div class="kv">${d.resil}%</div><div class="kl">Resil. 1v3</div></div>
+        ${kpi3}
+      </div>
+      <div class="sub">
+        Unlimited: <strong>$${Number(d.usd_unl||0).toFixed(2)}</strong>
+        ${d.usd_bud != null ? ` · Budget $${bCap}: <strong>$${Number(d.usd_bud).toFixed(2)}</strong> (${d.score_bud}/100)` : ''}
+        ${d.hands ? ` · ${Number(d.hands).toLocaleString()} manos sim.` : ''}
+      </div>
+      <div class="acts">
+        ${d.has_dash ? `<a class="btn btn-pri" href="decks/${encodeURIComponent(d.slug)}/index.html">Studio Dashboard</a>` : ''}
+        ${d.has_diff ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/diff.html">Diff Budget</a>` : (d.has_dash && d.usd_bud != null ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/index.html#tab-diff">Diff Budget</a>` : '')}
+        ${d.mox_txt ? `<button type="button" class="btn" onclick="copyMox('${esc(d.slug)}', false)">Copiar Unl.</button>` : ''}
+        ${d.mox_bud_txt ? `<button type="button" class="btn" onclick="copyMox('${esc(d.slug)}', true)">Copiar $${bCap}</button>` : ''}
+        ${d.has_rep ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/report.html">Reporte 3 Capas</a>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+}
+qEl.addEventListener('input', render);
+sortEl.addEventListener('change', render);
+render();
+</script>
+</body>
+</html>

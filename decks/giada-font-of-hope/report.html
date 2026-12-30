@@ -1,0 +1,97 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="color-scheme" content="light dark"/>
+<script>try{const s=localStorage.getItem("mtg-studio-color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
+<title>Reporte — Giada, Font of Hope</title>
+<style>:root{color-scheme:light dark;--bg:light-dark(#f8fafc,#0b1120);--card:light-dark(#fff,#111827);--fg:light-dark(#0f172a,#f1f5f9);--muted:light-dark(#475569,#94a3b8);--b:light-dark(#e2e8f0,#1f2937);--acc:light-dark(#2563eb,#60a5fa)}
+:root:has(>head>meta[name="color-scheme"][content="dark"]){color-scheme:dark} :root:has(>head>meta[name="color-scheme"][content="light"]){color-scheme:light}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 18px 48px} a{color:var(--acc)} .top,.cta-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;border:1px solid var(--b);text-decoration:none;color:var(--fg);background:var(--card);font-size:13px;font-weight:700;cursor:pointer}
+.btn.active,.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+blockquote{margin:14px 0;padding:12px 16px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card));border-radius:8px}
+.tw{overflow-x:auto;margin:12px 0} table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card)} th,td{padding:7px 9px;border:1px solid var(--b);text-align:left} th{background:color-mix(in srgb,var(--b) 45%,transparent)}
+code{background:color-mix(in srgb,var(--b) 45%,transparent);padding:1px 5px;border-radius:4px;font-size:12.5px} pre{background:var(--card);border:1px solid var(--b);padding:12px;border-radius:10px;overflow-x:auto}
+#hc{position:fixed;display:none;z-index:999;pointer-events:none;background:var(--card);border:1px solid var(--b);border-radius:12px;padding:6px;box-shadow:0 12px 28px rgba(0,0,0,.35)} #hc img{width:240px;height:auto;border-radius:8px;display:block}
+#toast{position:fixed;bottom:18px;right:18px;background:#0f172a;color:#f8fafc;padding:10px 14px;border-radius:10px;font-size:13px;display:none;z-index:999}</style>
+</head><body><div class="wrap"><div class="top"><a class="btn" href="../../index.html">← Deck Hub</a><a class="btn" href="index.html">Studio Dashboard</a><a class="btn active" href="report.html">Reporte 3 Capas</a><a class="btn" href="diff.html">Diff Budget</a><a class="btn" href="unlimited.html">Lista Unlimited</a><a class="btn" href="budget.html">Lista Budget</a><a class="btn" href="summary.html">Resumen</a><button type="button" class="btn" id="btn-theme" style="margin-left:auto;cursor:pointer;">Tema</button></div><h1>Reporte Ejecutivo 3 Capas — Giada, Font of Hope</h1>
+<h2>Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)</h2>
+<blockquote><strong>¿Unlimited o Budget?</strong> Unlimited rinde <strong>31.25%</strong> vs Budget <strong>18.75%</strong> en Forge 4v4 por <strong>+$331.71</strong> de diferencia (Score 88/100 vs 87/100).</blockquote>
+<ul>
+<li><strong>Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):</strong> <strong><code>PASS</code></strong> — Score <strong>88/100</strong>.</li>
+<li><strong>Ritmo de cierre (Turno 7):</strong> cerrás o dejás mesa letal en <strong>~8 de cada 10 partidas (76.8%)</strong> (con protección en mano: <strong>~6 de cada 10 partidas (61.3%)</strong>; turno letal promedio: <strong>T6.72</strong>).</li>
+<li><strong>Maná y curva:</strong> jugás en curva en <strong>~9 de cada 10 partidas (94.4%)</strong> (retraso medio <strong>0.08 turnos</strong>, <strong>38 tierras efectivas</strong>, <strong>0 taplands</strong>).</li>
+<li><strong>Resiliencia 1v3 (Archenemy):</strong> te recuperás tras focus/wipes en <strong>~9 de cada 10 partidas (91.8%)</strong> (re-cast comandante <strong>94.7%</strong>, sobrevivís wipes <strong>20.5%</strong>).</li>
+<li><strong>Partidas 4v4 reales en MTG Forge:</strong> <strong>31.25% de victorias</strong> (5/16 vs 25% base · ~5.22 rondas/mesa).</li>
+<li><strong>Comparativo 4v4 Unlimited vs Budget:</strong> Unlimited <strong>31.25%</strong> (5/16) vs Budget <strong>18.75%</strong> (3/16) · Δ=-12.5 pp (p=0.6851).</li>
+<li><strong>Experiencia en mesa física:</strong> Fricción <strong>49.5/100</strong> (DFCs=5, Shuffles=4, Contadores=2) | Cartas de alto Salt: <strong>1</strong> | Volatilidad de precio 7d: <strong>±$48.64</strong>.</li>
+<li><strong>Track Budget:</strong> <strong>$469.79</strong> | Score <strong>87/100</strong> | Cierre T7 <strong>67.3%</strong> | Resiliencia <strong>89.9%</strong>.</li>
+<li><strong>Esfuerzo de Cómputo:</strong> <code>AMD Ryzen 5 5600X 6-Core Processor</code> (6C/12T · 31.9 GB) · <strong>2,500,000 manos simuladas</strong> · <strong>32 partidas Forge 4v4</strong> · <strong>435.85 s</strong>.</li>
+</ul>
+<h2>Capa 2 — Plan de Juego 4v4 y Cambios Verificados</h2>
+<h3>Plan de Juego en Mesa (Guía Rápida)</h3>
+<ul>
+<li><strong>Mulligan ideal (London):</strong> priorizá 3+ tierras (o 2 tierras + rampa temprana MV ≤2) y al menos un motor de robo o jugada en T2–T3; evitá manos sin acción temprana (retraso objetivo ≤ <code>0.08</code> turnos).</li>
+<li><strong>Turnos 1–4 (Setup):</strong> desplegá rampa/comandante (<strong>Giada, Font of Hope</strong>) protegiendo el primer motor clave (MVPs de mayor impacto: <strong>Sol Ring, Esper Sentinel, Archaeomancer&#x27;s Map, Battle Angels of Tyr</strong>).</li>
+<li><strong>Turnos 5+ (Cierre y Archenemy 1v3):</strong> guardá protección instantánea o interacción (<code>12</code> respuestas de stack / <code>10</code> spot removal) antes de comprometer la mesa letal; dependencia del comandante: <strong>59.5%</strong>.</li>
+<li><strong>Riesgos a vigilar:</strong> exposición a wipes de artefactos/encantamientos (<strong>16</strong> permanentes) · dependencia de cementerio (<strong>4.6%</strong>) · respuestas a tierras molestas (<strong>2</strong>).</li>
+</ul>
+<h3>Swaps Empíricos Verificados (<code>Out → In</code>)</h3>
+<p><em>Nota: cambios sugeridos y verificados estadísticamente (pendientes de aprobar/aplicar a tu lista).</em></p>
+<div class='tw'><table><thead><tr><th>Estado</th><th>Veredicto</th><th>Sale (OUT)</th><th>Entra (IN)</th><th>Mejora</th><th>Confianza</th><th>Estabilidad</th></tr></thead><tbody>
+<tr><td>Pendiente</td><td><code>CONFIRMED_UPGRADE</code></td><td>Winds of Abandon</td><td>Fateful Absence</td><td>+1.06</td><td>Muy alta (&gt;99%) · ⚠️ colisión bucket</td><td>93.2%</td></tr>
+<tr><td>Pendiente</td><td><code>CONFIRMED_UPGRADE</code></td><td>Winds of Abandon</td><td>Erode</td><td>+1.06</td><td>Muy alta (&gt;99%) · ⚠️ colisión bucket</td><td>92.2%</td></tr>
+<tr><td>Pendiente</td><td><code>CONFIRMED_UPGRADE</code></td><td>Starfield Shepherd</td><td>Inspiring Overseer</td><td>+0.67</td><td>Muy alta (&gt;99%)</td><td>97.2%</td></tr>
+<tr><td>Pendiente</td><td><code>SIDEGRADE</code></td><td>Scavenger Grounds</td><td>Bonders&#x27; Enclave</td><td>+0.00</td><td>Baja / ruido</td><td>0%</td></tr>
+<tr><td>Pendiente</td><td><code>SIDEGRADE</code></td><td>Starfield Shepherd</td><td>Aurelia&#x27;s Vindicator</td><td>-0.31</td><td>Baja / ruido</td><td>0.6%</td></tr>
+<tr><td>Pendiente</td><td><code>REGRESSION</code></td><td>Starfield Shepherd</td><td>Metropolis Reformer</td><td>-0.37</td><td>Alta (&gt;95%)</td><td>1.2%</td></tr>
+<tr><td>Pendiente</td><td><code>REGRESSION</code></td><td>Starfield Shepherd</td><td>Angel of Finality</td><td>-0.59</td><td>Muy alta (&gt;99%)</td><td>0.2%</td></tr>
+<tr><td>Pendiente</td><td><code>REGRESSION</code></td><td>Mother of Runes</td><td>Sunblast Angel</td><td>-1.22</td><td>Muy alta (&gt;99%)</td><td>0%</td></tr>
+</tbody></table></div>
+<details><summary>Ver recibo técnico y desglose por etapa (telemetry.json)</summary>
+<ul>
+<li><strong>Motor:</strong> plugin v<code>9.5.0</code> · MILP <code>525</code> vars (25 ms) · Corpus <code>120 Mox + 130 Arch (908 cartas)</code> · Estado <code>OK</code></li>
+</ul>
+<div class='tw'><table><thead><tr><th>Etapa</th><th>Estado</th><th>Tiempo</th><th>Detalle</th></tr></thead><tbody>
+<tr><td>Pre-flight Sync</td><td><code>SKIPPED</code></td><td>0 s</td><td>-SkipPreflight</td></tr>
+<tr><td>Baseline Validation</td><td><code>OK</code></td><td>12.49 s</td><td>Deep Goldfish + Pressure + Ablation + Spellbook</td></tr>
+<tr><td>Suggest &amp; Verify Swaps</td><td><code>OK</code></td><td>7.22 s</td><td>Deep-SA + Global SVD + CRN + BY-FDR + Dirichlet</td></tr>
+<tr><td>Apply Confirmed Swaps</td><td><code>SKIPPED</code></td><td>0 s</td><td>-SkipApplySwaps</td></tr>
+<tr><td>Final Deep Validation</td><td><code>SKIPPED</code></td><td>0 s</td><td>Reused Stage 2 Deep pass (deck unchanged)</td></tr>
+<tr><td>Budget MILP + Gate</td><td><code>OK</code></td><td>23.34 s</td><td>HiGHS MILP &lt;= $500 + Portfolio-VaR + Bipartite Diff</td></tr>
+<tr><td>Forge 360 A/B Comparison</td><td><code>OK</code></td><td>391.03 s</td><td>Single-pass 16 g/deck (Pod both, Fisher Exact)</td></tr>
+</tbody></table></div>
+</details>
+<h3>Entregables Generados</h3>
+<ul>
+<li>Lista Unlimited con links Scryfall + bloque Moxfield: <a href="unlimited.html">Lista Unlimited</a></li>
+<li>Lista Budget con links Scryfall + bloque Moxfield: <a href="budget.html">Lista Budget $500</a></li>
+<li>Comparativa exacta Out/In: <a href="diff.html">Comparativa Budget</a></li>
+<li>Resumen compacto para chat: <a href="summary.html">Resumen Compacto</a></li>
+</ul>
+<h2>Capa 3 — Anexo Técnico (Colapsable)</h2>
+<details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
+<ul>
+<li><strong>Calibración &amp; Modelos:</strong> pesos=<code>canonical_prior_guarded</code> | VaR95=<code>$48.64</code> (<code>parametric_corr_ewma</code>) | Forge Cobertura=<code>360_CR_FULL</code> Pod=<code>both (A+B)</code> CI95=<code>[14.2, 55.6]</code></li>
+<li><strong>Karsten Delta:</strong> <code>-1.1</code> | <strong>U_max:</strong> <code>7</code> | <strong>Colorless Headroom:</strong> <code>2</code> | <strong>F2F T7:</strong> <code>0%</code></li>
+<li><strong>Grafo de Sinergia:</strong> PPR connected=<code>0.662</code>, Louvain Q=<code>0.1381</code>, Compression=<code>0.56</code>, CES=<code>5.25</code></li>
+<li><strong>Top MVPs (Ablation):</strong> Sol Ring (10.26), Esper Sentinel (8.03), Archaeomancer&#x27;s Map (7.26), Battle Angels of Tyr (6.44), Wayfarer&#x27;s Bauble (5.93), Firemane Commando (5.71)</li>
+<li><strong>Bottom Proactive Watchlist:</strong> Final Showdown (-1.29), Galadriel&#x27;s Dismissal (-0.23), Split Up (-0.18), Urza&#x27;s Incubator (-0.08), Scavenger Grounds (0), War Room (0)</li>
+</ul>
+</details></div><div id="hc"><img alt=""/></div><div id="toast"></div>
+<script>
+const COPY_TXT = null;
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200);}
+function cpSafe(txt,msg){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(()=>toast(msg)).catch(()=>{});}
+document.getElementById('btn-theme').onclick=()=>{const m=document.querySelector('meta[name="color-scheme"]');const nxt=(m.content==='dark'||(!m.content&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark';m.content=nxt;try{localStorage.setItem('mtg-studio-color-scheme',nxt);}catch{}};
+if(COPY_TXT){
+  document.getElementById('btn-cp-mox').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para Moxfield');
+  document.getElementById('btn-cp-print').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para MTGPrint (pegala en mtgprint.net)');
+  document.getElementById('btn-dl-list').onclick=(e)=>{const b=new Blob([COPY_TXT],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=e.target.dataset.fn||'deck.txt';a.click();};
+}
+const hc=document.getElementById('hc'), hcImg=hc.querySelector('img');
+document.querySelectorAll('a[href*="scryfall.com"]').forEach(a=>{
+  const nm=(a.textContent||'').trim(); if(!nm||nm.length>65)return;
+  const imgUrl='https://api.scryfall.com/cards/named?format=image&version=normal&exact='+encodeURIComponent(nm);
+  a.addEventListener('mouseenter',e=>{hcImg.src=imgUrl;hc.style.display='block';hc.style.left=Math.min(innerWidth-260,e.clientX+16)+'px';hc.style.top=Math.max(12,Math.min(innerHeight-360,e.clientY-40))+'px';});
+  a.addEventListener('mouseleave',()=>hc.style.display='none');
+});
+</script></body></html>

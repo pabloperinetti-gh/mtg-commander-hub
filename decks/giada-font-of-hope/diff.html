@@ -1,0 +1,62 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="color-scheme" content="light dark"/>
+<script>try{const s=localStorage.getItem("mtg-studio-color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
+<title>Diff Budget — Giada, Font of Hope</title>
+<style>:root{color-scheme:light dark;--bg:light-dark(#f8fafc,#0b1120);--card:light-dark(#fff,#111827);--fg:light-dark(#0f172a,#f1f5f9);--muted:light-dark(#475569,#94a3b8);--b:light-dark(#e2e8f0,#1f2937);--acc:light-dark(#2563eb,#60a5fa)}
+:root:has(>head>meta[name="color-scheme"][content="dark"]){color-scheme:dark} :root:has(>head>meta[name="color-scheme"][content="light"]){color-scheme:light}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 18px 48px} a{color:var(--acc)} .top,.cta-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;border:1px solid var(--b);text-decoration:none;color:var(--fg);background:var(--card);font-size:13px;font-weight:700;cursor:pointer}
+.btn.active,.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+blockquote{margin:14px 0;padding:12px 16px;border-left:4px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card));border-radius:8px}
+.tw{overflow-x:auto;margin:12px 0} table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card)} th,td{padding:7px 9px;border:1px solid var(--b);text-align:left} th{background:color-mix(in srgb,var(--b) 45%,transparent)}
+code{background:color-mix(in srgb,var(--b) 45%,transparent);padding:1px 5px;border-radius:4px;font-size:12.5px} pre{background:var(--card);border:1px solid var(--b);padding:12px;border-radius:10px;overflow-x:auto}
+#hc{position:fixed;display:none;z-index:999;pointer-events:none;background:var(--card);border:1px solid var(--b);border-radius:12px;padding:6px;box-shadow:0 12px 28px rgba(0,0,0,.35)} #hc img{width:240px;height:auto;border-radius:8px;display:block}
+#toast{position:fixed;bottom:18px;right:18px;background:#0f172a;color:#f8fafc;padding:10px 14px;border-radius:10px;font-size:13px;display:none;z-index:999}</style>
+</head><body><div class="wrap"><div class="top"><a class="btn" href="../../index.html">← Deck Hub</a><a class="btn" href="index.html">Studio Dashboard</a><a class="btn" href="report.html">Reporte 3 Capas</a><a class="btn active" href="diff.html">Diff Budget</a><a class="btn" href="unlimited.html">Lista Unlimited</a><a class="btn" href="budget.html">Lista Budget</a><a class="btn" href="summary.html">Resumen</a><button type="button" class="btn" id="btn-theme" style="margin-left:auto;cursor:pointer;">Tema</button></div><h1>Diferencias de Versiones — Giada, Font of Hope</h1>
+<h2>Unlimited ($801.50) → Budget ($469.79) — Comparador Emparejado por Rol (9 cambios | Δ neto: $-331.71)</h2>
+<h3>Cambios 1-a-1 dentro del mismo rol (3)</h3>
+<div class='tw'><table><thead><tr><th>Rol</th><th>Sale (OUT)</th><th>USD</th><th>Entra (IN)</th><th>USD</th><th>ΔUSD</th><th>ΔMV</th><th>Justificación</th></tr></thead><tbody>
+<tr><td>Robo</td><td><a href="https://scryfall.com/card/mh2/12/esper-sentinel" target="_blank" rel="noopener">Esper Sentinel</a></td><td>$59.80</td><td><a href="https://scryfall.com/card/fdn/736/inspiring-overseer" target="_blank" rel="noopener">Inspiring Overseer</a></td><td>$0.19</td><td>$-59.61</td><td>+2</td><td>Ahorra $59.61 en Robo: cede velocidad efectiva (+2 MV); refuerza densidad tribal [ablation OUT +8.0].</td></tr>
+<tr><td>Tierras</td><td><a href="https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx" target="_blank" rel="noopener">Nykthos, Shrine to Nyx</a></td><td>$53.67</td><td><a href="https://scryfall.com/card/mdd/292/plains" target="_blank" rel="noopener">Plains</a></td><td>$0.07</td><td>$-53.60</td><td>+0</td><td>Ahorra $53.60 manteniendo conteo/fixing de tierras; cede rampa explosiva por devoción/tribu [ablation OUT +1.0].</td></tr>
+<tr><td>Protección</td><td><a href="https://scryfall.com/card/ltc/500/galadriels-dismissal" target="_blank" rel="noopener">Galadriel&#x27;s Dismissal</a></td><td>$26.25</td><td><a href="https://scryfall.com/card/msc/145/valorous-stance" target="_blank" rel="noopener">Valorous Stance</a></td><td>$0.11</td><td>$-26.14</td><td>+1</td><td>Ahorra $26.14 en Protección: cede velocidad efectiva (+1 MV); cede protección grupal contra wipes [ablation OUT -0.2].</td></tr>
+</tbody></table></div>
+<h3>Rebalanceo estructural cross-role (6)</h3>
+<div class='tw'><table><thead><tr><th>Transición de Rol</th><th>Sale (OUT)</th><th>USD</th><th>Entra (IN)</th><th>USD</th><th>ΔUSD</th><th>ΔMV</th><th>Justificación</th></tr></thead><tbody>
+<tr><td>Rampa → Interacción</td><td><a href="https://scryfall.com/card/msh/21/the-mind-stone" target="_blank" rel="noopener">The Mind Stone</a></td><td>$54.10</td><td><a href="https://scryfall.com/card/mkm/4/aurelias-vindicator" target="_blank" rel="noopener">Aurelia&#x27;s Vindicator</a></td><td>$0.33</td><td>$-53.77</td><td>+2</td><td>Libera $53.77 (Rampa → Interacción): cede velocidad efectiva (+2 MV); refuerza densidad tribal [ablation OUT +2.9].</td></tr>
+<tr><td>Criaturas / Núcleo → Interacción</td><td><a href="https://scryfall.com/card/lci/258/roaming-throne" target="_blank" rel="noopener">Roaming Throne</a></td><td>$51.56</td><td><a href="https://scryfall.com/card/fdn/136/angel-of-finality" target="_blank" rel="noopener">Angel of Finality</a></td><td>$0.20</td><td>$-51.36</td><td>+0</td><td>Libera $51.36 (Criaturas / Núcleo → Interacción): misma velocidad efectiva; refuerza densidad tribal [ablation OUT +3.0].</td></tr>
+<tr><td>Rampa → Interacción</td><td><a href="https://scryfall.com/card/hob/15/gleaming-splendor" target="_blank" rel="noopener">Gleaming Splendor</a></td><td>$36.81</td><td><a href="https://scryfall.com/card/msc/128/destroy-evil" target="_blank" rel="noopener">Destroy Evil</a></td><td>$0.16</td><td>$-36.65</td><td>+0</td><td>Libera $36.65 (Rampa → Interacción): misma velocidad efectiva [ablation OUT +5.3].</td></tr>
+<tr><td>Criaturas / Núcleo → Interacción</td><td><a href="https://scryfall.com/card/ima/31/serra-ascendant" target="_blank" rel="noopener">Serra Ascendant</a></td><td>$28.49</td><td><a href="https://scryfall.com/card/khm/16/invoke-the-divine" target="_blank" rel="noopener">Invoke the Divine</a></td><td>$0.15</td><td>$-28.34</td><td>+2</td><td>Libera $28.34 (Criaturas / Núcleo → Interacción): cede velocidad efectiva (+2 MV) [ablation OUT +3.4].</td></tr>
+<tr><td>Sinergia / Motor → Núcleo Tribal</td><td><a href="https://scryfall.com/card/soc/153/land-tax" target="_blank" rel="noopener">Land Tax</a></td><td>$16.66</td><td><a href="https://scryfall.com/card/fdn/706/angel-of-vitality" target="_blank" rel="noopener">Angel of Vitality</a></td><td>$0.20</td><td>$-16.46</td><td>+2</td><td>Libera $16.46 (Sinergia / Motor → Núcleo Tribal): cede velocidad efectiva (+2 MV); refuerza densidad tribal [ablation OUT +3.8].</td></tr>
+<tr><td>Wipes → Interacción</td><td><a href="https://scryfall.com/card/mh1/37/winds-of-abandon" target="_blank" rel="noopener">Winds of Abandon</a></td><td>$6.03</td><td><a href="https://scryfall.com/card/c19/61/angel-of-sanctions" target="_blank" rel="noopener">Angel of Sanctions</a></td><td>$0.25</td><td>$-5.78</td><td>+3</td><td>Libera $5.78 (Wipes → Interacción): cede velocidad efectiva (+3 MV); refuerza densidad tribal [ablation OUT +0.1].</td></tr>
+</tbody></table></div>
+<h3>Ruta de Mejora Progresiva (Comprar Budget hoy → Upgrade a Unlimited después)</h3>
+<p><em>Ordenada por impacto estimado por dólar invertido (ablation Goldfish + delta de valor). Gasto Acumulado muestra cuánto invertís si comprás hasta esa fila.</em></p>
+<div class='tw'><table><thead><tr><th>Prioridad</th><th>Comprar luego (Unlimited)</th><th>Reemplaza en Budget</th><th>Coste Upgrade</th><th>Gasto Acumulado</th><th>Impacto / Motivo</th><th>Rol</th></tr></thead><tbody>
+<tr><td>#1</td><td><a href="https://scryfall.com/card/soc/153/land-tax" target="_blank" rel="noopener">Land Tax</a></td><td>Angel of Vitality</td><td>+$16.46</td><td>+$16.46</td><td>Ablation +3.8</td><td>Sinergia / Motor → Núcleo Tribal</td></tr>
+<tr><td>#2</td><td><a href="https://scryfall.com/card/mh2/12/esper-sentinel" target="_blank" rel="noopener">Esper Sentinel</a></td><td>Inspiring Overseer</td><td>+$59.61</td><td>+$76.07</td><td>Ablation +8.0</td><td>Robo</td></tr>
+<tr><td>#3</td><td><a href="https://scryfall.com/card/ima/31/serra-ascendant" target="_blank" rel="noopener">Serra Ascendant</a></td><td>Invoke the Divine</td><td>+$28.34</td><td>+$104.41</td><td>Ablation +3.4</td><td>Criaturas / Núcleo → Interacción</td></tr>
+<tr><td>#4</td><td><a href="https://scryfall.com/card/hob/15/gleaming-splendor" target="_blank" rel="noopener">Gleaming Splendor</a></td><td>Destroy Evil</td><td>+$36.65</td><td>+$141.06</td><td>Ablation +5.3</td><td>Rampa → Interacción</td></tr>
+<tr><td>#5</td><td><a href="https://scryfall.com/card/msh/21/the-mind-stone" target="_blank" rel="noopener">The Mind Stone</a></td><td>Aurelia&#x27;s Vindicator</td><td>+$53.77</td><td>+$194.83</td><td>Ablation +2.9</td><td>Rampa → Interacción</td></tr>
+<tr><td>#6</td><td><a href="https://scryfall.com/card/lci/258/roaming-throne" target="_blank" rel="noopener">Roaming Throne</a></td><td>Angel of Finality</td><td>+$51.36</td><td>+$246.19</td><td>Ablation +3.0</td><td>Criaturas / Núcleo → Interacción</td></tr>
+<tr><td>#7</td><td><a href="https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx" target="_blank" rel="noopener">Nykthos, Shrine to Nyx</a></td><td>Plains</td><td>+$53.60</td><td>+$299.79</td><td>Ablation +1.0</td><td>Tierras</td></tr>
+<tr><td>#8</td><td><a href="https://scryfall.com/card/mh1/37/winds-of-abandon" target="_blank" rel="noopener">Winds of Abandon</a></td><td>Angel of Sanctions</td><td>+$5.78</td><td>+$305.57</td><td>Ablation +0.1</td><td>Wipes → Interacción</td></tr>
+<tr><td>#9</td><td><a href="https://scryfall.com/card/ltc/500/galadriels-dismissal" target="_blank" rel="noopener">Galadriel&#x27;s Dismissal</a></td><td>Valorous Stance</td><td>+$26.14</td><td>+$331.71</td><td>Ablation -0.2</td><td>Protección</td></tr>
+</tbody></table></div></div><div id="hc"><img alt=""/></div><div id="toast"></div>
+<script>
+const COPY_TXT = null;
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200);}
+function cpSafe(txt,msg){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(()=>toast(msg)).catch(()=>{});}
+document.getElementById('btn-theme').onclick=()=>{const m=document.querySelector('meta[name="color-scheme"]');const nxt=(m.content==='dark'||(!m.content&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark';m.content=nxt;try{localStorage.setItem('mtg-studio-color-scheme',nxt);}catch{}};
+if(COPY_TXT){
+  document.getElementById('btn-cp-mox').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para Moxfield');
+  document.getElementById('btn-cp-print').onclick=()=>cpSafe(COPY_TXT,'Lista copiada para MTGPrint (pegala en mtgprint.net)');
+  document.getElementById('btn-dl-list').onclick=(e)=>{const b=new Blob([COPY_TXT],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=e.target.dataset.fn||'deck.txt';a.click();};
+}
+const hc=document.getElementById('hc'), hcImg=hc.querySelector('img');
+document.querySelectorAll('a[href*="scryfall.com"]').forEach(a=>{
+  const nm=(a.textContent||'').trim(); if(!nm||nm.length>65)return;
+  const imgUrl='https://api.scryfall.com/cards/named?format=image&version=normal&exact='+encodeURIComponent(nm);
+  a.addEventListener('mouseenter',e=>{hcImg.src=imgUrl;hc.style.display='block';hc.style.left=Math.min(innerWidth-260,e.clientX+16)+'px';hc.style.top=Math.max(12,Math.min(innerHeight-360,e.clientY-40))+'px';});
+  a.addEventListener('mouseleave',()=>hc.style.display='none');
+});
+</script></body></html>
