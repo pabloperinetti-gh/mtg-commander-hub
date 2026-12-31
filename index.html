@@ -4,163 +4,443 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="color-scheme" content="light dark" />
+<script>try{const s=localStorage.getItem("mtg-studio-color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
 <title>MTG Commander Architect — Deck Hub (Bracket 3 Clash)</title>
 <style>
-  :root {
-    --bg: light-dark(#f8fafc, #0b1120);
-    --card: light-dark(#ffffff, #111827);
-    --fg: light-dark(#0f172a, #f1f5f9);
-    --muted: light-dark(#475569, #94a3b8);
-    --border: light-dark(#e2e8f0, #1f2937);
-    --acc: light-dark(#2563eb, #60a5fa);
-    --ok: light-dark(#15803d, #4ade80);
-    --err: light-dark(#dc2626, #f87171);
-    --warn: light-dark(#b45309, #fbbf24);
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.45; }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 48px; }
-  header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--border); margin-bottom:20px; }
-  h1 { margin:0; font-size: 24px; letter-spacing: -0.02em; }
-  .sub { color:var(--muted); font-size:13px; margin-top:4px; }
-  .bar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; align-items:center; }
-  input[type=search], select { padding:9px 12px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--fg); font-size:13.5px; }
-  input[type=search] { flex:1; min-width:220px; }
-  .cf-bar { display:flex; gap:6px; flex-wrap:wrap; }
-  .cf-btn { padding:5px 10px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--fg); font-size:12px; font-weight:700; cursor:pointer; }
-  .cf-btn.active { background:var(--acc); color:#fff; border-color:var(--acc); }
-  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap:16px; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; display:flex; flex-direction:column; gap:12px; transition: transform .12s ease, border-color .12s ease; }
-  .card:hover { transform: translateY(-2px); border-color: var(--acc); }
-  .chd { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
-  .cname { font-size:17px; font-weight:800; }
-  .pill { display:inline-flex; align-items:center; padding:2px 8px; border-radius:999px; font-size:11.5px; font-weight:700; border:1px solid var(--border); }
-  .p-ok { color:var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
-  .p-err { color:var(--err); border-color: color-mix(in srgb, var(--err) 40%, transparent); }
-  .p-acc { color:var(--acc); border-color: color-mix(in srgb, var(--acc) 40%, transparent); }
-  .kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; }
-  .kpi { background: color-mix(in srgb, var(--border) 35%, transparent); border-radius:10px; padding:8px; text-align:center; }
-  .kv { font-size:15px; font-weight:800; }
-  .kl { font-size:11px; color:var(--muted); }
-  .acts { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
-  .btn { display:inline-flex; align-items:center; justify-content:center; padding:7px 11px; border-radius:9px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--fg); background:transparent; cursor:pointer; }
-  .btn-pri { background:var(--acc); color:#fff; border-color:var(--acc); }
-  .btn:hover { opacity:0.9; }
-  #toast { position:fixed; bottom:18px; right:18px; background:#0f172a; color:#f8fafc; padding:10px 14px; border-radius:10px; font-size:13px; display:none; z-index:99; }
+
+@view-transition { navigation: auto; }
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8fafc, #070b14);
+  --surface: light-dark(#ffffff, #0f172a);
+  --surface-2: light-dark(#f1f5f9, #172033);
+  --fg: light-dark(#0f172a, #f1f5f9);
+  --muted: light-dark(#475569, #94a3b8);
+  --border: light-dark(#cbd5e1, #273449);
+  --border-soft: light-dark(#e2e8f0, #1b2538);
+  --accent: light-dark(#2563eb, #60a5fa);
+  --accent-soft: color-mix(in srgb, var(--accent) 13%, transparent);
+  --ok: light-dark(#15803d, #4ade80);
+  --ok-soft: color-mix(in srgb, var(--ok) 13%, transparent);
+  --warn: light-dark(#b45309, #fbbf24);
+  --warn-soft: color-mix(in srgb, var(--warn) 14%, transparent);
+  --err: light-dark(#b91c1c, #f87171);
+  --err-soft: color-mix(in srgb, var(--err) 14%, transparent);
+  --shadow: light-dark(0 1px 4px rgba(15,23,42,.07), 0 8px 26px rgba(0,0,0,.42));
+  --radius: 13px;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); font-size: 14.5px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 14px 18px 56px; display: flex; flex-direction: column; gap: 16px; }
+
+/* Sticky Compact Site Navbar */
+.site-nav { position: sticky; top: 8px; z-index: 40; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 12px; box-shadow: var(--shadow); }
+.site-nav a { position: relative; display: inline-flex; align-items: center; gap: 5px; padding: 6px 10px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: 12.5px; font-weight: 700; white-space: nowrap; transition: background .15s, color .15s; }
+.site-nav a:hover { color: var(--fg); background: var(--surface-2); }
+.site-nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.site-nav a[aria-current="page"]::after { content: ""; position: absolute; inset: auto 8px 2px; border-bottom: 2px solid var(--accent); border-radius: 2px; }
+.nav-sp { flex: 1; min-width: 8px; }
+.kbd { font-size: 10.5px; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); font-family: ui-monospace, monospace; }
+
+/* Buttons & Badges */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: var(--fg); font-size: 12.5px; font-weight: 700; text-decoration: none; cursor: pointer; white-space: nowrap; transition: border-color .15s, transform .1s, opacity .15s; }
+.btn:hover { border-color: var(--accent); }
+.btn-pri { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-pri:hover { opacity: .92; }
+.btn-sm { padding: 5px 9px; font-size: 12px; }
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; border: 1px solid transparent; white-space: nowrap; }
+.b-ok { color: var(--ok); background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 35%, transparent); }
+.b-warn { color: var(--warn); background: var(--warn-soft); border-color: color-mix(in srgb, var(--warn) 35%, transparent); }
+.b-err { color: var(--err); background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 35%, transparent); }
+.b-acc { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.b-mut { color: var(--muted); background: var(--surface-2); border-color: var(--border-soft); }
+
+/* MTG Mana Pips */
+.pips { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+.pip { width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 900; border: 1px solid rgba(0,0,0,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.45); }
+.pip-W { background: #f8f3dc; color: #3d3518; } .pip-U { background: #3b82f6; color: #fff; } .pip-B { background: #334155; color: #e2e8f0; } .pip-R { background: #ef4444; color: #fff; } .pip-G { background: #16a34a; color: #fff; } .pip-C { background: #94a3b8; color: #0f172a; }
+
+/* Cinematic Commander Hero */
+.hero { position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.hero-art { position: absolute; inset: 0; background-size: cover; background-position: center 22%; opacity: .20; filter: saturate(1.15); pointer-events: none; }
+.hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(95deg, var(--surface) 22%, color-mix(in srgb, var(--surface) 74%, transparent) 64%, var(--surface) 100%); }
+.hero > * { position: relative; z-index: 1; }
+.hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.hero h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.15; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.verdict-box { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 14px; font-weight: 600; max-width: 82ch; }
+.hero-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Cards, KPIs, Grids */
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.panel-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.panel-title { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+.sub { color: var(--muted); font-size: 12.5px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 14px 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 4px; }
+.kpi-lbl { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.kpi-val { font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: 12.5px; color: var(--muted); }
+
+/* Timeline 4-Phase Gameplan */
+.timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 12px; }
+.tstep { background: var(--surface-2); border: 1px solid var(--border-soft); border-top: 3px solid var(--accent); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.tstep-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+.tstep h3 { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.3; }
+.tstep p { margin: 0; font-size: 13px; color: var(--muted); }
+.tstep-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; padding-top: 4px; }
+
+/* MVP Visual Strip & Role Bars */
+.mvp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.mvp-card { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 11px; overflow: hidden; text-decoration: none; color: var(--fg); display: flex; flex-direction: column; transition: transform .12s, border-color .12s; }
+.mvp-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.mvp-card img { width: 100%; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--bg); }
+.mvp-meta { padding: 8px 9px; display: flex; flex-direction: column; gap: 2px; font-size: 12px; }
+.bar-row { display: grid; grid-template-columns: 115px 1fr 48px; align-items: center; gap: 10px; font-size: 12.5px; }
+.bar-track { height: 9px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+
+/* Visual Diff Cards (OUT -> IN Side-by-Side) */
+.diff-list { display: flex; flex-direction: column; gap: 10px; }
+.diff-card { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: center; }
+@media (max-width: 760px) { .diff-card { grid-template-columns: 1fr; } .diff-arrow { transform: rotate(90deg); justify-self: center; } }
+.dc-side { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.dc-thumb { width: 48px; height: 67px; border-radius: 6px; object-fit: cover; flex: none; border: 1px solid var(--border); background: var(--bg); }
+.dc-info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.dc-name { font-weight: 800; font-size: 13.5px; text-decoration: none; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dc-name:hover { color: var(--accent); }
+.dc-arrow { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; color: var(--muted); }
+.dc-reason { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); padding-top: 8px; border-top: 1px dashed var(--border); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+/* Card Lists & Visual Gallery */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 10px; }
+.gcard { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 11px; overflow: hidden; display: flex; flex-direction: column; transition: transform .12s, border-color .12s; content-visibility: auto; contain-intrinsic-size: auto 168px auto 290px; }
+.gcard:hover { transform: translateY(-2px); border-color: var(--accent); }
+.gcard img { width: 100%; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--bg); }
+.gcard-ft { padding: 8px 9px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
+.grp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; align-items: start; }
+.grp-box { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 14px; box-shadow: var(--shadow); }
+.grp-hd { display: flex; justify-content: space-between; align-items: center; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--border-soft); font-weight: 800; font-size: 13.5px; }
+.crow { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 5px 4px; border-radius: 6px; font-size: 13px; }
+.crow:hover { background: var(--surface-2); }
+.crow-l { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.crow-l a { color: var(--fg); text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.crow-l a:hover { color: var(--accent); }
+.crow-r { display: flex; align-items: center; gap: 6px; flex: none; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tag-chip { font-size: 10.5px; padding: 1px 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+
+/* Tables, Details, Hovercard, Dialog, Toast */
+.tw { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--surface); }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--border-soft); text-align: left; }
+th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); font-weight: 800; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tbody tr:hover { background: var(--surface-2); }
+details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 800; font-size: 13.5px; }
+pre { background: var(--surface-2); border: 1px solid var(--border-soft); padding: 12px; border-radius: 10px; overflow-x: auto; font-size: 12.5px; }
+code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.inp, .sel { padding: 7px 11px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--fg); font-size: 13px; }
+.cf-btn { padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--fg); font-size: 12px; font-weight: 700; cursor: pointer; }
+.cf-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+#hc { position: fixed; display: none; z-index: 9999; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 7px; box-shadow: 0 16px 36px rgba(0,0,0,.48); width: 256px; }
+#hc img { width: 100%; border-radius: 8px; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--surface-2); }
+#toast { position: fixed; bottom: 18px; right: 18px; background: var(--fg); color: var(--bg); padding: 10px 15px; border-radius: 10px; font-size: 13px; font-weight: 700; opacity: 0; transform: translateY(8px); transition: opacity .16s, transform .16s; pointer-events: none; z-index: 9998; box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+#toast.show { opacity: 1; transform: translateY(0); }
+dialog.switcher { width: min(580px, 92vw); max-height: 78vh; padding: 0; border: 1px solid var(--border); border-radius: 15px; background: var(--surface); color: var(--fg); box-shadow: 0 24px 64px rgba(0,0,0,.55); overflow: hidden; }
+dialog.switcher::backdrop { background: rgba(7, 11, 20, .62); backdrop-filter: blur(4px); }
+.sw-hd { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--border-soft); }
+.sw-hd input { flex: 1; border: none; background: transparent; outline: none; font-size: 14px; color: var(--fg); }
+.sw-list { max-height: 58vh; overflow-y: auto; padding: 6px; display: flex; flex-direction: column; gap: 3px; }
+.sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; border-radius: 9px; text-decoration: none; color: var(--fg); font-size: 13px; }
+.sw-item:hover, .sw-item:focus-visible { background: var(--accent-soft); outline: none; }
+.prog-bar { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin: 8px 0; }
+.prog-fill { height: 100%; background: var(--ok); transition: width .2s ease; }
+.upg-row.owned { opacity: .52; text-decoration: line-through; }
+@media print { .site-nav, .hero-acts, .filter-bar, #hc, #toast, .no-print { display: none !important; } }
+
+.hub-grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap:16px; }
+.dcard { position:relative; container-type: inline-size; background:var(--surface); border:1px solid var(--border); border-radius:15px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow); transition: transform .14s ease, border-color .14s ease; }
+.dcard.deferred { content-visibility: auto; contain-intrinsic-size: auto 340px auto 375px; }
+.dcard:has(a.card-link:hover), .dcard:hover { transform: translateY(-2px); border-color: var(--accent); }
+.dcard:has(a.card-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dcard a.card-link { color: inherit; text-decoration: none; }
+.dcard a.card-link:focus-visible { outline: none; }
+.dcard a.card-link::after { content: ""; position: absolute; inset: 0; }
+.dcard a:not(.card-link), .dcard button { position: relative; z-index: 1; }
+.dcard-media { position:relative; height:142px; background:var(--surface-2); overflow:hidden; }
+.dcard-media img { width:100%; height:100%; object-fit:cover; object-position:center 22%; display:block; }
+.dcard-media::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(7,11,20,.15) 0%, rgba(7,11,20,.78) 100%); }
+.dcard-badges { position:absolute; top:10px; right:10px; z-index:2; display:flex; gap:5px; }
+.dcard-title-ov { position:absolute; left:12px; right:12px; bottom:10px; z-index:2; color:#fff; display:flex; flex-direction:column; gap:3px; }
+.dcard-name { font-size:17px; font-weight:900; letter-spacing:-0.02em; text-shadow:0 2px 8px rgba(0,0,0,.65); }
+.dcard-body { padding:13px 14px 14px; display:flex; flex-direction:column; gap:10px; flex:1; }
+.mini-kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:7px; }
+.mk { background:var(--surface-2); border:1px solid var(--border-soft); border-radius:9px; padding:7px 6px; text-align:center; }
+.mk-v { font-size:15px; font-weight:900; font-variant-numeric: tabular-nums; }
+.mk-l { font-size:10.5px; color:var(--muted); font-weight:700; }
+.dcard-acts { display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:4px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div>
-      <h1>MTG Commander Architect — Deck Hub</h1>
-      <div class="sub">Bracket 3 Clash (0 GC · 0 combos 2c · 0 MLD) · Studio v9.5.0 · Actualizado 2026-12-29 23:29</div>
+  <nav class="site-nav" aria-label="Portal principal">
+    <strong style="font-size:14px;letter-spacing:-0.02em;">MTG Commander Architect</strong>
+    <span class="badge b-acc">Bracket 3 Clash</span>
+    <span class="sub">v9.5.0 · Actualizado 2026-12-31 20:49</span>
+    <span class="nav-sp"></span>
+    <button type="button" class="btn btn-sm" id="btn-switcher">Buscar <span class="kbd">Ctrl+K</span></button>
+    <button type="button" class="btn btn-sm" id="btn-theme">Tema</button>
+  </nav>
+
+  <section class="kpi-grid" id="portfolio-kpis" aria-label="Resumen de tu colección"></section>
+
+  <section class="panel" style="gap:10px;">
+    <div class="filter-bar">
+      <input type="search" id="q" class="inp" placeholder="Filtrar comandante, color o slug (ej. Giada, BG, Atraxa)..." style="flex:1;min-width:220px;" />
+      <div style="display:flex;gap:5px;flex-wrap:wrap;" id="cf-bar">
+        <button type="button" class="cf-btn active" data-c="">Todos</button>
+        <button type="button" class="cf-btn" data-c="W"><span class="pip pip-W">W</span></button>
+        <button type="button" class="cf-btn" data-c="U"><span class="pip pip-U">U</span></button>
+        <button type="button" class="cf-btn" data-c="B"><span class="pip pip-B">B</span></button>
+        <button type="button" class="cf-btn" data-c="R"><span class="pip pip-R">R</span></button>
+        <button type="button" class="cf-btn" data-c="G"><span class="pip pip-G">G</span></button>
+        <button type="button" class="cf-btn" data-c="C"><span class="pip pip-C">C</span></button>
+      </div>
+      <select id="ci-mode" class="sel" aria-label="Modo de filtro de color">
+        <option value="contains">Contiene colores</option>
+        <option value="exact">Identidad exacta</option>
+      </select>
+      <select id="ci-count" class="sel" aria-label="Cantidad de colores">
+        <option value="">Cualquier # colores</option>
+        <option value="0">Colorless</option>
+        <option value="1">Mono (1C)</option>
+        <option value="2">2 Colores</option>
+        <option value="3">3 Colores</option>
+        <option value="45">4C – 5C</option>
+      </select>
     </div>
-    <span class="pill p-acc" id="cnt-pill"></span>
-  </header>
-  <div class="bar">
-    <input type="search" id="q" placeholder="Filtrar por comandante o color (ej. Giada, W, BG)..." />
-    <div class="cf-bar" id="cf-bar">
-      <button type="button" class="cf-btn active" data-c="">Todos</button>
-      <button type="button" class="cf-btn" data-c="W">W</button>
-      <button type="button" class="cf-btn" data-c="U">U</button>
-      <button type="button" class="cf-btn" data-c="B">B</button>
-      <button type="button" class="cf-btn" data-c="R">R</button>
-      <button type="button" class="cf-btn" data-c="G">G</button>
-      <button type="button" class="cf-btn" data-c="Colorless">C</button>
+    <div class="filter-bar" style="justify-content:space-between;">
+      <div class="filter-bar">
+        <label class="sub" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" id="only-forge"/> Solo verificados Forge 4v4</label>
+        <select id="sort-by" class="sel" aria-label="Ordenar por">
+          <option value="updated">Orden: Recientes</option>
+          <option value="score">Score ↓</option>
+          <option value="forge">Forge WR ↓</option>
+          <option value="win_t7">Win T7 ↓</option>
+          <option value="price">Precio ↑</option>
+          <option value="name">A – Z</option>
+        </select>
+      </div>
+      <div class="filter-bar">
+        <span class="badge b-acc" id="cnt-pill"></span>
+        <button type="button" class="cf-btn active" id="mode-grid">Tarjetas</button>
+        <button type="button" class="cf-btn" id="mode-tbl">Tabla 80+</button>
+      </div>
     </div>
-    <select id="sort-by" aria-label="Ordenar por">
-      <option value="updated">Recientes</option>
-      <option value="score">Score ↓</option>
-      <option value="forge">Forge WR ↓</option>
-      <option value="price">Precio ↑</option>
-    </select>
-  </div>
-  <div class="grid" id="grid"></div>
+  </section>
+
+  <div id="hub-root"></div>
 </div>
-<div id="toast"></div>
+<dialog id="deck-switcher" class="switcher" data-index-url="decks_index.json" data-deck-prefix="decks/" aria-label="Saltar a un comandante">
+  <div class="sw-hd"><input type="search" id="sw-q" placeholder="Saltar a comandante..." autocomplete="off"/><button type="button" class="btn btn-sm" id="sw-close">Esc</button></div>
+  <div class="sw-list" id="sw-list"></div>
+</dialog>
+<div id="hc"><img alt=""/></div><div id="toast" role="status" aria-live="polite"></div>
 <script>
-const DECKS = [{"slug": "giada-font-of-hope", "commander": "Giada, Font of Hope", "cmd_art": "https://api.scryfall.com/cards/named?format=image&version=art_crop&exact=Giada%2C%20Font%20of%20Hope", "ci": "W", "visibility": "personal", "status": "PASS", "score": 88, "usd_unl": 801.5, "usd_bud": 469.79, "bud_cap": 500, "score_bud": 87, "win_t7": 76.8, "resil": 91.8, "cast_rate": 94.4, "forge_wr": 31.25, "forge_n": 16, "hands": 2500000, "updated": "2026-12-29 23:28", "has_dash": true, "has_rep": true, "has_diff": true, "mox_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Esper Sentinel\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Galadriel's Dismissal\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Gleaming Splendor\n1 Herald of War\n1 Herald's Horn\n1 Land Tax\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Nykthos, Shrine to Nyx\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n24 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Roaming Throne\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Ascendant\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 The Mind Stone\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 War Room\n1 Wayfarer's Bauble\n1 Winds of Abandon\n1 Witch Enchanter\n1 Youthful Valkyrie", "mox_bud_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angel of Finality\n1 Angel of Sanctions\n1 Angel of Vitality\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Aurelia's Vindicator\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Destroy Evil\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Herald of War\n1 Herald's Horn\n1 Inspiring Overseer\n1 Invoke the Divine\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n25 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 Valorous Stance\n1 War Room\n1 Wayfarer's Bauble\n1 Witch Enchanter\n1 Youthful Valkyrie"}];
-const qEl = document.getElementById('q');
-const sortEl = document.getElementById('sort-by');
-const grid = document.getElementById('grid');
-const cntPill = document.getElementById('cnt-pill');
-let activeCol = '';
-function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-function toast(m){ const t=document.getElementById('toast'); t.textContent=m; t.style.display='block'; setTimeout(()=>t.style.display='none', 2400); }
-function copyTextSafe(txt, okMsg){
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(txt).then(()=>toast(okMsg)).catch(()=>fallbackCopy(txt, okMsg));
-  } else { fallbackCopy(txt, okMsg); }
+
+function escH(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2300);}
+function cpSafe(txt,msg){
+  if(!txt){toast('Nada disponible para copiar');return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(()=>toast(msg)).catch(()=>fbCp(txt,msg));}
+  else fbCp(txt,msg);
 }
-function fallbackCopy(txt, okMsg){
-  const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
-  document.body.appendChild(ta); ta.select();
-  try { document.execCommand('copy'); toast(okMsg); } catch { toast('No se pudo copiar al portapapeles'); }
-  document.body.removeChild(ta);
-}
-function copyMox(slug, isBud){
-  const d = DECKS.find(x => x.slug === slug);
-  const txt = isBud ? d?.mox_bud_txt : d?.mox_txt;
-  if (!txt) return toast('Sin lista disponible');
-  copyTextSafe(txt, 'Lista ' + (isBud ? 'Budget' : 'Unlimited') + ' copiada (' + d.commander + ')');
-}
-document.querySelectorAll('.cf-btn').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.cf-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active'); activeCol = btn.dataset.c || ''; render();
-}));
-function render(){
-  const q = (qEl.value || '').trim().toLowerCase();
-  let list = DECKS.filter(d => {
-    if (activeCol && (activeCol === 'Colorless' ? d.ci !== 'Colorless' && d.ci !== 'C' : !String(d.ci).includes(activeCol))) return false;
-    return !q || d.commander.toLowerCase().includes(q) || d.ci.toLowerCase().includes(q) || d.slug.includes(q);
+function fbCp(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch{toast('No se pudo copiar');}ta.remove();}
+function dlTxt(txt,fn){if(!txt)return;const b=new Blob([txt],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn||'deck.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+function getSysScheme(){return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+function getEffScheme(){const m=document.querySelector('meta[name="color-scheme"]')?.content;return (m==='light'||m==='dark')?m:getSysScheme();}
+function syncThemeBtn(){const b=document.getElementById('btn-theme');if(!b)return;const d=getEffScheme()==='dark';b.textContent=d?'☀ Claro':'☾ Oscuro';}
+document.getElementById('btn-theme')?.addEventListener('click',()=>{
+  const m=document.querySelector('meta[name="color-scheme"]');
+  const nxt=getEffScheme()==='dark'?'light':'dark';
+  if(nxt===getSysScheme()){try{localStorage.removeItem('mtg-studio-color-scheme');}catch{}m.content='light dark';}
+  else{try{localStorage.setItem('mtg-studio-color-scheme',nxt);}catch{}m.content=nxt;}
+  syncThemeBtn();
+});
+syncThemeBtn();
+const hc=document.getElementById('hc'), hcImg=hc?.querySelector('img');
+function wireHover(root=document){
+  if(!hc||!hcImg)return;
+  root.querySelectorAll('a[data-card], a[href*="scryfall.com"]').forEach(a=>{
+    if(a.dataset.hcWired)return; a.dataset.hcWired='1';
+    const nm=(a.dataset.card||a.textContent||'').trim(); if(!nm||nm.length>75)return;
+    const imgUrl=a.dataset.img||('https://api.scryfall.com/cards/named?format=image&version=normal&exact='+encodeURIComponent(nm));
+    a.addEventListener('mouseenter',e=>{hcImg.src=imgUrl;hc.style.display='block';const x=Math.min(innerWidth-268,e.clientX+16);const y=Math.max(10,Math.min(innerHeight-370,e.clientY-40));hc.style.left=x+'px';hc.style.top=y+'px';});
+    a.addEventListener('mouseleave',()=>{hc.style.display='none';});
   });
-  const sb = sortEl.value;
-  list = [...list].sort((a, b) => {
-    if (sb === 'score') return (b.score||0) - (a.score||0);
-    if (sb === 'forge') return (b.forge_wr??-1) - (a.forge_wr??-1);
-    if (sb === 'price') return (a.usd_bud ?? a.usd_unl ?? 9999) - (b.usd_bud ?? b.usd_unl ?? 9999);
+}
+wireHover();
+// Ctrl+K Global Deck Switcher
+(function(){
+  const dlg=document.getElementById('deck-switcher'), q=document.getElementById('sw-q'), list=document.getElementById('sw-list');
+  if(!dlg||!q||!list)return;
+  const idxUrl=dlg.dataset.indexUrl||'../../decks_index.json';
+  const deckPrefix=dlg.dataset.deckPrefix||'../';
+  let cache=null;
+  function renderSw(term){
+    const s=(term||'').trim().toLowerCase();
+    const rows=(cache||[]).filter(d=>!s||d.commander.toLowerCase().includes(s)||String(d.ci||'').toLowerCase().includes(s)||d.slug.includes(s));
+    list.innerHTML=rows.length?rows.slice(0,80).map(d=>`<a class="sw-item" href="${deckPrefix}${encodeURIComponent(d.slug)}/report.html"><span><strong>${escH(d.commander)}</strong> <span class="sub">(${escH(d.ci)})</span></span><span class="badge b-acc">${d.score}/100 · $${Number(d.usd_unl||0).toFixed(0)}</span></a>`).join(''):'<div class="sub" style="padding:12px;">Sin coincidencias</div>';
+  }
+  async function openSw(){
+    if(!cache){try{const r=await fetch(idxUrl);cache=r.ok?await r.json():[];}catch{cache=[];}}
+    renderSw(''); dlg.showModal(); q.value=''; q.focus();
+  }
+  document.getElementById('btn-switcher')?.addEventListener('click',openSw);
+  document.getElementById('sw-close')?.addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  q.addEventListener('input',()=>renderSw(q.value));
+  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSw();}});
+})();
+
+const DECKS = [{"slug": "giada-font-of-hope", "commander": "Giada, Font of Hope", "cmd_art": "https://api.scryfall.com/cards/named?format=image&version=art_crop&exact=Giada%2C%20Font%20of%20Hope", "ci": "W", "visibility": "personal", "status": "PASS", "score": 88, "usd_unl": 801.5, "usd_bud": 469.79, "bud_cap": 500, "score_bud": 87, "win_t7": 76.8, "resil": 91.8, "cast_rate": 94.4, "forge_wr": 31.25, "forge_n": 16, "hands": 2500000, "verdict": "Unlimited rinde 31.25% vs Budget 18.75% en Forge 4v4 por +$337.20 de diferencia (Score 88/100 vs 87/100).", "has_prior_diff": false, "updated": "2026-12-31 20:49", "has_dash": true, "has_rep": true, "has_diff": true, "mox_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Esper Sentinel\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Galadriel's Dismissal\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Gleaming Splendor\n1 Herald of War\n1 Herald's Horn\n1 Land Tax\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Nykthos, Shrine to Nyx\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n24 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Roaming Throne\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Ascendant\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 The Mind Stone\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 War Room\n1 Wayfarer's Bauble\n1 Winds of Abandon\n1 Witch Enchanter\n1 Youthful Valkyrie", "mox_full_txt": "1 Giada, Font of Hope #Commander\n1 Abandoned Air Temple #Lands #UtilityLand\n1 Akroma's Will #Protection #Finisher\n1 Angelic Sleuth #Draw\n1 Arcane Signet #Ramp\n1 Arch of Orazca #Lands #UtilityLand\n1 Archaeomancer's Map #Ramp #Tutor\n1 Archangel of Thune #Synergy\n1 Archangel of Tithes #Synergy\n1 Archivist of Oghma #Draw\n1 Authority of the Consuls #Synergy\n1 Avacyn, Angel of Hope #Finisher\n1 Battle Angels of Tyr #Ramp #Draw\n1 Bishop of Wings #Synergy\n1 Bruna, the Fading Light #Recursion #Finisher\n1 Cavern of Souls #Lands\n1 Clever Concealment #Protection\n1 Court of Grace #Draw\n1 Dawn of a New Age #Draw\n1 Eiganjo, Seat of the Empire #Lands #UtilityLand\n1 Emeria Shepherd #Recursion #Finisher\n1 Emeria's Call #MDFC #Protection\n1 Esper Sentinel #Draw\n1 Exemplar of Light #Draw\n1 Final Showdown #Wipe #Protection\n1 Firemane Commando #Draw\n1 Flare of Fortitude #Protection\n1 Flawless Maneuver #Protection\n1 Folk Hero #Draw\n1 Galadriel's Dismissal #Synergy\n1 Generous Gift #Removal\n1 Gisela, the Broken Blade #Synergy\n1 Gleaming Splendor #Ramp #Draw\n1 Herald of War #Ramp\n1 Herald's Horn #Ramp #Draw\n1 Land Tax #Ramp\n1 Linvala, Keeper of Silence #Synergy\n1 Luminarch Ascension #Synergy\n1 Lyra Dawnbringer #Synergy\n1 Lyra, Archangel of Dawn #Synergy\n1 Minas Tirith #Lands #UtilityLand\n1 Monumental Henge #Lands\n1 Mother of Runes #Protection\n1 Nykthos, Shrine to Nyx #Lands\n1 Ob Nixilis, the Ascended #Finisher\n1 Path to Exile #Removal\n1 Pearl Medallion #Ramp\n24 Plains #Lands\n1 Plaza of Heroes #Lands\n1 Razorgrass Ambush #MDFC #Removal\n1 Resplendent Angel #Synergy\n1 Restoration Magic #Protection\n1 Righteous Valkyrie #Finisher\n1 Roaming Throne #Synergy\n1 Scavenger Grounds #Lands #UtilityLand\n1 Sephara, Sky's Blade #Finisher\n1 Serra Ascendant #Synergy\n1 Serra Paragon #Recursion\n1 Serra's Emissary #Protection #Finisher\n1 Sol Ring #Ramp\n1 Solitude #Synergy\n1 Split Up #Synergy\n1 Starfield Shepherd #Ramp\n1 Starnheim Aspirant #Ramp\n1 Stroke of Midnight #Removal\n1 Swords to Plowshares #Removal\n1 The Mind Stone #Ramp\n1 Thraben Charm #Removal #Finisher\n1 Three Tree City #Lands #UtilityLand\n1 Trouble in Pairs #Draw\n1 Urza's Incubator #Ramp\n1 Valkyrie Harbinger #Finisher\n1 War Room #Lands #UtilityLand\n1 Wayfarer's Bauble #Ramp\n1 Winds of Abandon #Removal\n1 Witch Enchanter #MDFC #Removal\n1 Youthful Valkyrie #Synergy\n\nSIDEBOARD:\n1 Inspiring Overseer #BudgetSwap #Draw\n1 Valorous Stance #BudgetSwap #Protection #Removal\n1 Aurelia's Vindicator #BudgetSwap #Synergy\n1 Angel of Finality #BudgetSwap #HateTech\n1 Destroy Evil #BudgetSwap #Removal\n1 Invoke the Divine #BudgetSwap #Removal\n1 Angel of Vitality #BudgetSwap #Synergy\n1 Angel of Sanctions #BudgetSwap #Removal\n1 Teferi's Protection #MetaTech #Protection\n1 The Book of Exalted Deeds #MetaTech #HateTech\n1 Farewell #MetaTech #Wipe #HateTech\n1 The One Ring #MetaTech #Protection #Draw\n\nCONSIDERING:\n1 Fateful Absence #VerifiedAlt #Removal #Draw\n1 Erode #VerifiedAlt #Removal\n1 Inspiring Overseer #VerifiedAlt #Draw\n1 Bonders' Enclave #VerifiedAlt #Lands #UtilityLand\n1 Aurelia's Vindicator #VerifiedAlt #Synergy\n1 Seraph Sanctuary #RunnerUp #Lands\n1 Emeria, the Sky Ruin #RunnerUp #Lands\n1 Angel of Jubilation #RunnerUp #HateTech\n1 Smothering Tithe #RunnerUp #Ramp\n1 Angel of Destiny #RunnerUp #Finisher\n1 Angelic Field Marshal #RunnerUp #Synergy\n1 Lightning Greaves #RunnerUp #Synergy\n1 Enlightened Tutor #RunnerUp #Tutor\n1 Path of Ancestry #RunnerUp #Lands\n1 Metropolis Reformer #RunnerUp #Synergy\n1 Sunblast Angel #RunnerUp #Finisher", "mox_bud_txt": "1 Giada, Font of Hope\n1 Abandoned Air Temple\n1 Akroma's Will\n1 Angel of Finality\n1 Angel of Sanctions\n1 Angel of Vitality\n1 Angelic Sleuth\n1 Arcane Signet\n1 Arch of Orazca\n1 Archaeomancer's Map\n1 Archangel of Thune\n1 Archangel of Tithes\n1 Archivist of Oghma\n1 Aurelia's Vindicator\n1 Authority of the Consuls\n1 Avacyn, Angel of Hope\n1 Battle Angels of Tyr\n1 Bishop of Wings\n1 Bruna, the Fading Light\n1 Cavern of Souls\n1 Clever Concealment\n1 Court of Grace\n1 Dawn of a New Age\n1 Destroy Evil\n1 Eiganjo, Seat of the Empire\n1 Emeria Shepherd\n1 Emeria's Call\n1 Exemplar of Light\n1 Final Showdown\n1 Firemane Commando\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Folk Hero\n1 Generous Gift\n1 Gisela, the Broken Blade\n1 Herald of War\n1 Herald's Horn\n1 Inspiring Overseer\n1 Invoke the Divine\n1 Linvala, Keeper of Silence\n1 Luminarch Ascension\n1 Lyra Dawnbringer\n1 Lyra, Archangel of Dawn\n1 Minas Tirith\n1 Monumental Henge\n1 Mother of Runes\n1 Ob Nixilis, the Ascended\n1 Path to Exile\n1 Pearl Medallion\n25 Plains\n1 Plaza of Heroes\n1 Razorgrass Ambush\n1 Resplendent Angel\n1 Restoration Magic\n1 Righteous Valkyrie\n1 Scavenger Grounds\n1 Sephara, Sky's Blade\n1 Serra Paragon\n1 Serra's Emissary\n1 Sol Ring\n1 Solitude\n1 Split Up\n1 Starfield Shepherd\n1 Starnheim Aspirant\n1 Stroke of Midnight\n1 Swords to Plowshares\n1 Thraben Charm\n1 Three Tree City\n1 Trouble in Pairs\n1 Urza's Incubator\n1 Valkyrie Harbinger\n1 Valorous Stance\n1 War Room\n1 Wayfarer's Bauble\n1 Witch Enchanter\n1 Youthful Valkyrie"}];
+const qEl = document.getElementById('q'), sortEl = document.getElementById('sort-by');
+const ciModeEl = document.getElementById('ci-mode'), ciCntEl = document.getElementById('ci-count');
+const onlyForgeEl = document.getElementById('only-forge');
+const root = document.getElementById('hub-root'), cntPill = document.getElementById('cnt-pill');
+let selCols = new Set(), viewMode = 'grid';
+
+function pipsH(ci){
+  const s=String(ci||'').toUpperCase();
+  if(!s||s==='COLORLESS'||s==='C'||s==='?')return '<span class="pip pip-C">C</span>';
+  const arr=['W','U','B','R','G'].filter(c=>s.includes(c));
+  return (arr.length?arr:['C']).map(c=>`<span class="pip pip-${c}">${c}</span>`).join('');
+}
+function colCount(ci){
+  const s=String(ci||'').toUpperCase();
+  if(!s||s==='COLORLESS'||s==='C'||s==='?')return 0;
+  return ['W','U','B','R','G'].filter(c=>s.includes(c)).length;
+}
+function renderPortfolioKpis(){
+  const n=DECKS.length||0;
+  const avgScore=n?(DECKS.reduce((s,d)=>s+(d.score||0),0)/n).toFixed(1):'0';
+  const forged=DECKS.filter(d=>d.forge_n>0&&d.forge_wr!=null);
+  const avgFg=forged.length?(forged.reduce((s,d)=>s+Number(d.forge_wr),0)/forged.length).toFixed(1)+'%':'Pendiente';
+  const withBud=DECKS.filter(d=>d.usd_bud!=null&&d.usd_unl>d.usd_bud);
+  const avgSave=withBud.length?'$'+Math.round(withBud.reduce((s,d)=>s+(d.usd_unl-d.usd_bud),0)/withBud.length):'$0';
+  const totHands=DECKS.reduce((s,d)=>s+(d.hands||0),0);
+  document.getElementById('portfolio-kpis').innerHTML=`
+    <div class="kpi"><div class="kpi-lbl">Mazos Publicados</div><div class="kpi-val">${n} <span class="badge b-ok">100% PASS</span></div><div class="kpi-sub">Bracket 3 Clash · 0 GC · 0 combos 2c</div></div>
+    <div class="kpi"><div class="kpi-lbl">Score Promedio</div><div class="kpi-val">${avgScore}/100</div><div class="kpi-sub">${totHands.toLocaleString()} manos Goldfish simuladas</div></div>
+    <div class="kpi"><div class="kpi-lbl">Verificados Forge 4v4</div><div class="kpi-val">${forged.length}/${n}</div><div class="kpi-sub">Winrate medio 4v4: ${avgFg} (base mesa 25%)</div></div>
+    <div class="kpi"><div class="kpi-lbl">Ahorro Medio Budget</div><div class="kpi-val">${avgSave}</div><div class="kpi-sub">HiGHS MILP + Portfolio-VaR ≤ $500</div></div>`;
+}
+function copyMox(slug, mode){
+  const d=DECKS.find(x=>x.slug===slug);
+  const txt=mode==='bud'?d?.mox_bud_txt:(mode==='full'?d?.mox_full_txt:d?.mox_txt);
+  cpSafe(txt, 'Lista '+(mode==='bud'?'Budget':(mode==='full'?'Moxfield +#Tags':'Unlimited'))+' copiada ('+(d?.commander||slug)+')');
+}
+document.querySelectorAll('#cf-bar .cf-btn').forEach(btn=>btn.addEventListener('click',()=>{
+  const c=btn.dataset.c||'';
+  if(!c){selCols.clear();}
+  else{ if(selCols.has(c))selCols.delete(c); else selCols.add(c); }
+  document.querySelectorAll('#cf-bar .cf-btn').forEach(b=>{
+    const bc=b.dataset.c||'';
+    b.classList.toggle('active', bc===''?selCols.size===0:selCols.has(bc));
+  });
+  render();
+}));
+document.getElementById('mode-grid').onclick=()=>{viewMode='grid';document.getElementById('mode-grid').classList.add('active');document.getElementById('mode-tbl').classList.remove('active');render();};
+document.getElementById('mode-tbl').onclick=()=>{viewMode='tbl';document.getElementById('mode-tbl').classList.add('active');document.getElementById('mode-grid').classList.remove('active');render();};
+
+function render(){
+  const q=(qEl.value||'').trim().toLowerCase();
+  const mode=ciModeEl.value, cntF=ciCntEl.value, onlyFg=onlyForgeEl.checked;
+  let list=DECKS.filter(d=>{
+    if(onlyFg&&!(d.forge_n>0&&d.forge_wr!=null))return false;
+    const cc=colCount(d.ci);
+    if(cntF==='0'&&cc!==0)return false;
+    if(cntF==='1'&&cc!==1)return false;
+    if(cntF==='2'&&cc!==2)return false;
+    if(cntF==='3'&&cc!==3)return false;
+    if(cntF==='45'&&cc<4)return false;
+    if(selCols.size>0){
+      const dCols=new Set(cc===0?['C']:['W','U','B','R','G'].filter(c=>String(d.ci).toUpperCase().includes(c)));
+      if(mode==='exact'){ if(dCols.size!==selCols.size||[...selCols].some(c=>!dCols.has(c)))return false; }
+      else{ if([...selCols].some(c=>!dCols.has(c)))return false; }
+    }
+    return !q||d.commander.toLowerCase().includes(q)||String(d.ci).toLowerCase().includes(q)||d.slug.includes(q);
+  });
+  const sb=sortEl.value;
+  list=[...list].sort((a,b)=>{
+    if(sb==='score')return (b.score||0)-(a.score||0);
+    if(sb==='forge')return (b.forge_wr??-1)-(a.forge_wr??-1);
+    if(sb==='win_t7')return (b.win_t7||0)-(a.win_t7||0);
+    if(sb==='price')return (a.usd_bud??a.usd_unl??9999)-(b.usd_bud??b.usd_unl??9999);
+    if(sb==='name')return a.commander.localeCompare(b.commander);
     return String(b.updated).localeCompare(String(a.updated));
   });
-  cntPill.textContent = list.length + ' mazos publicados';
-  grid.innerHTML = list.map(d => {
-    const stCls = d.status === 'PASS' ? 'p-ok' : 'p-err';
-    const bCap = d.bud_cap || 500;
-    const kpi3 = d.forge_n > 0 && d.forge_wr != null
-      ? `<div class="kpi"><div class="kv">${d.forge_wr}%</div><div class="kl">Forge (${d.forge_n}g)</div></div>`
-      : `<div class="kpi"><div class="kv">${d.cast_rate}%</div><div class="kl">Cast en Curva</div></div>`;
-    return `<article class="card">
-      ${d.cmd_art ? `<img src="${esc(d.cmd_art)}" alt="" loading="lazy" onerror="this.style.display='none'" style="width:100%;height:126px;object-fit:cover;border-radius:10px;border:1px solid var(--border);"/>` : ''}
-      <div class="chd">
-        <div>
-          <div class="cname">${esc(d.commander)}</div>
-          <div class="sub">CI: ${esc(d.ci)} · Actualizado ${esc(d.updated)}</div>
+  cntPill.textContent=`${list.length} / ${DECKS.length} mazos`;
+  if(viewMode==='tbl'){
+    const rows=list.map(d=>`<tr>
+      <td><a href="decks/${encodeURIComponent(d.slug)}/report.html" style="font-weight:800;text-decoration:none;">${escH(d.commander)}</a></td>
+      <td><span class="pips">${pipsH(d.ci)}</span></td>
+      <td class="num"><strong>${d.score}</strong>/100</td>
+      <td class="num">${d.win_t7}%</td>
+      <td class="num">${d.resil}%</td>
+      <td class="num">${d.forge_n>0&&d.forge_wr!=null?d.forge_wr+'% ('+d.forge_n+'g)':'—'}</td>
+      <td class="num">$${Number(d.usd_unl||0).toFixed(0)}</td>
+      <td class="num">${d.usd_bud!=null?'$'+Number(d.usd_bud).toFixed(0):'—'}</td>
+      <td style="white-space:nowrap;"><a class="btn btn-sm btn-pri" href="decks/${encodeURIComponent(d.slug)}/index.html">Studio</a> <a class="btn btn-sm" href="decks/${encodeURIComponent(d.slug)}/diff.html">Diff</a> <button type="button" class="btn btn-sm" onclick="copyMox('${escH(d.slug)}','full')">+#Tags</button></td>
+    </tr>`).join('');
+    root.innerHTML=`<div class="tw"><table><thead><tr><th>Comandante</th><th>CI</th><th class="num">Score</th><th class="num">Win T7</th><th class="num">Resil.</th><th class="num">Forge 4v4</th><th class="num">Unl.</th><th class="num">Budget</th><th>Acciones</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    return;
+  }
+  root.innerHTML='<div class="hub-grid">'+list.map((d, idx)=>{
+    const bCap=d.bud_cap||500;
+    const save=d.usd_bud!=null?Math.max(0,d.usd_unl-d.usd_bud):0;
+    const k3=d.forge_n>0&&d.forge_wr!=null?`<div class="mk"><div class="mk-v">${d.forge_wr}%</div><div class="mk-l">Forge (${d.forge_n}g)</div></div>`:`<div class="mk"><div class="mk-v">${d.cast_rate}%</div><div class="mk-l">Cast Curva</div></div>`;
+    const primaryHref=`decks/${encodeURIComponent(d.slug)}/${d.has_rep?'report.html':'index.html'}`;
+    return `<article class="dcard${idx>=6?' deferred':''}">
+      <div class="dcard-media">
+        <img src="${escH(d.cmd_art)}" alt="" loading="${idx<4?'eager':'lazy'}" onerror="this.style.display='none'"/>
+        <div class="dcard-badges">
+          <span class="badge ${d.status==='PASS'?'b-ok':'b-err'}" style="background:rgba(7,11,20,.82);">${escH(d.status)} · ${d.score}/100</span>
         </div>
-        <span class="pill ${stCls}">${esc(d.status)} · ${d.score}/100</span>
+        <div class="dcard-title-ov">
+          <a class="card-link dcard-name" href="${primaryHref}">${escH(d.commander)}</a>
+          <div style="display:flex;align-items:center;gap:6px;font-size:11.5px;opacity:.92;"><span class="pips">${pipsH(d.ci)}</span><span>${escH(d.updated)}</span>${d.has_prior_diff?'<span class="badge b-acc" style="background:rgba(37,99,235,.32);color:#fff;">vs Anterior</span>':''}</div>
+        </div>
       </div>
-      <div class="kpis">
-        <div class="kpi"><div class="kv">${d.win_t7}%</div><div class="kl">Win / Letal T7</div></div>
-        <div class="kpi"><div class="kv">${d.resil}%</div><div class="kl">Resil. 1v3</div></div>
-        ${kpi3}
-      </div>
-      <div class="sub">
-        Unlimited: <strong>$${Number(d.usd_unl||0).toFixed(2)}</strong>
-        ${d.usd_bud != null ? ` · Budget $${bCap}: <strong>$${Number(d.usd_bud).toFixed(2)}</strong> (${d.score_bud}/100)` : ''}
-        ${d.hands ? ` · ${Number(d.hands).toLocaleString()} manos sim.` : ''}
-      </div>
-      <div class="acts">
-        ${d.has_dash ? `<a class="btn btn-pri" href="decks/${encodeURIComponent(d.slug)}/index.html">Studio Dashboard</a>` : ''}
-        ${d.has_diff ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/diff.html">Diff Budget</a>` : (d.has_dash && d.usd_bud != null ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/index.html#tab-diff">Diff Budget</a>` : '')}
-        ${d.mox_txt ? `<button type="button" class="btn" onclick="copyMox('${esc(d.slug)}', false)">Copiar Unl.</button>` : ''}
-        ${d.mox_bud_txt ? `<button type="button" class="btn" onclick="copyMox('${esc(d.slug)}', true)">Copiar $${bCap}</button>` : ''}
-        ${d.has_rep ? `<a class="btn" href="decks/${encodeURIComponent(d.slug)}/report.html">Reporte 3 Capas</a>` : ''}
+      <div class="dcard-body">
+        <div class="mini-kpis">
+          <div class="mk"><div class="mk-v">${d.win_t7}%</div><div class="mk-l">Win / Letal T7</div></div>
+          <div class="mk"><div class="mk-v">${d.resil}%</div><div class="mk-l">Resil. 1v3</div></div>
+          ${k3}
+        </div>
+        <div class="sub">
+          Unlimited <strong>$${Number(d.usd_unl||0).toFixed(0)}</strong>
+          ${d.usd_bud!=null?` · Budget $${bCap} <strong>$${Number(d.usd_bud).toFixed(0)}</strong>`+(save>=20?` <span class="badge b-ok">-$${save.toFixed(0)}</span>`:''):''}
+        </div>
+        <div class="dcard-acts">
+          <a class="btn btn-sm btn-pri" href="decks/${encodeURIComponent(d.slug)}/report.html">Historia &amp; Guía</a>
+          <a class="btn btn-sm" href="decks/${encodeURIComponent(d.slug)}/index.html">Studio 7-Tabs</a>
+          <a class="btn btn-sm" href="decks/${encodeURIComponent(d.slug)}/diff.html">Diff</a>
+          <button type="button" class="btn btn-sm" onclick="copyMox('${escH(d.slug)}','full')" title="Copiar con #Tags + Sideboard + Considering">Moxfield +#Tags</button>
+        </div>
       </div>
     </article>`;
-  }).join('');
+  }).join('')+'</div>';
 }
-qEl.addEventListener('input', render);
-sortEl.addEventListener('change', render);
-render();
+qEl.addEventListener('input',render); sortEl.addEventListener('change',render);
+ciModeEl.addEventListener('change',render); ciCntEl.addEventListener('change',render); onlyForgeEl.addEventListener('change',render);
+renderPortfolioKpis(); render();
 </script>
 </body>
 </html>

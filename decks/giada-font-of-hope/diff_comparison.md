@@ -1,6 +1,6 @@
 # Diferencias de Versiones — Giada, Font of Hope
 
-## Unlimited ($801.50) → Budget ($469.79) — Comparador Emparejado por Rol (9 cambios | Δ neto: $-331.71)
+## Unlimited ($810.64) → Budget ($473.44) — Comparador Emparejado por Rol (9 cambios | Δ neto: $-337.20)
 
 ### Cambios 1-a-1 dentro del mismo rol (3)
 | Rol | Sale (OUT) | USD | Entra (IN) | USD | ΔUSD | ΔMV | Justificación |

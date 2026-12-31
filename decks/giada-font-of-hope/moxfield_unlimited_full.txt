@@ -1,0 +1,109 @@
+1 Giada, Font of Hope #Commander
+1 Abandoned Air Temple #Lands #UtilityLand
+1 Akroma's Will #Protection #Finisher
+1 Angelic Sleuth #Draw
+1 Arcane Signet #Ramp
+1 Arch of Orazca #Lands #UtilityLand
+1 Archaeomancer's Map #Ramp #Tutor
+1 Archangel of Thune #Synergy
+1 Archangel of Tithes #Synergy
+1 Archivist of Oghma #Draw
+1 Authority of the Consuls #Synergy
+1 Avacyn, Angel of Hope #Finisher
+1 Battle Angels of Tyr #Ramp #Draw
+1 Bishop of Wings #Synergy
+1 Bruna, the Fading Light #Recursion #Finisher
+1 Cavern of Souls #Lands
+1 Clever Concealment #Protection
+1 Court of Grace #Draw
+1 Dawn of a New Age #Draw
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Emeria Shepherd #Recursion #Finisher
+1 Emeria's Call #MDFC #Protection
+1 Esper Sentinel #Draw
+1 Exemplar of Light #Draw
+1 Final Showdown #Wipe #Protection
+1 Firemane Commando #Draw
+1 Flare of Fortitude #Protection
+1 Flawless Maneuver #Protection
+1 Folk Hero #Draw
+1 Galadriel's Dismissal #Synergy
+1 Generous Gift #Removal
+1 Gisela, the Broken Blade #Synergy
+1 Gleaming Splendor #Ramp #Draw
+1 Herald of War #Ramp
+1 Herald's Horn #Ramp #Draw
+1 Land Tax #Ramp
+1 Linvala, Keeper of Silence #Synergy
+1 Luminarch Ascension #Synergy
+1 Lyra Dawnbringer #Synergy
+1 Lyra, Archangel of Dawn #Synergy
+1 Minas Tirith #Lands #UtilityLand
+1 Monumental Henge #Lands
+1 Mother of Runes #Protection
+1 Nykthos, Shrine to Nyx #Lands
+1 Ob Nixilis, the Ascended #Finisher
+1 Path to Exile #Removal
+1 Pearl Medallion #Ramp
+24 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Razorgrass Ambush #MDFC #Removal
+1 Resplendent Angel #Synergy
+1 Restoration Magic #Protection
+1 Righteous Valkyrie #Finisher
+1 Roaming Throne #Synergy
+1 Scavenger Grounds #Lands #UtilityLand
+1 Sephara, Sky's Blade #Finisher
+1 Serra Ascendant #Synergy
+1 Serra Paragon #Recursion
+1 Serra's Emissary #Protection #Finisher
+1 Sol Ring #Ramp
+1 Solitude #Synergy
+1 Split Up #Synergy
+1 Starfield Shepherd #Ramp
+1 Starnheim Aspirant #Ramp
+1 Stroke of Midnight #Removal
+1 Swords to Plowshares #Removal
+1 The Mind Stone #Ramp
+1 Thraben Charm #Removal #Finisher
+1 Three Tree City #Lands #UtilityLand
+1 Trouble in Pairs #Draw
+1 Urza's Incubator #Ramp
+1 Valkyrie Harbinger #Finisher
+1 War Room #Lands #UtilityLand
+1 Wayfarer's Bauble #Ramp
+1 Winds of Abandon #Removal
+1 Witch Enchanter #MDFC #Removal
+1 Youthful Valkyrie #Synergy
+
+SIDEBOARD:
+1 Inspiring Overseer #BudgetSwap #Draw
+1 Valorous Stance #BudgetSwap #Protection #Removal
+1 Aurelia's Vindicator #BudgetSwap #Synergy
+1 Angel of Finality #BudgetSwap #HateTech
+1 Destroy Evil #BudgetSwap #Removal
+1 Invoke the Divine #BudgetSwap #Removal
+1 Angel of Vitality #BudgetSwap #Synergy
+1 Angel of Sanctions #BudgetSwap #Removal
+1 Teferi's Protection #MetaTech #Protection
+1 The Book of Exalted Deeds #MetaTech #HateTech
+1 Farewell #MetaTech #Wipe #HateTech
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Fateful Absence #VerifiedAlt #Removal #Draw
+1 Erode #VerifiedAlt #Removal
+1 Inspiring Overseer #VerifiedAlt #Draw
+1 Bonders' Enclave #VerifiedAlt #Lands #UtilityLand
+1 Aurelia's Vindicator #VerifiedAlt #Synergy
+1 Seraph Sanctuary #RunnerUp #Lands
+1 Emeria, the Sky Ruin #RunnerUp #Lands
+1 Angel of Jubilation #RunnerUp #HateTech
+1 Smothering Tithe #RunnerUp #Ramp
+1 Angel of Destiny #RunnerUp #Finisher
+1 Angelic Field Marshal #RunnerUp #Synergy
+1 Lightning Greaves #RunnerUp #Synergy
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Path of Ancestry #RunnerUp #Lands
+1 Metropolis Reformer #RunnerUp #Synergy
+1 Sunblast Angel #RunnerUp #Finisher

@@ -1,7 +1,7 @@
 # Reporte Ejecutivo 3 Capas — Giada, Font of Hope
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Unlimited rinde **31.25%** vs Budget **18.75%** en Forge 4v4 por **+$331.71** de diferencia (Score 88/100 vs 87/100).
+> **¿Unlimited o Budget?** Unlimited rinde **31.25%** vs Budget **18.75%** en Forge 4v4 por **+$337.20** de diferencia (Score 88/100 vs 87/100).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **88/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~8 de cada 10 partidas (76.8%)** (con protección en mano: **~6 de cada 10 partidas (61.3%)**; turno letal promedio: **T6.72**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (94.4%)** (retraso medio **0.08 turnos**, **38 tierras efectivas**, **0 taplands**).
@@ -10,7 +10,7 @@
 - **Comparativo 4v4 Unlimited vs Budget:** Unlimited **31.25%** (5/16) vs Budget **18.75%** (3/16) · Δ=-12.5 pp (p=0.6851).
 - **Experiencia en mesa física:** Fricción **49.5/100** (DFCs=5, Shuffles=4, Contadores=2) | Cartas de alto Salt: **1** | Volatilidad de precio 7d: **±$48.64**.
 - **Track Budget:** **$469.79** | Score **87/100** | Cierre T7 **67.3%** | Resiliencia **89.9%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,500,000 manos simuladas** · **32 partidas Forge 4v4** · **435.85 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,500,000 manos simuladas** · **32 partidas Forge 4v4** · **437.9 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -45,6 +45,9 @@
 | Final Deep Validation | `SKIPPED` | 0 s | Reused Stage 2 Deep pass (deck unchanged) |
 | Budget MILP + Gate | `OK` | 23.34 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
 | Forge 360 A/B Comparison | `OK` | 391.03 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.55 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 0.74 s | Zero-CDN v9.5.0 HTML |
+| Publish Static Hub | `OK` | 0.72 s | Local Hub Built |
 </details>
 
 ### Entregables Generados
@@ -52,6 +55,7 @@
 - Lista Budget con links Scryfall + bloque Moxfield: [decklist_budget500.md](decklist_budget500.md)
 - Comparativa exacta Out/In: [diff_comparison.md](diff_comparison.md)
 - Resumen compacto para chat: [chat_summary.md](chat_summary.md)
+- Moxfield Primer listo para pegar: [primer_moxfield.md](primer_moxfield.md)
 
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
