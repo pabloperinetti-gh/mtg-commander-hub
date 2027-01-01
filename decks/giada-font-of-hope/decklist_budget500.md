@@ -1,4 +1,4 @@
-# Giada, Font of Hope — Track Budget
+# auto_20261229_1401_budget500 — Track Budget
 
 - **Cartas:** 100 | **Tierras:** 35 frontales + 3 MDFCs = **38 efectivas** | **Precio estimado (paper cheapest):** $473.44
 - **Estado:** `PASS` | **Score:** **87/100** | **WinT7:** 67.3% (c/Prot 58.6%) | **Resiliencia 4v4:** 89.9% | **Cast en curva:** 94.6%

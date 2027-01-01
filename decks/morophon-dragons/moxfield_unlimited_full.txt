@@ -1,0 +1,140 @@
+1 Morophon, the Boundless #Commander
+1 Akroma's Will #Protection #Finisher
+1 Ancient Copper Dragon #Ramp #Finisher
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Arid Mesa #Lands #UtilityLand
+1 Assassin's Trophy #Removal
+1 Atarka, World Render #Finisher
+1 Badlands #Lands
+1 Bayou #Lands
+1 Betor, Kin to All #Draw #Finisher
+1 Birds of Paradise #Ramp
+1 Blood Crypt #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boros Charm #Protection #Removal
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Breeding Pool #Lands
+1 Call the Spirit Dragons #Finisher
+1 Cavern of Souls #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Crux of Fate #Synergy
+1 Deadly Rollick #Removal
+1 Deflecting Swat #Synergy
+1 Delighted Halfling #Ramp
+1 Dovin's Veto #Protection
+1 Dragon Tempest #Synergy
+1 Dragonlord Dromoka #HateTech #Finisher
+1 Dragon's Hoard #Ramp #Draw
+1 Exotic Orchard #Lands
+1 Feral Deathgorger // Dusk Sight #Draw #Finisher
+1 Fist of Suns #Synergy
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Garruk's Uprising #Draw
+1 Goldspan Dragon #Ramp
+1 Haven of the Spirit Dragon #Lands
+1 Herald's Horn #Ramp #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Ignoble Hierarch #Ramp
+1 Island #Lands
+1 Korlessa, Scale Singer #Synergy
+1 Maelstrom of the Spirit Dragon #Lands #UtilityLand
+1 Mana Confluence #Lands
+1 Marang River Regent // Coil and Catch #Draw #Finisher
+1 Miirym, Sentinel Wyrm #Finisher
+1 Misty Rainforest #Lands #UtilityLand
+1 Mox Jasper #Ramp
+1 Mystic Remora #Draw
+1 Nature's Lore #Ramp
+1 Nicol Bolas, the Ravager // Nicol Bolas, the Arisen #Removal #Draw
+1 Old Gnawbone #Ramp #Finisher
+1 Overgrown Tomb #Lands
+1 Patchwork Banner #Ramp
+1 Plateau #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Reflecting Pool #Lands
+1 Rith, Liberated Primeval #Synergy
+1 Rivaz of the Claw #Recursion
+1 Roaming Throne #Synergy
+1 Sacred Foundry #Lands
+1 Sarkhan, Soul Aflame #Ramp
+1 Savannah #Lands
+1 Scalding Tarn #Lands #UtilityLand
+1 Scaled Nurturer #Ramp
+1 Scavenger Regent // Exude Toxin #Synergy
+1 Scion of the Ur-Dragon #Tutor
+1 Scrubland #Lands
+1 Shiko, Paragon of the Way #Removal
+1 Sol Ring #Ramp
+1 Steam Vents #Lands
+1 Stomping Ground #Lands
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Taiga #Lands
+1 Temple Garden #Lands
+1 Temur Ascendancy #Draw
+1 Terror of the Peaks #Finisher
+1 The Ur-Dragon #Ramp #Finisher
+1 Three Visits #Ramp
+1 Tiamat #Tutor #Finisher
+1 Tropical Island #Lands
+1 Tundra #Lands
+1 Two-Headed Hellkite #Draw #Finisher
+1 Underground Sea #Lands
+1 Up the Beanstalk #Draw
+1 Ureni of the Unwritten #Finisher
+1 Urza's Incubator #Ramp
+1 Vandalblast #Removal
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Volcanic Island #Lands
+1 Watery Grave #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Zurgo and Ojutai #Draw
+
+SIDEBOARD:
+1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
+1 Fetid Heath #BudgetSwap #Lands
+1 Rugged Prairie #BudgetSwap #Lands
+1 Forest #BudgetSwap #Lands
+1 Temple of the Dragon Queen #BudgetSwap #Lands
+1 Shivan Reef #BudgetSwap #Lands
+1 Twilight Mire #BudgetSwap #Lands
+1 Shadowblood Ridge #BudgetSwap #Lands
+1 Mossfire Valley #BudgetSwap #Lands
+1 Prairie Stream #BudgetSwap #Lands
+1 Vicious Rivalry #MetaTech #Wipe
+1 Teferi's Protection #MetaTech #Protection
+
+CONSIDERING:
+1 Mountain #VerifiedAlt #Lands
+1 Chromatic Lantern #RunnerUp #Ramp
+1 Niv-Mizzet Reborn #RunnerUp #Synergy
+1 Jodah, Archmage Eternal #RunnerUp #Synergy
+1 Bladewing the Risen #RunnerUp #Recursion #Finisher
+1 Klauth, Unrivaled Ancient #RunnerUp #Finisher
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Kindred Discovery #RunnerUp #Draw
+1 Ancient Silver Dragon #RunnerUp #Draw #Finisher
+1 The World Tree #RunnerUp #Lands #UtilityLand
+1 Dragonlord's Servant #RunnerUp #Ramp
+1 Karrthus, Tyrant of Jund #RunnerUp #Finisher
+1 Dragonspeaker Shaman #RunnerUp #Ramp
+1 Scion of Draco #RunnerUp #Finisher
+1 Faeburrow Elder #RunnerUp #Ramp
+1 Twinflame Tyrant #RunnerUp #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Anguished Unmaking #FromPrevious #Removal
+1 Beast Within #FromPrevious #Removal
+1 Blasphemous Act #FromPrevious #Synergy
+1 Blind Obedience #FromPrevious #Synergy
+1 Bloom Tender #FromPrevious #Ramp
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #FromPrevious #Removal
+1 Eiganjo, Seat of the Empire #FromPrevious #Lands #UtilityLand

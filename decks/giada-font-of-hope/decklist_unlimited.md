@@ -1,7 +1,7 @@
-# Giada, Font of Hope — Track Unlimited
+# auto_20261229_1401 — Track Unlimited
 
 - **Cartas:** 100 | **Tierras:** 35 frontales + 3 MDFCs = **38 efectivas** | **Precio estimado (paper cheapest):** $810.64
-- **Estado:** `PASS` | **Score:** **88/100** | **WinT7:** 76.8% (c/Prot 61.3%) | **Resiliencia 4v4:** 91.8% | **Cast en curva:** 94.4%
+- **Estado:** `?` | **Score:** **88/100** | **WinT7:** 76.8% (c/Prot 61.3%) | **Resiliencia 4v4:** 91.8% | **Cast en curva:** 94.4%
 - **Forge 360° 4v4 (Reglas Completas):** **31.25%** (5/16 vs 25% mesa | CI95 [14.2, 55.6]% | Cobertura `360_CR_FULL`)
 
 ## Commander (1)

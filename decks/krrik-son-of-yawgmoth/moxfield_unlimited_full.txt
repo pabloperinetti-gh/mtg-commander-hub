@@ -1,0 +1,108 @@
+1 K'rrik, Son of Yawgmoth #Commander
+1 Aetherflux Reservoir #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 Animate Dead #Synergy
+1 Arcane Signet #Ramp
+1 Beseech the Mirror #Tutor
+1 Beseech the Queen #Synergy
+1 Bitter Triumph #Removal
+1 Black Market Connections #Ramp #Draw
+1 Blood Celebrant #Ramp
+1 Blood Pet #Ramp
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Buried Alive #Tutor
+1 Cabal Ritual #Ramp
+1 Castle Locthwain #Lands #UtilityLand
+1 City of Traitors #Lands
+1 Cling to Dust #Draw #Recursion
+1 Consuming Corruption #Synergy
+1 Cremate #Draw
+1 Crypt Ghast #Synergy
+1 Crystal Vein #Lands
+1 Culling the Weak #Ramp
+1 Damnation #Wipe
+1 Dance of the Dead #Synergy
+1 Dark Petition #Ramp #Tutor
+1 Dark Ritual #Ramp
+1 Dauthi Voidwalker #Synergy
+1 Deadly Rollick #Removal
+1 Demonic Counsel #Synergy
+1 Dismember #Removal
+1 Exsanguinate #Finisher
+1 Feed the Swarm #Removal
+1 Feign Death #Synergy
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Go for the Throat #Synergy
+1 Gray Merchant of Asphodel #Finisher
+1 Insatiable Avarice #Tutor
+1 Jet Medallion #Ramp
+1 Kokusho, the Evening Star #Finisher
+1 Lake of the Dead #Lands
+1 Lotus Petal #Ramp
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Mithril Coat #Synergy
+1 Night's Whisper #Draw
+1 Not Dead After All #Synergy
+1 Nykthos, Shrine to Nyx #Lands
+1 Oblivion's Hunger #Protection #Draw
+1 Phyrexian Tower #Lands
+1 Qarsi Revenant #Synergy
+1 Rain of Filth #Ramp
+1 Reanimate #Synergy
+1 Sacrifice #Synergy
+1 Sangromancer #Synergy
+1 Saw in Half #Removal
+1 Scarab Feast #Synergy
+1 Season of Loss #Draw #Finisher
+1 Sensei's Divining Top #Draw
+1 Sheoldred, the Apocalypse #Draw
+1 Shredder's Technique #Removal
+1 Skirge Familiar #Ramp
+1 Snuff Out #Synergy
+1 Sol Ring #Ramp
+1 Supernatural Stamina #Synergy
+27 Swamp #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 The Meathook Massacre #Finisher
+1 Torment of Hailfire #Finisher
+1 Undying Malice #Synergy
+1 Unmarked Grave #Synergy
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Vampire Nighthawk #Synergy
+1 Vilis, Broker of Blood #Removal #Finisher
+1 Wishclaw Talisman #Tutor
+1 Withering Torment #Removal
+
+SIDEBOARD:
+1 Vexing Bauble #BudgetSwap #Draw
+1 Titan's Presence #BudgetSwap #Removal
+1 Hoarding Broodlord #BudgetSwap #Tutor #Finisher
+1 Necropotence #MetaTech #Synergy
+1 Balthor the Defiled #MetaTech #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Cut Down #VerifiedAlt #Removal
+1 Bile Blight #VerifiedAlt #Synergy
+1 Grasp of Darkness #VerifiedAlt #Removal
+1 Fade from Memory #VerifiedAlt #Synergy
+1 Invoke Despair #VerifiedAlt #Draw
+1 Chainer, Dementia Master #RunnerUp #Synergy
+1 Necrotic Ooze #RunnerUp #Synergy
+1 Asmodeus the Archfiend #RunnerUp #Draw
+1 Peer into the Abyss #RunnerUp #Synergy
+1 Final Parting #RunnerUp #Synergy
+1 Vile Entomber #RunnerUp #Tutor
+1 Entomb #RunnerUp #Tutor
+1 Fleshwrither #RunnerUp #Synergy
+1 Mana Vault #RunnerUp #Ramp
+1 Demonic Tutor #RunnerUp #Tutor
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Blast Zone #FromPrevious #Lands
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Bubbling Muck #FromPrevious #Synergy
+1 Cabal Coffers #FromPrevious #Lands
+1 Cabal Stronghold #FromPrevious #Lands
+1 Cavern of Souls #FromPrevious #Lands

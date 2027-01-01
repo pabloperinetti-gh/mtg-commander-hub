@@ -1,0 +1,110 @@
+1 Krenko, Mob Boss #Commander
+1 Abrade #Removal
+1 Arcane Signet #Ramp
+1 Arena of Glory #Lands
+1 Barbarian Ring #Lands
+1 Battle Hymn #Ramp
+1 Boggart Shenanigans #Synergy
+1 Brightstone Ritual #Ramp
+1 Castle Embereth #Lands #UtilityLand
+1 Cavern of Souls #Lands
+1 Chaos Warp #Synergy
+1 Conspicuous Snoop #Synergy
+1 Dark-Dweller Oracle #Draw
+1 Deflecting Swat #Synergy
+1 Den of the Bugbear #Lands
+1 Eldrazi Monument #Synergy
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki #Ramp
+1 Gempalm Incinerator #Synergy
+1 General Kreat, the Boltbringer #Synergy
+1 Goblin Bombardment #Removal
+1 Goblin Chieftain #Synergy
+1 Goblin Chirurgeon #Synergy
+1 Goblin Cratermaker #Removal
+1 Goblin King #Synergy
+1 Goblin Lackey #Synergy
+1 Goblin Matron #Synergy
+1 Goblin Recruiter #Synergy
+1 Goblin Ringleader #Synergy
+1 Goblin Sharpshooter #Removal
+1 Goblin Trashmaster #Removal
+1 Goblin War Strike #Synergy
+1 Goblin Warchief #Ramp
+1 Goblin Welder #Synergy
+1 Goro-Goro, Disciple of Ryusei #Synergy
+1 Grenzo, Havoc Raiser #Synergy
+1 Hexing Squelcher #Synergy
+1 Hobgoblin Bandit Lord #Finisher
+1 Howlsquad Heavy #Ramp
+1 Impact Tremors #Synergy
+1 Imperial Recruiter #Tutor
+1 Impulsive Pilferer #Ramp #Recursion
+1 Kiki-Jiki, Mirror Breaker #Synergy
+1 Krenko, Tin Street Kingpin #Synergy
+1 Legion Loyalist #Synergy
+1 Mithril Coat #Synergy
+1 Mogg Fanatic #Removal
+1 Mogg War Marshal #Synergy
+1 Moria Marauder #Draw #Finisher
+24 Mountain #Lands
+1 Muxus, Goblin Grandee #Finisher
+1 Nykthos, Shrine to Nyx #Lands
+1 Pashalik Mons #Removal
+1 Pinnacle Monk // Mystic Peak #MDFC #Ramp
+1 Purphoros, God of the Forge #Synergy
+1 Pyroblast #Protection #Removal
+1 Reckless Lackey #Ramp #Draw
+1 Red Elemental Blast #Protection
+1 Ruby Medallion #Ramp
+1 Rundvelt Hordemaster #Synergy
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass #MDFC #Ramp
+1 Skirk Prospector #Ramp
+1 Skullclamp #Draw
+1 Sokenzan, Crucible of Defiance #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Spikefield Hazard // Spikefield Cave #MDFC #Removal
+1 Sting, the Glinting Dagger #Synergy
+1 Stone of Erech #Draw #HateTech
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Swiftfoot Boots #Synergy
+1 Thousand-Year Elixir #Synergy
+1 Three Tree City #Lands #UtilityLand
+1 Tibalt's Trickery #Protection
+1 Untimely Malfunction #Protection #Removal
+1 Valakut Awakening // Valakut Stoneforge #MDFC #Ramp
+1 Vandalblast #Removal
+1 War Room #Lands #UtilityLand
+1 Wild Magic Surge #Removal
+
+SIDEBOARD:
+1 Torch Courier #BudgetSwap #Synergy
+1 Mogg Salvage #BudgetSwap #Removal
+1 The One Ring #MetaTech #Protection #Draw
+1 Goblin Piledriver #MetaTech #Protection
+1 Goblin Wizard #MetaTech #Protection
+1 Underworld Breach #MetaTech #Recursion
+
+CONSIDERING:
+1 Hanweir Battlements #VerifiedAlt #Lands
+1 Fountainport #VerifiedAlt #Lands #UtilityLand
+1 Wasteland #VerifiedAlt #Lands #UtilityLand
+1 Strip Mine #VerifiedAlt #Lands #UtilityLand
+1 Lightning Greaves #RunnerUp #Synergy
+1 Thornbite Staff #RunnerUp #Removal
+1 Umbral Mantle #RunnerUp #Synergy
+1 Staff of Domination #RunnerUp #Draw
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Jeska's Will #RunnerUp #Ramp #Draw
+1 Marvin, Murderous Mimic #RunnerUp #Synergy
+1 Mana Echoes #RunnerUp #Synergy
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Gamble #RunnerUp #Tutor
+1 Shared Animosity #RunnerUp #Synergy
+1 Warren Instigator #RunnerUp #Finisher
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Basilisk Collar #FromPrevious #Synergy
+1 Blasphemous Act #FromPrevious #Synergy
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Buried Ruin #FromPrevious #Lands
+1 Champion's Helm #FromPrevious #Synergy
+1 Chaosphere #FromPrevious #Synergy

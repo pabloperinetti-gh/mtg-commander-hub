@@ -1,4 +1,28 @@
-# Diferencias de Versiones — Giada, Font of Hope
+# Diferencias de Versiones — giada-font-of-hope
+
+## Lista Anterior (moxfield_previous) → Rebuild Nuevo (84 conservadas | 16 salidas → 14 entradas)
+| Rol | Sale (Anterior) | Entra (Rebuild) | ΔUSD | ΔMV | Justificación |
+|---|---|---|---:|---:|---|
+| #Synergy | [Norn's Choirmaster](https://scryfall.com/card/fdc/41/norns-choirmaster) | [Bishop of Wings](https://scryfall.com/card/m20/8/bishop-of-wings) | $-2.40 | -3 | Baja curva (ΔMV -3) · MVP empírico (Ablation +2.0) |
+| #Synergy | [Exalted Sunborn](https://scryfall.com/card/eoe/15/exalted-sunborn) | [Luminarch Ascension](https://scryfall.com/card/a25/23/luminarch-ascension) | $-8.12 | -3 | Baja curva (ΔMV -3) |
+| #Removal | [Razorgrass Ambush // Razorgrass Field](https://scryfall.com/card/mh3/238/razorgrass-ambush-razorgrass-field) | [Razorgrass Ambush](https://scryfall.com/card/mh3/238/razorgrass-ambush-razorgrass-field) | $+0.00 | +0 | Upgrade directo en rol #Removal para consistencia 4v4 |
+| #Removal | [Witch Enchanter // Witch-Blessed Meadow](https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow) | [Witch Enchanter](https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow) | $+0.00 | +0 | Upgrade directo en rol #Removal para consistencia 4v4 |
+| #Recursion | [Angel of Indemnity](https://scryfall.com/card/soc/133/angel-of-indemnity) | — | $-0.36 | -6 | Recorte estructural en #Recursion para reforzar slots prioritarios |
+| #Ramp | [Fellwar Stone](https://scryfall.com/card/frc/57/fellwar-stone) | [The Mind Stone](https://scryfall.com/card/msh/21/the-mind-stone) | $+53.29 | +0 | MVP empírico (Ablation +2.9) |
+| #Ramp | [Sword of the Animist](https://scryfall.com/card/cmm/413/sword-of-the-animist) | [Wayfarer's Bauble](https://scryfall.com/card/plst/M3C-315/wayfarers-bauble) | $-1.74 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +5.9) |
+| #Protection | [Emeria's Call // Emeria, Shattered Skyclave](https://scryfall.com/card/znr/12/emerias-call-emeria-shattered-skyclave) | [Emeria's Call](https://scryfall.com/card/znr/12/emerias-call-emeria-shattered-skyclave) | $+0.00 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Protection | [Giver of Runes](https://scryfall.com/card/mh1/13/giver-of-runes) | — | $-6.69 | -1 | Recorte estructural en #Protection para reforzar slots prioritarios |
+| #Lands | [Seraph Sanctuary](https://scryfall.com/card/ddq/33/seraph-sanctuary) | [Arch of Orazca](https://scryfall.com/card/lcc/319/arch-of-orazca) | $-0.08 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Federation Outpost](https://scryfall.com/card/trk/282/federation-outpost) | [Plains](https://scryfall.com/card/mdd/292/plains) | $-1.13 | +0 | Estreno/spoiler reciente de alto impacto |
+| #Lands | [Emeria, the Sky Ruin](https://scryfall.com/card/soc/368/emeria-the-sky-ruin) | — | $-8.30 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
+| #HateTech | [The Book of Exalted Deeds](https://scryfall.com/card/afr/4/the-book-of-exalted-deeds) | — | $-8.58 | -3 | Recorte estructural en #HateTech para reforzar slots prioritarios |
+| #Finisher | [Sigarda's Vanguard](https://scryfall.com/card/mic/8/sigardas-vanguard) | — | $-1.51 | -5 | Recorte estructural en #Finisher para reforzar slots prioritarios |
+| #Finisher | [Steel Seraph](https://scryfall.com/card/bro/38/steel-seraph) | — | $-1.58 | -6 | Recorte estructural en #Finisher para reforzar slots prioritarios |
+| #Draw | [Chivalric Alliance](https://scryfall.com/card/moc/11/chivalric-alliance) | [Archivist of Oghma](https://scryfall.com/card/clb/4/archivist-of-oghma) | $-9.24 | +0 | MVP empírico (Ablation +5.1) |
+| #Synergy | — | [Authority of the Consuls](https://scryfall.com/card/fdn/137/authority-of-the-consuls) | $+5.31 | +1 | Refuerzo estructural en #Synergy |
+| #Draw | — | [Court of Grace](https://scryfall.com/card/cmr/16/court-of-grace) | $+1.01 | +4 | MVP empírico (Ablation +4.7) |
+| #Draw | — | [Dawn of a New Age](https://scryfall.com/card/hoc/162/dawn-of-a-new-age) | $+2.94 | +2 | MVP empírico (Ablation +3.9) |
+| #Wipe | — | [Final Showdown](https://scryfall.com/card/otj/11/final-showdown) | $+4.02 | +1 | Refuerzo estructural en #Wipe |
 
 ## Unlimited ($810.64) → Budget ($473.44) — Comparador Emparejado por Rol (9 cambios | Δ neto: $-337.20)
 

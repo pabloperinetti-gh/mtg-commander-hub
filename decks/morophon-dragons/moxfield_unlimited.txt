@@ -1,0 +1,100 @@
+1 Morophon, the Boundless
+1 Akroma's Will
+1 Ancient Copper Dragon
+1 Arcane Denial
+1 Arcane Signet
+1 Arid Mesa
+1 Assassin's Trophy
+1 Atarka, World Render
+1 Badlands
+1 Bayou
+1 Betor, Kin to All
+1 Birds of Paradise
+1 Blood Crypt
+1 Bloodstained Mire
+1 Boggart Trawler // Boggart Bog
+1 Boros Charm
+1 Boseiju, Who Endures
+1 Breeding Pool
+1 Call the Spirit Dragons
+1 Cavern of Souls
+1 City of Brass
+1 Clever Concealment
+1 Command Tower
+1 Crux of Fate
+1 Deadly Rollick
+1 Deflecting Swat
+1 Delighted Halfling
+1 Dovin's Veto
+1 Dragon Tempest
+1 Dragonlord Dromoka
+1 Dragon's Hoard
+1 Exotic Orchard
+1 Feral Deathgorger // Dusk Sight
+1 Fist of Suns
+1 Flawless Maneuver
+1 Flooded Strand
+1 Garruk's Uprising
+1 Goldspan Dragon
+1 Haven of the Spirit Dragon
+1 Herald's Horn
+1 Heritage Reclamation
+1 Heroic Intervention
+1 Ignoble Hierarch
+1 Island
+1 Korlessa, Scale Singer
+1 Maelstrom of the Spirit Dragon
+1 Mana Confluence
+1 Marang River Regent // Coil and Catch
+1 Miirym, Sentinel Wyrm
+1 Misty Rainforest
+1 Mox Jasper
+1 Mystic Remora
+1 Nature's Lore
+1 Nicol Bolas, the Ravager // Nicol Bolas, the Arisen
+1 Old Gnawbone
+1 Overgrown Tomb
+1 Patchwork Banner
+1 Plateau
+1 Polluted Delta
+1 Reflecting Pool
+1 Rith, Liberated Primeval
+1 Rivaz of the Claw
+1 Roaming Throne
+1 Sacred Foundry
+1 Sarkhan, Soul Aflame
+1 Savannah
+1 Scalding Tarn
+1 Scaled Nurturer
+1 Scavenger Regent // Exude Toxin
+1 Scion of the Ur-Dragon
+1 Scrubland
+1 Shiko, Paragon of the Way
+1 Sol Ring
+1 Steam Vents
+1 Stomping Ground
+1 Swan Song
+1 Swords to Plowshares
+1 Taiga
+1 Temple Garden
+1 Temur Ascendancy
+1 Terror of the Peaks
+1 The Ur-Dragon
+1 Three Visits
+1 Tiamat
+1 Tropical Island
+1 Tundra
+1 Two-Headed Hellkite
+1 Underground Sea
+1 Up the Beanstalk
+1 Ureni of the Unwritten
+1 Urza's Incubator
+1 Vandalblast
+1 Veil of Summer
+1 Verdant Catacombs
+1 Volcanic Island
+1 Watery Grave
+1 Windswept Heath
+1 Witch Enchanter // Witch-Blessed Meadow
+1 Wooded Foothills
+1 Zurgo and Ojutai

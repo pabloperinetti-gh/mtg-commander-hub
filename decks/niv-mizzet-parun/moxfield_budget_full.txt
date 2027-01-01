@@ -1,0 +1,134 @@
+1 Niv-Mizzet, Parun #Commander
+1 Aetherize #Synergy
+1 An Offer You Can't Refuse #Protection
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Archmage Emeritus #Draw
+1 Artist's Talent #Ramp #Draw
+1 Baral, Chief of Compliance #Ramp #Draw
+1 Basilisk Collar #Synergy
+1 Birgi, God of Storytelling // Harnfel, Horn of Bounty #Ramp #Draw
+1 Bloodstained Mire #Lands #UtilityLand
+1 Brainstorm #Draw
+1 Cascade Bluffs #Lands
+1 Cephalid Coliseum #Lands
+1 Chain of Vapor #Synergy
+1 Chandra's Ignition #Finisher
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Consider #Draw
+1 Counterspell #Protection
+1 Crystalline Crawler #Ramp
+1 Delay #Protection
+1 Dragonologist #Draw
+1 Electrostatic Infantry #Synergy
+1 Exotic Orchard #Lands
+1 Faithless Looting #Draw #Recursion
+1 Fellwar Stone #Ramp
+1 Ferrous Lake #Lands
+1 Fiery Inscription #Synergy
+1 Fiery Islet #Lands #UtilityLand
+1 Flame of Anor #Removal
+1 Flooded Strand #Lands #UtilityLand
+1 Flusterstorm #Protection
+1 Force of Negation #Protection
+1 Frantic Search #Draw
+1 Gitaxian Probe #Draw
+1 Harmonic Prodigy #Synergy
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+1 Into the Flood Maw #Synergy
+5 Island #Lands
+1 Izzet Signet #Ramp
+1 Lotus Bloom #Synergy
+1 March of Swirling Mist #Protection
+1 Mizzix's Mastery #Synergy
+1 Monument to Endurance #Ramp #Draw
+6 Mountain #Lands
+1 Mystic Remora #Draw
+1 Mystic Sanctuary #Lands
+1 Naktamun Lorespinner // Wheel of Fortune #Synergy
+1 Niv-Mizzet, the Firemind #Removal #Draw
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Overload #Removal
+1 Pact of Negation #Protection
+1 Pentad Prism #Ramp
+1 Ponder #Draw
+1 Pongify #Removal
+1 Preordain #Draw
+1 Prismari Charm #Draw
+1 Prismari Command #Removal
+1 Pyroblast #Protection #Removal
+1 Rapid Hybridization #Removal
+1 Redirect Lightning #Protection
+1 Reflecting Pool #Lands
+1 Riverglide Pathway // Lavaglide Pathway #Lands
+1 Riverpyre Verge #Lands
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass #MDFC #Ramp
+1 Shivan Reef #Lands
+1 Shore Up #Protection
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Siren Stormtamer #Protection
+1 Slip Out the Back #Synergy
+1 Snap #Synergy
+1 Snapback #Synergy
+1 Sol Ring #Ramp
+1 Soul-Guide Lantern #Draw
+1 Spirebluff Canal #Lands
+1 Steam Vents #Lands
+1 Stormcarved Coast #Lands
+1 Storm-Kiln Artist #Ramp
+1 Strike It Rich #Ramp #Recursion
+1 Sulfur Falls #Lands
+1 Swan Song #Protection
+1 Talisman of Creativity #Ramp
+1 Training Center #Lands
+1 Untimely Malfunction #Protection #Removal
+1 Valakut Awakening // Valakut Stoneforge #MDFC #Ramp
+1 Vandalblast #Removal
+1 Veyran, Voice of Duality #Synergy
+1 Wheel of Misfortune #Finisher
+1 Windfall #Synergy
+1 Wooded Foothills #Lands #UtilityLand
+
+SIDEBOARD:
+1 Volcanic Island #UpgradeTarget #Lands
+1 Wheel of Fortune #UpgradeTarget #Synergy
+1 Vivi Ornitier #UpgradeTarget #Synergy
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Lotus Petal #UpgradeTarget #Ramp
+1 Wan Shi Tong, Librarian #UpgradeTarget #Draw
+1 Polluted Delta #UpgradeTarget #Lands #UtilityLand
+1 Deflecting Swat #UpgradeTarget #Synergy
+1 Ragavan, Nimble Pilferer #UpgradeTarget #Ramp
+1 Sea Gate Restoration // Sea Gate, Reborn #UpgradeTarget #MDFC #Ramp
+1 The One Ring #MetaTech #Protection #Draw
+1 Underworld Breach #MetaTech #Recursion
+1 Crackling Drake #MetaTech #Draw
+
+CONSIDERING:
+1 Boomerang Basics #VerifiedAlt #Draw
+1 Blink of an Eye #VerifiedAlt #Draw
+1 Curiosity #RunnerUp #Draw
+1 Ophidian Eye #RunnerUp #Draw
+1 Tandem Lookout #RunnerUp #Draw
+1 Rhystic Study #RunnerUp #Draw
+1 Mystical Tutor #RunnerUp #Tutor
+1 Force of Will #RunnerUp #Protection
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Fierce Guardianship #RunnerUp #Protection
+1 Dispel #RunnerUp #Protection
+1 Mana Drain #RunnerUp #Protection
+1 Chrome Mox #RunnerUp #Ramp
+1 Misdirection #RunnerUp #Protection
+1 Gamble #RunnerUp #Tutor
+1 Dragonologist #RunnerUp #Draw
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Blasphemous Act #FromPrevious #Synergy
+1 Chaos Warp #FromPrevious #Synergy
+1 Clout of the Dominus #FromPrevious #Synergy
+1 Command Beacon #FromPrevious #Lands
+1 Decanter of Endless Water #FromPrevious #Ramp
+1 Dig Through Time #FromPrevious #Draw
+1 Dress Down #FromPrevious #Draw

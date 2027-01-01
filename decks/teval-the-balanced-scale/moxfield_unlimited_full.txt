@@ -1,0 +1,144 @@
+1 Teval, the Balanced Scale #Commander
+1 Sol Ring #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Deathrite Shaman #Removal #Ramp
+1 Exploration #Synergy
+1 Dark Ritual #Ramp
+1 Arcane Signet #Ramp
+1 Bloom Tender #Ramp
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Insidious Roots #Ramp
+1 Wight of the Reliquary #Ramp
+1 Aftermath Analyst #Recursion
+1 Skull Prophet #Ramp
+1 Hedron Crab #Synergy
+1 Stitcher's Supplier #Synergy
+1 Gravecrawler #Recursion
+1 Tortured Existence #Recursion
+1 Phyrexian Reclamation #Recursion
+1 Life from the Loam #Recursion
+1 Ripples of Undeath #Synergy
+1 Psychic Frog #Draw
+1 Mole Man, Moloid Master #Synergy
+1 Six #Synergy
+1 Icetill Explorer #Synergy
+1 Sidisi, Brood Tyrant #Synergy
+1 Mystic Remora #Draw
+1 Sylvan Library #Synergy
+1 Kishla Skimmer #Draw
+1 Teval's Judgment #Ramp #Draw
+1 Vash, Freelance Archaeologist #Draw
+1 Uro, Titan of Nature's Wrath #Ramp #Draw
+1 Eternal Witness #Recursion
+1 The Gitrog Monster #Draw
+1 Tatyova, Benthic Druid #Draw
+1 Reanimate #Synergy
+1 Animate Dead #Synergy
+1 Diabolic Intent #Tutor
+1 Victimize #Synergy
+1 Dread Return #Recursion
+1 Wonder #Synergy
+1 Eldrazi Monument #Synergy
+1 Syr Konrad, the Grim #Synergy
+1 The Scarab God #Removal #Finisher
+1 Muldrotha, the Gravetide #Recursion
+1 Colossal Grave-Reaver #Finisher
+1 Craterhoof Behemoth #Finisher
+1 Sylvan Safekeeper #Synergy
+1 Swan Song #Protection
+1 An Offer You Can't Refuse #Protection
+1 Stubborn Denial #Protection
+1 Veil of Summer #Protection #Draw
+1 Smuggler's Surprise #Protection
+1 Assassin's Trophy #Removal
+1 Tear Asunder #Removal
+1 Abrupt Decay #Removal
+1 Heroic Intervention #Protection
+1 Golgari Charm #Wipe
+1 Collective Resistance #Protection #Removal
+1 Arcane Denial #Protection #Draw
+1 Negate #Protection
+1 Toxic Deluge #Synergy
+1 Deadly Rollick #Removal
+1 Verdant Catacombs #Lands #UtilityLand
+1 Polluted Delta #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Bayou #Lands
+1 Tropical Island #Lands
+1 Underground Sea #Lands
+1 Overgrown Tomb #Lands
+1 Breeding Pool #Lands
+1 Watery Grave #Lands
+1 Forest #Lands
+1 Swamp #Lands
+1 Island #Lands
+1 Snow-Covered Forest #Lands
+1 Snow-Covered Swamp #Lands
+1 Undergrowth Stadium #Lands
+1 Rejuvenating Springs #Lands
+1 Morphic Pool #Lands
+1 Command Tower #Lands
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Exotic Orchard #Lands
+1 Reflecting Pool #Lands
+1 Starting Town #Lands
+1 Wastewood Verge #Lands
+1 Willowrush Verge #Lands
+1 Gloomlake Verge #Lands
+1 Waterlogged Grove #Lands #UtilityLand
+1 Nurturing Peatland #Lands #UtilityLand
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Shifting Woodland #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+
+SIDEBOARD:
+1 Twilight Mire #BudgetSwap #Lands
+1 Kishla Village #BudgetSwap #Lands
+1 Hinterland Harbor #BudgetSwap #Lands
+1 Lazotep Quarry #BudgetSwap #Lands #UtilityLand
+1 Woodland Cemetery #BudgetSwap #Lands
+1 Flooded Grove #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Gemstone Mine #BudgetSwap #Lands
+1 Sunken Ruins #BudgetSwap #Lands
+1 Archdruid's Charm #BudgetSwap #Removal #Finisher
+1 Lethal Scheme #BudgetSwap #Removal #Draw
+1 Endurance #BudgetSwap #Synergy
+1 Kheru Goldkeeper #MetaTech #Ramp
+1 Nyx Weaver #MetaTech #Recursion
+1 Timeless Witness #MetaTech #Recursion
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Waste Not #VerifiedAlt #Ramp #Draw
+1 Archdruid's Charm #VerifiedAlt #Removal #Finisher
+1 Malakir Rebirth // Malakir Mire #VerifiedAlt #MDFC #Ramp
+1 Insidious Fungus #VerifiedAlt #Removal #Ramp
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Field of the Dead #RunnerUp #Lands
+1 Zagoth Triome #RunnerUp #Lands
+1 Underground Mortuary #RunnerUp #Lands
+1 Hedge Maze #RunnerUp #Lands
+1 Undercity Sewers #RunnerUp #Lands
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Crop Rotation #RunnerUp #Ramp
+1 Entomb #RunnerUp #Tutor
+1 Yavimaya, Cradle of Growth #RunnerUp #Lands
+1 Foreboding Landscape #RunnerUp #Lands #UtilityLand
+1 Urborg, Tomb of Yawgmoth #RunnerUp #Lands
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Altar of Dementia #FromPrevious #Synergy
+1 Ayara, First of Locthwain #FromPrevious #Draw #Finisher
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Bloodghast #FromPrevious #Recursion
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Brawn #FromPrevious #Synergy
+1 Cabal Coffers #FromPrevious #Lands

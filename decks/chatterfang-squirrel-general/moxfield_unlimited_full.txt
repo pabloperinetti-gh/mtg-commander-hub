@@ -1,0 +1,133 @@
+1 Chatterfang, Squirrel General #Commander
+1 Abrupt Decay #Removal
+1 Academy Manufactor #Ramp
+1 Arcane Signet #Ramp
+1 Ashnod's Altar #Ramp
+1 Assassin's Trophy #Removal
+1 Bayou #Lands
+1 Beastmaster Ascension #Finisher
+1 Birds of Paradise #Ramp
+1 Black Market Connections #Ramp #Draw
+1 Bloodstained Mire #Lands #UtilityLand
+1 Blooming Marsh #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Camellia, the Seedmiser #Synergy
+1 Cauldron of Essence #Recursion #Finisher
+1 Chitterspitter #Synergy
+1 City of Brass #Lands
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Diabolic Intent #Tutor
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Dream Spoilers #Synergy
+1 Elves of Deep Shadow #Ramp
+1 Elvish Mystic #Ramp
+1 Endurance #Synergy
+1 Exotic Orchard #Lands
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Finale of Devastation #Finisher
+4 Forest #Lands
+1 Fyndhorn Elves #Ramp
+1 Gilded Goose #Ramp
+1 Golgari Charm #Wipe
+1 Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun #Ramp #Draw
+1 Hazel of the Rootbloom #Synergy
+1 Hazel's Brewmaster #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Idol of Oblivion #Draw
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Mana Confluence #Lands
+1 Marionette Apprentice #Finisher
+1 Marsh Flats #Lands #UtilityLand
+1 Mirkwood Bats #Finisher
+1 Misty Rainforest #Lands #UtilityLand
+1 Nature's Rhythm #Tutor
+1 Nurturing Peatland #Lands #UtilityLand
+1 Overgrown Tomb #Lands
+1 Parallel Lives #Synergy
+1 Pawpatch Formation #Removal #Draw
+1 Peregrin Took #Draw
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Rankle, Master of Pranks #Synergy
+1 Ravenous Squirrel #Draw
+1 Scurry of Squirrels #Synergy
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Skullclamp #Draw
+1 Skyfisher Spider #Removal
+1 Sol Ring #Ramp
+4 Swamp #Lands
+1 Sylvan Library #Synergy
+1 Tainted Wood #Lands
+1 The Cabbage Merchant #Ramp
+1 The Meathook Massacre #Finisher
+1 The Shire #Lands #UtilityLand
+1 The Unbeatable Squirrel Girl #Synergy
+1 Thornvault Forager #Ramp
+1 Tippy-Toe, Terrific Partner #Draw
+1 Tireless Provisioner #Ramp
+1 Toski, Bearer of Secrets #Draw
+1 Twilight Mire #Lands
+1 Undergrowth Stadium #Lands
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Valley Rotcaller #Finisher
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Village Rites #Draw
+1 Wastewood Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Witherbloom Charm #Removal #Draw
+1 Woodland Cemetery #Lands
+1 Yavimaya, Cradle of Growth #Lands
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Gingerbread Cabin #BudgetSwap #Lands
+1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
+1 Viridescent Bog #BudgetSwap #Lands
+1 Ruthless Knave #BudgetSwap #Ramp #Draw
+1 Vexing Bauble #BudgetSwap #Draw
+1 Force of Vigor #BudgetSwap #Synergy
+1 Tear Asunder #BudgetSwap #Removal
+1 Verdant Command #BudgetSwap #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Necropotence #MetaTech #Synergy
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Osteomancer Adept #MetaTech #Recursion
+
+CONSIDERING:
+1 Pitiless Plunderer #RunnerUp #Ramp
+1 Warren Soultrader #RunnerUp #Ramp
+1 Blood Artist #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Swarmyard #RunnerUp #Lands
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Squirrel Nest #RunnerUp #Synergy
+1 Earthcraft #RunnerUp #Synergy
+1 Worldly Tutor #RunnerUp #Tutor
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Dark Ritual #RunnerUp #Ramp
+1 Phyrexian Tower #RunnerUp #Lands
+1 Deep Forest Hermit #RunnerUp #Synergy
+1 Honored Dreyleader #RunnerUp #Synergy
+1 Chord of Calling #RunnerUp #Tutor
+1 Saw in Half #RunnerUp #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Awaken the Woods #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Bastion of Remembrance #FromPrevious #Finisher
+1 Beast Within #FromPrevious #Removal
+1 Bitterbloom Bearer #FromPrevious #Synergy
+1 Bitterblossom #FromPrevious #Synergy

@@ -91,11 +91,6 @@ SIDEBOARD:
 1 The One Ring #MetaTech #Protection #Draw
 
 CONSIDERING:
-1 Fateful Absence #VerifiedAlt #Removal #Draw
-1 Erode #VerifiedAlt #Removal
-1 Inspiring Overseer #VerifiedAlt #Draw
-1 Bonders' Enclave #VerifiedAlt #Lands #UtilityLand
-1 Aurelia's Vindicator #VerifiedAlt #Synergy
 1 Seraph Sanctuary #RunnerUp #Lands
 1 Emeria, the Sky Ruin #RunnerUp #Lands
 1 Angel of Jubilation #RunnerUp #HateTech
@@ -106,4 +101,16 @@ CONSIDERING:
 1 Enlightened Tutor #RunnerUp #Tutor
 1 Path of Ancestry #RunnerUp #Lands
 1 Metropolis Reformer #RunnerUp #Synergy
+1 Bonders' Enclave #RunnerUp #Lands #UtilityLand
 1 Sunblast Angel #RunnerUp #Finisher
+1 Ancient Tomb #RunnerUp #Lands
+1 Thraben Watcher #RunnerUp #Synergy
+1 Throne of Eldraine #RunnerUp #Draw
+1 Mox Amber #RunnerUp #Ramp
+1 Angel of Indemnity #FromPrevious #Recursion #Finisher
+1 Chivalric Alliance #FromPrevious #Draw
+1 Emeria's Call // Emeria, Shattered Skyclave #FromPrevious #MDFC #Protection
+1 Exalted Sunborn #FromPrevious #Synergy
+1 Federation Outpost #FromPrevious #Lands
+1 Fellwar Stone #FromPrevious #Ramp
+1 Giver of Runes #FromPrevious #Protection

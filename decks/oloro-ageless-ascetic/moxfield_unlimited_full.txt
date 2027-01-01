@@ -1,0 +1,143 @@
+1 Oloro, Ageless Ascetic #Commander
+1 Serra Ascendant #Synergy
+1 Soul Warden #Synergy
+1 Esper Sentinel #Draw
+1 Faerie Mastermind #Draw
+1 Starscape Cleric #Finisher
+1 Scheming Silvertongue // Sign in Blood #Synergy
+1 Karlov of the Ghost Council #Removal
+1 Kambal, Consul of Allocation #Synergy
+1 Vito, Thorn of the Dusk Rose #Synergy
+1 Exemplar of Light #Draw
+1 Sheoldred, the Apocalypse #Draw
+1 Enduring Tenacity #Synergy
+1 Felidar Sovereign #Finisher
+1 Lotus Petal #Ramp
+1 Sol Ring #Ramp
+1 Dark Ritual #Ramp
+1 Arcane Signet #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Progress #Ramp
+1 Talisman of Dominance #Ramp
+1 Fellwar Stone #Ramp
+1 Orzhov Signet #Ramp
+1 Azorius Signet #Ramp
+1 Dimir Signet #Ramp
+1 Black Market Connections #Ramp #Draw
+1 Authority of the Consuls #Synergy
+1 Mystic Remora #Draw
+1 Sensei's Divining Top #Draw
+1 Cleric Class #Recursion
+1 Bloodchief Ascension #Synergy
+1 Blind Obedience #Synergy
+1 Lunar Convocation #Draw #Finisher
+1 Teferi, Time Raveler #Draw
+1 Greed #Draw
+1 Aetherflux Reservoir #Removal
+1 Test of Endurance #Finisher
+1 Well of Lost Dreams #Draw
+1 Trouble in Pairs #Draw
+1 Sanguine Bond #Synergy
+1 Kaya, Intangible Slayer #Removal #Draw
+1 Swords to Plowshares #Removal
+1 Path to Exile #Removal
+1 Despark #Removal
+1 Thraben Charm #Removal #Finisher
+1 Anguished Unmaking #Removal
+1 Void Rend #Removal
+1 Generous Gift #Removal
+1 Pact of Negation #Protection
+1 Swan Song #Protection
+1 An Offer You Can't Refuse #Protection
+1 Dovin's Veto #Protection
+1 Arcane Denial #Protection #Draw
+1 Force of Negation #Protection
+1 Dawn's Truce #Protection
+1 Flawless Maneuver #Protection
+1 Clever Concealment #Protection
+1 Toxic Deluge #Synergy
+1 Withering Curse #Wipe
+1 Wrath of God #Wipe
+1 Supreme Verdict #Wipe
+1 Grim Tutor #Tutor
+1 Approach of the Second Sun #Finisher
+1 Flooded Strand #Lands #UtilityLand
+1 Polluted Delta #Lands #UtilityLand
+1 Marsh Flats #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Scalding Tarn #Lands #UtilityLand
+1 Arid Mesa #Lands #UtilityLand
+1 Bloodstained Mire #Lands #UtilityLand
+1 Verdant Catacombs #Lands #UtilityLand
+1 Tundra #Lands
+1 Underground Sea #Lands
+1 Scrubland #Lands
+1 Hallowed Fountain #Lands
+1 Watery Grave #Lands
+1 Godless Shrine #Lands
+1 Sea of Clouds #Lands
+1 Morphic Pool #Lands
+1 Vault of Champions #Lands
+1 Command Tower #Lands
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Exotic Orchard #Lands
+1 Reflecting Pool #Lands
+1 Floodfarm Verge #Lands
+1 Gloomlake Verge #Lands
+1 Bleachbone Verge #Lands
+1 Underground River #Lands
+1 Plains #Lands
+1 Island #Lands
+1 Swamp #Lands
+1 Snow-Covered Plains #Lands
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+
+SIDEBOARD:
+1 Mystic Gate #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Skycloud Expanse #BudgetSwap #Lands
+1 Survival Cache #BudgetSwap #Draw
+1 Glacial Fortress #BudgetSwap #Lands
+1 Caves of Koilos #BudgetSwap #Lands
+1 Adarkar Wastes #BudgetSwap #Lands
+1 Commander's Sphere #BudgetSwap #Ramp #Draw
+1 Isolated Chapel #BudgetSwap #Lands
+1 Drowned Catacomb #BudgetSwap #Lands
+1 Springjack Pasture #BudgetSwap #Lands
+1 Teferi's Protection #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Grand Abolisher #MetaTech #HateTech
+1 Drannith Magistrate #MetaTech #HateTech
+
+CONSIDERING:
+1 Gleaming Splendor #VerifiedAlt #Ramp #Draw
+1 Exquisite Blood #RunnerUp #Synergy
+1 Rhystic Study #RunnerUp #Draw
+1 Bolas's Citadel #RunnerUp #Finisher
+1 Smothering Tithe #RunnerUp #Ramp
+1 Raffine's Tower #RunnerUp #Lands
+1 Bloodthirsty Conqueror #RunnerUp #Synergy
+1 Alhammarret's Archive #RunnerUp #Draw
+1 Mana Drain #RunnerUp #Protection
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Ghostly Prison #RunnerUp #Synergy
+1 Heliod, Sun-Crowned #RunnerUp #Synergy
+1 Soul's Attendant #RunnerUp #Synergy
+1 Urborg, Tomb of Yawgmoth #RunnerUp #Lands
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Adarkar Wastes #FromPrevious #Lands
+1 Austere Command #FromPrevious #Wipe
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Cabal Coffers #FromPrevious #Lands
+1 Caves of Koilos #FromPrevious #Lands
+1 Counterspell #FromPrevious #Protection
+1 Crawlspace #FromPrevious #Synergy
+1 Damn #FromPrevious #Removal
