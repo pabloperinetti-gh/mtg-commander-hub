@@ -1,0 +1,374 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="color-scheme" content="light dark"/>
+<script>try{const s=localStorage.getItem("mtg-studio-color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
+<title>Historia &amp; Guía — Wilhelt, the Rotcleaver</title>
+<style>
+@view-transition { navigation: auto; }
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8fafc, #070b14);
+  --surface: light-dark(#ffffff, #0f172a);
+  --surface-2: light-dark(#f1f5f9, #172033);
+  --fg: light-dark(#0f172a, #f1f5f9);
+  --muted: light-dark(#475569, #94a3b8);
+  --border: light-dark(#cbd5e1, #273449);
+  --border-soft: light-dark(#e2e8f0, #1b2538);
+  --accent: light-dark(#2563eb, #60a5fa);
+  --accent-soft: color-mix(in srgb, var(--accent) 13%, transparent);
+  --ok: light-dark(#15803d, #4ade80);
+  --ok-soft: color-mix(in srgb, var(--ok) 13%, transparent);
+  --warn: light-dark(#b45309, #fbbf24);
+  --warn-soft: color-mix(in srgb, var(--warn) 14%, transparent);
+  --err: light-dark(#b91c1c, #f87171);
+  --err-soft: color-mix(in srgb, var(--err) 14%, transparent);
+  --shadow: light-dark(0 1px 4px rgba(15,23,42,.07), 0 8px 26px rgba(0,0,0,.42));
+  --radius: 13px;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); font-size: 14.5px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 14px 18px 56px; display: flex; flex-direction: column; gap: 16px; }
+
+/* Sticky Compact Site Navbar */
+.site-nav { position: sticky; top: 8px; z-index: 40; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 12px; box-shadow: var(--shadow); }
+.site-nav a { position: relative; display: inline-flex; align-items: center; gap: 5px; padding: 6px 10px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: 12.5px; font-weight: 700; white-space: nowrap; transition: background .15s, color .15s; }
+.site-nav a:hover { color: var(--fg); background: var(--surface-2); }
+.site-nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.site-nav a[aria-current="page"]::after { content: ""; position: absolute; inset: auto 8px 2px; border-bottom: 2px solid var(--accent); border-radius: 2px; }
+.nav-sp { flex: 1; min-width: 8px; }
+.kbd { font-size: 10.5px; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); font-family: ui-monospace, monospace; }
+
+/* Buttons & Badges */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: var(--fg); font-size: 12.5px; font-weight: 700; text-decoration: none; cursor: pointer; white-space: nowrap; transition: border-color .15s, transform .1s, opacity .15s; }
+.btn:hover { border-color: var(--accent); }
+.btn-pri { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-pri:hover { opacity: .92; }
+.btn-sm { padding: 5px 9px; font-size: 12px; }
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; border: 1px solid transparent; white-space: nowrap; }
+.b-ok { color: var(--ok); background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 35%, transparent); }
+.b-warn { color: var(--warn); background: var(--warn-soft); border-color: color-mix(in srgb, var(--warn) 35%, transparent); }
+.b-err { color: var(--err); background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 35%, transparent); }
+.b-acc { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.b-mut { color: var(--muted); background: var(--surface-2); border-color: var(--border-soft); }
+
+/* MTG Mana Pips */
+.pips { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+.pip { width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 900; border: 1px solid rgba(0,0,0,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.45); }
+.pip-W { background: #f8f3dc; color: #3d3518; } .pip-U { background: #3b82f6; color: #fff; } .pip-B { background: #334155; color: #e2e8f0; } .pip-R { background: #ef4444; color: #fff; } .pip-G { background: #16a34a; color: #fff; } .pip-C { background: #94a3b8; color: #0f172a; }
+
+/* Cinematic Commander Hero */
+.hero { position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.hero-art { position: absolute; inset: 0; background-size: cover; background-position: center 22%; opacity: .20; filter: saturate(1.15); pointer-events: none; }
+.hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(95deg, var(--surface) 22%, color-mix(in srgb, var(--surface) 74%, transparent) 64%, var(--surface) 100%); }
+.hero > * { position: relative; z-index: 1; }
+.hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.hero h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.15; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.verdict-box { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 14px; font-weight: 600; max-width: 82ch; }
+.hero-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Cards, KPIs, Grids */
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; }
+.panel-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.panel-title { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+.sub { color: var(--muted); font-size: 12.5px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 14px 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 4px; }
+.kpi-lbl { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.kpi-val { font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: 12.5px; color: var(--muted); }
+
+/* Timeline 4-Phase Gameplan */
+.timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 12px; }
+.tstep { background: var(--surface-2); border: 1px solid var(--border-soft); border-top: 3px solid var(--accent); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.tstep-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+.tstep h3 { margin: 0; font-size: 14.5px; font-weight: 800; line-height: 1.3; }
+.tstep p { margin: 0; font-size: 13px; color: var(--muted); }
+.tstep-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; padding-top: 4px; }
+
+/* MVP Visual Strip & Role Bars */
+.mvp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.mvp-card { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 11px; overflow: hidden; text-decoration: none; color: var(--fg); display: flex; flex-direction: column; transition: transform .12s, border-color .12s; }
+.mvp-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.mvp-card img { width: 100%; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--bg); }
+.mvp-meta { padding: 8px 9px; display: flex; flex-direction: column; gap: 2px; font-size: 12px; }
+.bar-row { display: grid; grid-template-columns: 115px 1fr 48px; align-items: center; gap: 10px; font-size: 12.5px; }
+.bar-track { height: 9px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+
+/* Visual Diff Cards (OUT -> IN Side-by-Side) */
+.diff-list { display: flex; flex-direction: column; gap: 10px; }
+.diff-card { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: center; }
+@media (max-width: 760px) { .diff-card { grid-template-columns: 1fr; } .diff-arrow { transform: rotate(90deg); justify-self: center; } }
+.dc-side { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.dc-thumb { width: 48px; height: 67px; border-radius: 6px; object-fit: cover; flex: none; border: 1px solid var(--border); background: var(--bg); }
+.dc-info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.dc-name { font-weight: 800; font-size: 13.5px; text-decoration: none; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dc-name:hover { color: var(--accent); }
+.dc-arrow { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; color: var(--muted); }
+.dc-reason { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); padding-top: 8px; border-top: 1px dashed var(--border); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+/* Card Lists & Visual Gallery */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 10px; }
+.gcard { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 11px; overflow: hidden; display: flex; flex-direction: column; transition: transform .12s, border-color .12s; content-visibility: auto; contain-intrinsic-size: auto 168px auto 290px; }
+.gcard:hover { transform: translateY(-2px); border-color: var(--accent); }
+.gcard img { width: 100%; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--bg); }
+.gcard-ft { padding: 8px 9px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
+.grp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; align-items: start; }
+.grp-box { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 14px; box-shadow: var(--shadow); }
+.grp-hd { display: flex; justify-content: space-between; align-items: center; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--border-soft); font-weight: 800; font-size: 13.5px; }
+.crow { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 5px 4px; border-radius: 6px; font-size: 13px; }
+.crow:hover { background: var(--surface-2); }
+.crow-l { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.crow-l a { color: var(--fg); text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.crow-l a:hover { color: var(--accent); }
+.crow-r { display: flex; align-items: center; gap: 6px; flex: none; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tag-chip { font-size: 10.5px; padding: 1px 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+
+/* Tables, Details, Hovercard, Dialog, Toast */
+.tw { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--surface); }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--border-soft); text-align: left; }
+th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); font-weight: 800; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tbody tr:hover { background: var(--surface-2); }
+details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 800; font-size: 13.5px; }
+pre { background: var(--surface-2); border: 1px solid var(--border-soft); padding: 12px; border-radius: 10px; overflow-x: auto; font-size: 12.5px; }
+code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.inp, .sel { padding: 7px 11px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--fg); font-size: 13px; }
+.cf-btn { padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--fg); font-size: 12px; font-weight: 700; cursor: pointer; }
+.cf-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+#hc { position: fixed; display: none; z-index: 9999; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 7px; box-shadow: 0 16px 36px rgba(0,0,0,.48); width: 256px; }
+#hc img { width: 100%; border-radius: 8px; aspect-ratio: 488/680; object-fit: cover; display: block; background: var(--surface-2); }
+#toast { position: fixed; bottom: 18px; right: 18px; background: var(--fg); color: var(--bg); padding: 10px 15px; border-radius: 10px; font-size: 13px; font-weight: 700; opacity: 0; transform: translateY(8px); transition: opacity .16s, transform .16s; pointer-events: none; z-index: 9998; box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+#toast.show { opacity: 1; transform: translateY(0); }
+dialog.switcher { width: min(580px, 92vw); max-height: 78vh; padding: 0; border: 1px solid var(--border); border-radius: 15px; background: var(--surface); color: var(--fg); box-shadow: 0 24px 64px rgba(0,0,0,.55); overflow: hidden; }
+dialog.switcher::backdrop { background: rgba(7, 11, 20, .62); backdrop-filter: blur(4px); }
+.sw-hd { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--border-soft); }
+.sw-hd input { flex: 1; border: none; background: transparent; outline: none; font-size: 14px; color: var(--fg); }
+.sw-list { max-height: 58vh; overflow-y: auto; padding: 6px; display: flex; flex-direction: column; gap: 3px; }
+.sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; border-radius: 9px; text-decoration: none; color: var(--fg); font-size: 13px; }
+.sw-item:hover, .sw-item:focus-visible { background: var(--accent-soft); outline: none; }
+.prog-bar { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin: 8px 0; }
+.prog-fill { height: 100%; background: var(--ok); transition: width .2s ease; }
+.upg-row.owned { opacity: .52; text-decoration: line-through; }
+@media print { .site-nav, .hero-acts, .filter-bar, #hc, #toast, .no-print { display: none !important; } }
+ :root {--accent: light-dark(#2563eb, #60a5fa);}</style></head>
+<body><div class="wrap">
+<nav class="site-nav" aria-label="Navegación del mazo">
+  <a href="../../index.html">← Hub</a><a href="report.html" aria-current="page">Historia & Guía</a><a href="index.html">Studio Dashboard</a><a href="diff.html">Diff & Upgrades</a><a href="unlimited.html">Lista Unlimited</a><a href="budget.html">Lista Budget</a>
+  <span class="nav-sp"></span>
+  <a href="../omnath-locus-of-rage/report.html" title="Anterior: Omnath, Locus of Rage">‹</a><a href="../aesi-tyrant-of-gyre-strait/report.html" title="Siguiente: Aesi, Tyrant of Gyre Strait">›</a>
+  <button type="button" class="btn btn-sm" id="btn-switcher" title="Cambiar de comandante (Ctrl+K)">Buscar <span class="kbd">Ctrl+K</span></button>
+  <button type="button" class="btn btn-sm" id="btn-theme">Tema</button>
+</nav>
+
+    <section class="hero">
+      <div class="hero-art" style="background-image:url('https://api.scryfall.com/cards/named?format=image&amp;version=art_crop&amp;exact=Wilhelt%2C%20the%20Rotcleaver')"></div>
+      <div class="hero-top">
+        <div>
+          <h1>Wilhelt, the Rotcleaver <span class="pips"><span class="pip pip-U" title="U">U</span><span class="pip pip-B" title="B">B</span></span></h1>
+          <div class="sub" style="margin-top:4px;">Bracket 3 Clash (0 Game Changers · 0 combos 2c · 0 MLD) · Unlimited <strong>$2062.37</strong> · Budget $500: <strong>$460.31</strong></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+          <span class="badge b-ok">PASS · 85/100</span>
+          
+          <span class="badge b-mut">Budget $500: $460 (84/100)</span>
+        </div>
+      </div>
+      <div class="verdict-box">Budget ($460.31) ahorra $1602.06 frente a Unlimited ($2062.37) reteniendo Score 84/100 (Δ -1.0 pts).</div>
+      <div class="hero-acts">
+        <a class="btn btn-pri" href="index.html">Abrir Studio Dashboard (7 Tabs)</a>
+        <a class="btn" href="diff.html">Comparador Budget &amp; Upgrades</a>
+        <a class="btn" href="diff.html#prior-diff">Ver Diff vs Lista Anterior</a>
+        <a class="btn" href="unlimited.html">Lista Unlimited (100)</a>
+        <button type="button" class="btn" id="btn-cp-mox-clean">Copiar Moxfield (100c)</button>
+      </div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Indicadores clave de mesa">
+      <div class="kpi"><div class="kpi-lbl">Ritmo de Cierre (T7)</div><div class="kpi-val">70.6%</div><div class="kpi-sub">~7 de cada 10 partidas · c/Prot 66.8% · Letal T7</div></div>
+      <div class="kpi"><div class="kpi-lbl">Maná &amp; Curva</div><div class="kpi-val">86.2%</div><div class="kpi-sub">~9 de cada 10 partidas · Delay 0.18t · 38 tierras (1 tap)</div></div>
+      <div class="kpi"><div class="kpi-lbl">Resiliencia 1v3</div><div class="kpi-val">89.2%</div><div class="kpi-sub">Re-cast Cmd 93.1% · Sobrevive wipes 16.4%</div></div>
+      <div class="kpi"><div class="kpi-lbl">Precio Unlimited</div><div class="kpi-val">$2062</div><div class="kpi-sub">Budget: $460</div></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-hd"><h2 class="panel-title">Cómo se Juega — Línea de Tiempo 4v4</h2><span class="sub">Guía táctica paso a paso de Mulligan a Cierre 1v3</span></div>
+      <div class="timeline"><div class="tstep">
+      <div class="tstep-tag">T0 · Keep / Mulligan</div>
+      <h3>Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano</h3>
+      <p>Tu primer mulligan es gratis en Commander. Buscá manos con acción en T2–T3 y al menos una pieza de robo o aceleración; evitá manos pasivas (retraso objetivo ≤ 0.18 turnos · 38 tierras efectivas, 1 taplands).</p>
+      <div class="tstep-chips"><span class="badge b-mut">Cast en curva: 86.2%</span><span class="badge b-mut">Tierras efectivas: 38</span><span class="badge b-mut">Taplands: 1</span></div>
+    </div><div class="tstep">
+      <div class="tstep-tag">Desarrollo</div>
+      <h3>Desplegá rampa y establecé a Wilhelt, the Rotcleaver</h3>
+      <p>Acelerá maná y protegé tu primer motor de valor antes de sobre-extender la mesa. Tus piezas con mayor impacto marginal (Ablation) en el arranque son: Sol Ring, Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel, The Scarab God, Gravecrawler.</p>
+      <div class="tstep-chips"><span class="badge b-mut">Rampa: 17 cartas</span><span class="badge b-mut">Robo: 8 cartas</span><span class="badge b-mut">MV promedio: 2.55</span></div>
+    </div><div class="tstep">
+      <div class="tstep-tag">Midgame 4v4</div>
+      <h3>Convertí sinergia en presión letal sin regalar 3-por-1</h3>
+      <p>El mazo alcanza mesa letal alrededor de T7 (~7 de cada 10 partidas (70.6%)). Usá tus 11 spot removals para frenar al jugador más adelantado y reservá tus wipes (0) solo cuando la mesa te supere.</p>
+      <div class="tstep-chips"><span class="badge b-mut">Win/Letal T7: 70.6%</span><span class="badge b-mut">Turno letal: T7</span><span class="badge b-mut">Spot removal: 11</span></div>
+    </div><div class="tstep">
+      <div class="tstep-tag">Endgame &amp; Protección</div>
+      <h3>Guardá protección antes de comprometer el golpe final</h3>
+      <p>Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (7 interacciones de stack / 5 protecciones) para cerrar con respaldo (66.8% c/protección). Dependencia del comandante: 70% · Exposición art/enc: 13 permanentes · Cementerio: 16.4%.</p>
+      <div class="tstep-chips"><span class="badge b-mut">Resiliencia 1v3: 89.2%</span><span class="badge b-mut">Re-cast Cmdr: 93.1%</span><span class="badge b-mut">Win c/Prot: 66.8%</span></div>
+    </div></div>
+    </section>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;">
+      <section class="panel">
+        <div class="panel-hd"><h2 class="panel-title">Cartas MVP (Mayor Impacto Marginal)</h2><span class="sub">Ablation Goldfish · Pasá el mouse para ver cada carta</span></div>
+        <div class="mvp-grid"><a class="mvp-card" href="https://scryfall.com/card/frc/21/sol-ring" target="_blank" rel="noopener" data-card="Sol Ring" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Sol%20Ring">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Sol%20Ring" alt="Sol Ring" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>Sol Ring</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +18.54</span></div>
+    </a><a class="mvp-card" href="https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel" target="_blank" rel="noopener" data-card="Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Sephiroth%2C%20Fabled%20SOLDIER%20//%20Sephiroth%2C%20One-Winged%20Angel">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Sephiroth%2C%20Fabled%20SOLDIER%20//%20Sephiroth%2C%20One-Winged%20Angel" alt="Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +11.77</span></div>
+    </a><a class="mvp-card" href="https://scryfall.com/card/cmm/353/the-scarab-god" target="_blank" rel="noopener" data-card="The Scarab God" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=The%20Scarab%20God">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=The%20Scarab%20God" alt="The Scarab God" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>The Scarab God</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +10.45</span></div>
+    </a><a class="mvp-card" href="https://scryfall.com/card/tdc/93/gravecrawler" target="_blank" rel="noopener" data-card="Gravecrawler" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Gravecrawler">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Gravecrawler" alt="Gravecrawler" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>Gravecrawler</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +9.68</span></div>
+    </a><a class="mvp-card" href="https://scryfall.com/card/msc/793/dark-ritual" target="_blank" rel="noopener" data-card="Dark Ritual" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Dark%20Ritual">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Dark%20Ritual" alt="Dark Ritual" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>Dark Ritual</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +8.87</span></div>
+    </a><a class="mvp-card" href="https://scryfall.com/card/msc/210/skullclamp" target="_blank" rel="noopener" data-card="Skullclamp" data-img="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Skullclamp">
+      <img src="https://api.scryfall.com/cards/named?format=image&amp;version=normal&amp;exact=Skullclamp" alt="Skullclamp" loading="lazy" onerror="this.style.display='none'"/>
+      <div class="mvp-meta"><strong>Skullclamp</strong><span class="badge b-ok" style="align-self:flex-start;">Impacto +8.33</span></div>
+    </a></div>
+      </section>
+      <section class="panel">
+        <div class="panel-hd"><h2 class="panel-title">Arquitectura del Mazo por Rol (#Tags)</h2><span class="sub">Fricción física 80.5/100 · Alto Salt: 1 · VaR95 7d: ±$119.23</span></div>
+        <div style="display:flex;flex-direction:column;gap:8px;"><div class="bar-row">
+      <strong>#Lands</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      <span style="text-align:right;font-weight:800;">33</span>
+    </div><div class="bar-row">
+      <strong>#Synergy</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+      <span style="text-align:right;font-weight:800;">18</span>
+    </div><div class="bar-row">
+      <strong>#Ramp</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:52%"></div></div>
+      <span style="text-align:right;font-weight:800;">17</span>
+    </div><div class="bar-row">
+      <strong>#Draw</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:24%"></div></div>
+      <span style="text-align:right;font-weight:800;">8</span>
+    </div><div class="bar-row">
+      <strong>#Removal</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:18%"></div></div>
+      <span style="text-align:right;font-weight:800;">6</span>
+    </div><div class="bar-row">
+      <strong>#Protection</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:15%"></div></div>
+      <span style="text-align:right;font-weight:800;">5</span>
+    </div><div class="bar-row">
+      <strong>#Finisher</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:12%"></div></div>
+      <span style="text-align:right;font-weight:800;">4</span>
+    </div><div class="bar-row">
+      <strong>#Recursion</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:18%"></div></div>
+      <span style="text-align:right;font-weight:800;">6</span>
+    </div><div class="bar-row">
+      <strong>#Tutor</strong>
+      <div class="bar-track"><div class="bar-fill" style="width:6%"></div></div>
+      <span style="text-align:right;font-weight:800;">2</span>
+    </div></div>
+      </section>
+    </div>
+
+    <section class="panel"><div class="panel-hd"><h2 class="panel-title">Moxfield Pro: #Tags, Sideboard (13), Considering (24) &amp; Primer</h2>
+      <div class="hero-acts"><button type="button" class="btn btn-pri btn-sm" id="btn-cp-full">Copiar Moxfield Completo (+#Tags + SB + Considering)</button><button type="button" class="btn btn-sm" id="btn-cp-primer">Copiar Primer Markdown</button><a class="btn btn-sm" href="unlimited.html#boards">Ver Sideboard y Considering →</a></div></div>
+      <div class="sub">Tu mazo ya viene etiquetado por función (<code>#Ramp</code>, <code>#Draw</code>, <code>#Removal</code>, <code>#Wipe</code>, <code>#Protection</code>, <code>#Finisher</code>, <code>#Synergy</code>, <code>#MDFC</code>) con swaps modulares Budget/Meta en <strong>Sideboard</strong> y mejores runner-ups/estrenos/cortes previos en <strong>Considering</strong>.</div></section>
+    
+
+    <details>
+      <summary>Capa 3 — Anexo Técnico, Calibración y Recibo de Cómputo (AMD Ryzen 5 5600X 6-Core Processor (6C/12T · 31.9 GB) · 2,840,000 manos Goldfish · 146.83 s)</summary>
+      <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px;font-size:13px;">
+        <div><strong>Calibración &amp; Modelos:</strong> pesos=<code>canonical_prior_guarded</code> · VaR95=<code>$119.23</code> (<code>parametric_corr_ewma</code>) · Karsten Delta=<code>1.97</code> · Colorless Headroom=<code>0</code> · F2F T7=<code>0%</code></div>
+        <div><strong>Grafo de Sinergia:</strong> PPR connected=<code>0.762</code> · Louvain Q=<code>0.1749</code> · Compression=<code>0.53</code> · CES=<code>0.71</code></div>
+        <div><strong>Watchlist Proactiva (Ablation bajo):</strong> Undercity Sewers (-4.64), Living Death (-4.42), The Meathook Massacre (-4.34), Sunken Hollow (-2.66), Agadeem&#x27;s Awakening // Agadeem, the Undercrypt (-1.83), Noxious Ghoul (-1.04)</div>
+        <div class="tw"><table><thead><tr><th>Etapa</th><th>Estado</th><th class="num">Tiempo</th><th>Detalle</th></tr></thead><tbody><tr><td>Pre-flight Sync</td><td><code>SKIPPED</code></td><td class="num">0 s</td><td>-SkipPreflight</td></tr><tr><td>Baseline Validation</td><td><code>OK</code></td><td class="num">33.26 s</td><td>Goldfish + Karsten + Spellbook</td></tr><tr><td>Suggest &amp; Verify Swaps</td><td><code>OK</code></td><td class="num">16.28 s</td><td>Deep-SA + Global SVD + CRN + BY-FDR + Dirichlet</td></tr><tr><td>Apply Confirmed Swaps</td><td><code>OK</code></td><td class="num">1.23 s</td><td>Upgrades applied -&gt; auto_20270101_010151.txt</td></tr><tr><td>Final Deep Validation</td><td><code>OK</code></td><td class="num">41.49 s</td><td>Deep Goldfish + Pressure + Ablation</td></tr><tr><td>Budget MILP + Gate</td><td><code>OK</code></td><td class="num">50.57 s</td><td>HiGHS MILP &lt;= $500 + Portfolio-VaR + Bipartite Diff</td></tr><tr><td>Forge 360 A/B Comparison</td><td><code>SKIPPED</code></td><td class="num">0 s</td><td>CompareForgeAB not requested</td></tr><tr><td>Export 3-Layer Deliverables</td><td><code>OK</code></td><td class="num">0.85 s</td><td>Markdown + Chat Summary + Role-Paired Diff</td></tr><tr><td>Render Studio Dashboard</td><td><code>OK</code></td><td class="num">1.1 s</td><td>Zero-CDN v9.5.0 HTML</td></tr></tbody></table></div>
+      </div>
+    </details>
+    
+</div>
+<dialog id="deck-switcher" class="switcher" data-index-url="../../decks_index.json" data-deck-prefix="../" aria-label="Cambiar de comandante">
+  <div class="sw-hd"><input type="search" id="sw-q" placeholder="Buscar comandante o color (ej. Giada, BG, Atraxa)..." autocomplete="off"/><button type="button" class="btn btn-sm" id="sw-close">Esc</button></div>
+  <div class="sw-list" id="sw-list"></div>
+</dialog>
+<div id="hc"><img alt=""/></div><div id="toast" role="status" aria-live="polite"></div>
+<script>
+function escH(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2300);}
+function cpSafe(txt,msg){
+  if(!txt){toast('Nada disponible para copiar');return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(()=>toast(msg)).catch(()=>fbCp(txt,msg));}
+  else fbCp(txt,msg);
+}
+function fbCp(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch{toast('No se pudo copiar');}ta.remove();}
+function dlTxt(txt,fn){if(!txt)return;const b=new Blob([txt],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn||'deck.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+function getSysScheme(){return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+function getEffScheme(){const m=document.querySelector('meta[name="color-scheme"]')?.content;return (m==='light'||m==='dark')?m:getSysScheme();}
+function syncThemeBtn(){const b=document.getElementById('btn-theme');if(!b)return;const d=getEffScheme()==='dark';b.textContent=d?'☀ Claro':'☾ Oscuro';}
+document.getElementById('btn-theme')?.addEventListener('click',()=>{
+  const m=document.querySelector('meta[name="color-scheme"]');
+  const nxt=getEffScheme()==='dark'?'light':'dark';
+  if(nxt===getSysScheme()){try{localStorage.removeItem('mtg-studio-color-scheme');}catch{}m.content='light dark';}
+  else{try{localStorage.setItem('mtg-studio-color-scheme',nxt);}catch{}m.content=nxt;}
+  syncThemeBtn();
+});
+syncThemeBtn();
+const hc=document.getElementById('hc'), hcImg=hc?.querySelector('img');
+function wireHover(root=document){
+  if(!hc||!hcImg)return;
+  root.querySelectorAll('a[data-card], a[href*="scryfall.com"]').forEach(a=>{
+    if(a.dataset.hcWired)return; a.dataset.hcWired='1';
+    const nm=(a.dataset.card||a.textContent||'').trim(); if(!nm||nm.length>75)return;
+    const imgUrl=a.dataset.img||('https://api.scryfall.com/cards/named?format=image&version=normal&exact='+encodeURIComponent(nm));
+    a.addEventListener('mouseenter',e=>{hcImg.src=imgUrl;hc.style.display='block';const x=Math.min(innerWidth-268,e.clientX+16);const y=Math.max(10,Math.min(innerHeight-370,e.clientY-40));hc.style.left=x+'px';hc.style.top=y+'px';});
+    a.addEventListener('mouseleave',()=>{hc.style.display='none';});
+  });
+}
+wireHover();
+// Ctrl+K Global Deck Switcher
+(function(){
+  const dlg=document.getElementById('deck-switcher'), q=document.getElementById('sw-q'), list=document.getElementById('sw-list');
+  if(!dlg||!q||!list)return;
+  const idxUrl=dlg.dataset.indexUrl||'../../decks_index.json';
+  const deckPrefix=dlg.dataset.deckPrefix||'../';
+  let cache=null;
+  function renderSw(term){
+    const s=(term||'').trim().toLowerCase();
+    const rows=(cache||[]).filter(d=>!s||d.commander.toLowerCase().includes(s)||String(d.ci||'').toLowerCase().includes(s)||d.slug.includes(s));
+    list.innerHTML=rows.length?rows.slice(0,80).map(d=>`<a class="sw-item" href="${deckPrefix}${encodeURIComponent(d.slug)}/report.html"><span><strong>${escH(d.commander)}</strong> <span class="sub">(${escH(d.ci)})</span></span><span class="badge b-acc">${d.score}/100 · $${Number(d.usd_unl||0).toFixed(0)}</span></a>`).join(''):'<div class="sub" style="padding:12px;">Sin coincidencias</div>';
+  }
+  async function openSw(){
+    if(!cache){try{const r=await fetch(idxUrl);cache=r.ok?await r.json():[];}catch{cache=[];}}
+    renderSw(''); dlg.showModal(); q.value=''; q.focus();
+  }
+  document.getElementById('btn-switcher')?.addEventListener('click',openSw);
+  document.getElementById('sw-close')?.addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  q.addEventListener('input',()=>renderSw(q.value));
+  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSw();}});
+})();
+
+
+    const MOX_CLEAN="1 Wilhelt, the Rotcleaver\n1 Accursed Marauder\n1 Agadeem's Awakening // Agadeem, the Undercrypt\n1 An Offer You Can't Refuse\n1 Arcane Signet\n1 Ashnod's Altar\n1 Black Market Connections\n1 Bloodstained Mire\n1 Boggart Trawler // Boggart Bog\n1 Carrion Feeder\n1 Cavern of Souls\n1 Champion of the Perished\n1 Clearwater Pathway // Murkwater Pathway\n1 Cleaver Skaab\n1 Command Tower\n1 Counterspell\n1 Cryptbreaker\n1 Dark Ritual\n1 Deadly Dispute\n1 Death Baron\n1 Diabolic Intent\n1 Dimir Signet\n1 Diregraf Captain\n1 Diregraf Colossus\n1 Drowned Catacomb\n1 Essence Flux\n1 Exotic Orchard\n1 Feed the Swarm\n1 Fell the Profane // Fell Mire\n1 Fellwar Stone\n1 Flooded Strand\n1 Force of Negation\n1 Gloomlake Verge\n1 Gravecrawler\n1 Gray Merchant of Asphodel\n1 Headless Rider\n1 Hordewing Skaab\n1 Into the Flood Maw\n2 Island\n1 Jet Medallion\n1 Lazotep Plating\n1 Lazotep Quarry\n1 Living Death\n1 Lord of the Accursed\n1 Lord of the Undead\n1 Lost Monarch of Ifnir\n1 Malakir Rebirth // Malakir Mire\n1 Marsh Flats\n1 Midnight Reaper\n1 Misty Rainforest\n1 Morphic Pool\n1 Mystic Remora\n1 Necroduality\n1 Noxious Ghoul\n1 Otawara, Soaring City\n1 Phyrexian Tower\n1 Plague Belcher\n1 Polluted Delta\n1 Prismatic Vista\n1 Prophet of the Scarab\n1 Reanimate\n1 Relentless Dead\n1 Resculpt\n1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel\n1 Shambling Ghast\n1 Shipwreck Marsh\n1 Sidisi, Undead Vizier\n1 Sink into Stupor // Soporific Springs\n1 Skullclamp\n1 Sol Ring\n1 Stitcher's Supplier\n1 Sunken Hollow\n1 Sunken Ruins\n5 Swamp\n1 Swan Song\n1 Takenuma, Abandoned Mire\n1 Talisman of Dominance\n1 The Meathook Massacre\n1 The Scarab God\n1 The Soul Stone\n1 Toxic Deluge\n1 Undead Augur\n1 Undead Warchief\n1 Undercity Sewers\n1 Underground River\n1 Underground Sea\n1 Unearth\n1 Urborg, Tomb of Yawgmoth\n1 Vengeful Dead\n1 Verdant Catacombs\n1 Victimize\n1 Watery Grave\n1 Withering Torment\n1 Zombie Master\n1 Zul Ashur, Lich Lord";
+    const MOX_FULL="1 Wilhelt, the Rotcleaver #Commander\n1 Accursed Marauder #Synergy\n1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp\n1 An Offer You Can't Refuse #Protection\n1 Arcane Signet #Ramp\n1 Ashnod's Altar #Ramp\n1 Black Market Connections #Ramp #Draw\n1 Bloodstained Mire #Lands #UtilityLand\n1 Boggart Trawler // Boggart Bog #MDFC #Ramp\n1 Carrion Feeder #Synergy\n1 Cavern of Souls #Lands\n1 Champion of the Perished #Synergy\n1 Clearwater Pathway // Murkwater Pathway #Lands\n1 Cleaver Skaab #Synergy\n1 Command Tower #Lands\n1 Counterspell #Protection\n1 Cryptbreaker #Draw\n1 Dark Ritual #Ramp\n1 Deadly Dispute #Ramp #Draw\n1 Death Baron #Synergy\n1 Diabolic Intent #Tutor\n1 Dimir Signet #Ramp\n1 Diregraf Captain #Synergy\n1 Diregraf Colossus #Synergy\n1 Drowned Catacomb #Lands\n1 Essence Flux #Removal\n1 Exotic Orchard #Lands\n1 Feed the Swarm #Removal\n1 Fell the Profane // Fell Mire #MDFC #Removal\n1 Fellwar Stone #Ramp\n1 Flooded Strand #Lands #UtilityLand\n1 Force of Negation #Protection\n1 Gloomlake Verge #Lands\n1 Gravecrawler #Recursion\n1 Gray Merchant of Asphodel #Finisher\n1 Headless Rider #Synergy\n1 Hordewing Skaab #Draw\n1 Into the Flood Maw #Synergy\n2 Island #Lands\n1 Jet Medallion #Ramp\n1 Lazotep Plating #Protection\n1 Lazotep Quarry #Lands #UtilityLand\n1 Living Death #Synergy\n1 Lord of the Accursed #Synergy\n1 Lord of the Undead #Recursion\n1 Lost Monarch of Ifnir #Recursion\n1 Malakir Rebirth // Malakir Mire #MDFC #Ramp\n1 Marsh Flats #Lands #UtilityLand\n1 Midnight Reaper #Draw\n1 Misty Rainforest #Lands #UtilityLand\n1 Morphic Pool #Lands\n1 Mystic Remora #Draw\n1 Necroduality #Synergy\n1 Noxious Ghoul #Synergy\n1 Otawara, Soaring City #Lands #UtilityLand\n1 Phyrexian Tower #Lands\n1 Plague Belcher #Finisher\n1 Polluted Delta #Lands #UtilityLand\n1 Prismatic Vista #Lands #UtilityLand\n1 Prophet of the Scarab #Draw\n1 Reanimate #Synergy\n1 Relentless Dead #Recursion\n1 Resculpt #Removal\n1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw\n1 Shambling Ghast #Ramp\n1 Shipwreck Marsh #Lands\n1 Sidisi, Undead Vizier #Tutor\n1 Sink into Stupor // Soporific Springs #MDFC #Ramp\n1 Skullclamp #Draw\n1 Sol Ring #Ramp\n1 Stitcher's Supplier #Synergy\n1 Sunken Hollow #Lands\n1 Sunken Ruins #Lands\n5 Swamp #Lands\n1 Swan Song #Protection\n1 Takenuma, Abandoned Mire #Lands #UtilityLand\n1 Talisman of Dominance #Ramp\n1 The Meathook Massacre #Finisher\n1 The Scarab God #Removal #Finisher\n1 The Soul Stone #Ramp #Recursion\n1 Toxic Deluge #Synergy\n1 Undead Augur #Draw\n1 Undead Warchief #Ramp #Finisher\n1 Undercity Sewers #Lands\n1 Underground River #Lands\n1 Underground Sea #Lands\n1 Unearth #Recursion\n1 Urborg, Tomb of Yawgmoth #Lands\n1 Vengeful Dead #Finisher\n1 Verdant Catacombs #Lands #UtilityLand\n1 Victimize #Synergy\n1 Watery Grave #Lands\n1 Withering Torment #Removal\n1 Zombie Master #Synergy\n1 Zul Ashur, Lich Lord #Recursion\n\nSIDEBOARD:\n1 Promising Vein #BudgetSwap #Lands #UtilityLand\n1 Mistrise Village #BudgetSwap #Lands\n1 Tainted Isle #BudgetSwap #Lands\n1 Castle Locthwain #BudgetSwap #Lands #UtilityLand\n1 Darkwater Catacombs #BudgetSwap #Lands\n1 Vibrant Cityscape #BudgetSwap #Lands #UtilityLand\n1 Rooftop Storm #BudgetSwap #Synergy\n1 Fleshbag Marauder #BudgetSwap #Synergy\n1 Go for the Throat #BudgetSwap #Synergy\n1 Sidisi, Regent of the Mire #BudgetSwap #Recursion\n1 Cemetery Reaper #MetaTech #Removal\n1 Bojuka Bog #MetaTech #Lands #UtilityLand\n1 Necropotence #MetaTech #Synergy\n\nCONSIDERING:\n1 Phyrexian Altar #RunnerUp #Ramp\n1 Warren Soultrader #RunnerUp #Ramp\n1 Mikaeus, the Unhallowed #RunnerUp #Synergy\n1 Unholy Grotto #RunnerUp #Lands\n1 Poppet Stitcher // Poppet Factory #RunnerUp #Synergy\n1 Field of the Dead #RunnerUp #Lands\n1 Zombie Apocalypse #RunnerUp #Recursion\n1 Empty the Laboratory #RunnerUp #Synergy\n1 Entomb #RunnerUp #Tutor\n1 Grave Pact #RunnerUp #Synergy\n1 Dreadhorde Invasion #RunnerUp #Synergy\n1 Crowded Crypt #RunnerUp #Ramp\n1 Cyclonic Rift #RunnerUp #Synergy\n1 Demonic Tutor #RunnerUp #Tutor\n1 Liliana, Dreadhorde General #RunnerUp #Draw\n1 Endless Ranks of the Dead #RunnerUp #Synergy\n1 Bastion of Remembrance #FromPrevious #Finisher\n1 Bitter Triumph #FromPrevious #Removal\n1 Bojuka Bog #FromPrevious #Lands #UtilityLand\n1 Cabal Coffers #FromPrevious #Lands\n1 Corrupted Conviction #FromPrevious #Draw\n1 Damnation #FromPrevious #Wipe\n1 Deadly Rollick #FromPrevious #Removal\n1 Eldrazi Monument #FromPrevious #Synergy";
+    const MOX_PRIMER="# Wilhelt, the Rotcleaver — Bracket 3 Clash Primer\n\n> Budget ($460.31) ahorra $1602.06 frente a Unlimited ($2062.37) reteniendo Score 84/100 (Δ -1.0 pts).\n\n## Gameplan & Timeline (4v4)\n### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano\nTu primer mulligan es gratis en Commander. Buscá manos con acción en T2–T3 y al menos una pieza de robo o aceleración; evitá manos pasivas (retraso objetivo ≤ 0.18 turnos · 38 tierras efectivas, 1 taplands).\n\n### Turnos 1–3 · Setup & Motor — Desplegá rampa y establecé a Wilhelt, the Rotcleaver\nAcelerá maná y protegé tu primer motor de valor antes de sobre-extender la mesa. Tus piezas con mayor impacto marginal (Ablation) en el arranque son: Sol Ring, Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel, The Scarab God, Gravecrawler.\n\n### Turnos 4–6 · Escala & Presión — Convertí sinergia en presión letal sin regalar 3-por-1\nEl mazo alcanza mesa letal alrededor de T7 (~7 de cada 10 partidas (70.6%)). Usá tus 11 spot removals para frenar al jugador más adelantado y reservá tus wipes (0) solo cuando la mesa te supere.\n\n### Turnos 7+ · Cierre & Archenemy 1v3 — Guardá protección antes de comprometer el golpe final\nCuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (7 interacciones de stack / 5 protecciones) para cerrar con respaldo (66.8% c/protección). Dependencia del comandante: 70% · Exposición art/enc: 13 permanentes · Cementerio: 16.4%.\n\n## Key MVPs (Highest Marginal Impact)\n- **[[Sol Ring]]** (Ablation impact `18.54`)\n- **[[Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel]]** (Ablation impact `11.77`)\n- **[[The Scarab God]]** (Ablation impact `10.45`)\n- **[[Gravecrawler]]** (Ablation impact `9.68`)\n- **[[Dark Ritual]]** (Ablation impact `8.87`)\n- **[[Skullclamp]]** (Ablation impact `8.33`)\n\n## Modular Budget Swap Guide (Unlimited $2062.37 ↔ Budget $460.31)\nSee the **Sideboard** for the exact drop-in modular swaps:\n- `OUT` [[Underground Sea]] → `IN` [[Promising Vein]] (Tierras, Δ `$-1192.84`)\n- `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Mistrise Village]] (Tierras, Δ `$-51.45`)\n- `OUT` [[Cavern of Souls]] → `IN` [[Tainted Isle]] (Tierras, Δ `$-45.99`)\n- `OUT` [[Misty Rainforest]] → `IN` [[Castle Locthwain]] (Tierras, Δ `$-36.30`)\n- `OUT` [[Marsh Flats]] → `IN` [[Darkwater Catacombs]] (Tierras, Δ `$-33.26`)\n- `OUT` [[Otawara, Soaring City]] → `IN` [[Island]] (Tierras, Δ `$-32.52`)\n- `OUT` [[Verdant Catacombs]] → `IN` [[Vibrant Cityscape]] (Tierras, Δ `$-31.44`)\n- `OUT` [[Reanimate]] → `IN` [[Rooftop Storm]] (Sinergia / Motor, Δ `$-6.28`)\n- `OUT` [[The Soul Stone]] → `IN` [[Island]] (Rampa → Tierras, Δ `$-97.61`)\n- `OUT` [[Agadeem's Awakening // Agadeem, the Undercrypt]] → `IN` [[Fleshbag Marauder]] (Sinergia / Motor → Interacción, Δ `$-27.46`)\n- `OUT` [[Jet Medallion]] → `IN` [[Go for the Throat]] (Rampa → Interacción, Δ `$-17.22`)\n- `OUT` [[Diabolic Intent]] → `IN` [[Sidisi, Regent of the Mire]] (Sinergia / Motor → Núcleo Tribal, Δ `$-14.48`)\n- `OUT` [[Ashnod's Altar]] → `IN` [[Cemetery Reaper]] (Sinergia / Motor → Interacción, Δ `$-12.22`)\n- `OUT` [[Living Death]] → `IN` [[Foil]] (Wipes → Interacción, Δ `$-2.97`)\n\n## Notable Considering & Meta Flex Slots\n- **[[Phyrexian Altar]]** (`#RunnerUp #Ramp`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Warren Soultrader]]** (`#RunnerUp #Ramp`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Mikaeus, the Unhallowed]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Unholy Grotto]]** (`#RunnerUp #Lands`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Poppet Stitcher // Poppet Factory]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Field of the Dead]]** (`#RunnerUp #Lands`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Zombie Apocalypse]]** (`#RunnerUp #Recursion`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Empty the Laboratory]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Entomb]]** (`#RunnerUp #Tutor`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Grave Pact]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n\n## Rebuild Changelog (vs moxfield_previous)\nConservadas: **57** cartas | Cambios: **43** slots.\n- `OUT` [[Fleshbag Marauder]] → `IN` [[Lord of the Accursed]] — MVP empírico (Ablation +7.5)\n- `OUT` [[Viscera Seer]] → `IN` [[Champion of the Perished]] — MVP empírico (Ablation +2.8)\n- `OUT` [[Swiftfoot Boots]] → `IN` [[Accursed Marauder]] — MVP empírico (Ablation +3.0)\n- `OUT` [[Poppet Stitcher // Poppet Factory]] → `IN` [[Victimize]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Rooftop Storm]] → `IN` [[Living Death]] — Baja curva (ΔMV -1)\n- `OUT` [[Propaganda]] → `IN` [[Cleaver Skaab]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Pact of the Serpent]] → `IN` [[Necroduality]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Lightning Greaves]] → `IN` [[Into the Flood Maw]] — Baja curva (ΔMV -1)\n- `OUT` [[Eldrazi Monument]] → `IN` [[Reanimate]] — Baja curva (ΔMV -4)\n- `OUT` [[Mikaeus, the Unhallowed]] → `IN` [[Stitcher's Supplier]] — Baja curva (ΔMV -5) · MVP empírico (Ablation +3.3)\n- `OUT` [[Reality Shift]] → `IN` [[Essence Flux]] — Baja curva (ΔMV -1)\n";
+    document.getElementById('btn-cp-mox-clean')?.addEventListener('click',()=>cpSafe(MOX_CLEAN,'Lista Unlimited (100c) copiada para Moxfield'));
+    document.getElementById('btn-cp-full')?.addEventListener('click',()=>cpSafe(MOX_FULL,'Lista Unlimited + #Tags + Sideboard + Considering copiada'));
+    document.getElementById('btn-cp-primer')?.addEventListener('click',()=>cpSafe(MOX_PRIMER,'Primer Moxfield (Markdown) copiado'));
+    </script></body></html>

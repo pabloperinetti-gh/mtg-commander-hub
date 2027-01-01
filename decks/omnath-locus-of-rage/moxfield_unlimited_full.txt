@@ -1,0 +1,123 @@
+1 Omnath, Locus of Rage #Commander
+1 Ancient Greenwarden #Synergy
+1 Arid Mesa #Lands #UtilityLand
+1 Awaken the Woods #Synergy
+1 Azusa, Lost but Seeking #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Burgeoning #Ramp
+1 Champion of the Path #Finisher
+1 Chaos Warp #Synergy
+1 Cinder Glade #Lands
+1 Collective Resistance #Protection #Removal
+1 Command Beacon #Lands
+1 Command Tower #Lands
+1 Commercial District #Lands
+1 Delighted Halfling #Ramp
+1 Demolition Field #Lands #UtilityLand
+1 Dire-Strain Rampage #Removal #Recursion
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Dryad Arbor #Lands
+1 Dryad of the Ilysian Grove #Synergy
+1 Elemental Bond #Draw
+1 Endurance #Synergy
+1 Entish Restoration #Ramp
+1 Exploration #Synergy
+1 Fabled Passage #Lands #UtilityLand
+1 Farseek #Ramp
+1 Fire-Lit Thicket #Lands
+1 Flamebraider #Synergy
+6 Forest #Lands
+1 Garruk's Uprising #Draw
+1 Genesis Device #Ramp
+1 Goblin Bombardment #Removal
+1 Greater Good #Draw
+1 Green Sun's Zenith #Synergy
+1 Harrow #Ramp
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Icetill Explorer #Synergy
+1 Karplusan Forest #Lands
+1 Lotus Cobra #Ramp
+1 Lumra, Bellow of the Woods #Recursion
+1 Misty Rainforest #Lands #UtilityLand
+4 Mountain #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Nissa, Resurgent Animist #Ramp
+1 Oracle of Mul Daya #Synergy
+1 Overload #Removal
+1 Parallel Lives #Synergy
+1 Prismatic Vista #Lands #UtilityLand
+1 Purphoros, God of the Forge #Synergy
+1 Pyroblast #Protection #Removal
+1 Ramunap Excavator #Synergy
+1 Red Elemental Blast #Protection
+1 Return to Nature #Removal
+1 Rootbound Crag #Lands
+1 Sakura-Tribe Elder #Ramp
+1 Scalding Tarn #Lands #UtilityLand
+1 Scapeshift #Ramp
+1 Scute Swarm #Synergy
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass #MDFC #Ramp
+1 Skyshroud Claim #Ramp #Tutor
+1 Sol Ring #Ramp
+1 Spire Garden #Lands
+1 Splendid Reclamation #Recursion
+1 Stomping Ground #Lands
+1 Strip Mine #Lands #UtilityLand
+1 Sylvan Library #Synergy
+1 Sylvan Safekeeper #Synergy
+1 Taiga #Lands
+1 Tannuk, Memorial Ensign #Draw
+1 Terror of the Peaks #Finisher
+1 Thornspire Verge #Lands
+1 Three Visits #Ramp
+1 Tireless Provisioner #Ramp
+1 Tireless Tracker #Draw
+1 Titania, Protector of Argoth #Recursion
+1 Traveling Chocobo #Synergy
+1 Tribute to the World Tree #Draw
+1 Untimely Malfunction #Protection #Removal
+1 Valakut Exploration #Draw
+1 Vandalblast #Removal
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Mossfire Valley #BudgetSwap #Lands
+1 Mina and Denn, Wildborn #BudgetSwap #Synergy
+1 Planar Engineering #BudgetSwap #Synergy
+1 Leafkin Avenger #BudgetSwap #Ramp #Finisher
+1 Greensleeves, Maro-Sorcerer #MetaTech #Protection
+
+CONSIDERING:
+1 Legolas's Quick Reflexes #VerifiedAlt #Finisher
+1 Kamahl's Will #VerifiedAlt #Finisher
+1 Archdruid's Charm #VerifiedAlt #Removal #Finisher
+1 Broken Bond #VerifiedAlt #Removal #Ramp
+1 Crop Rotation #RunnerUp #Ramp
+1 Crucible of Worlds #RunnerUp #Synergy
+1 Warstorm Surge #RunnerUp #Finisher
+1 Gruul Turf #RunnerUp #Lands
+1 Blasphemous Act #RunnerUp #Synergy
+1 Avenger of Zendikar #RunnerUp #Synergy
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Field of the Dead #RunnerUp #Lands
+1 Kodama's Reach #RunnerUp #Ramp
+1 Cultivate #RunnerUp #Ramp
+1 Doubling Season #RunnerUp #Synergy
+1 Conduit of Worlds #RunnerUp #Synergy
+1 Ashaya, Soul of the Wild #FromPrevious #Synergy
+1 Boundless Realms #FromPrevious #Ramp
+1 Cabaretti Courtyard #FromPrevious #Lands #UtilityLand
+1 Case of the Locked Hothouse #FromPrevious #Synergy
+1 Constant Mists #FromPrevious #Protection
+1 Courser of Kruphix #FromPrevious #Synergy

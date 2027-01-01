@@ -1,0 +1,131 @@
+1 Wolverine, Best There Is #Commander
+1 Arcane Signet #Ramp
+1 Arena of Glory #Lands
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Beast Within #Removal
+1 Berserk #Synergy
+1 Birds of Paradise #Ramp
+1 Bite Down #Finisher
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bristly Bill, Spine Sower #Synergy
+1 Bushwhack #Ramp
+1 Chandra's Ignition #Finisher
+1 Cinder Glade #Lands
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Commander's Plate #Protection
+1 Commercial District #Lands
+1 Copperline Gorge #Lands
+1 Cragcrown Pathway // Timbercrown Pathway #Lands
+1 Delighted Halfling #Ramp
+1 Elvish Mystic #Ramp
+1 Embercleave #Finisher
+1 Endurance #Synergy
+1 Epic Fight #Synergy
+1 Fanatic of Rhonas #Ramp
+1 Fight for the Throne #Draw
+1 Fire-Lit Thicket #Lands
+4 Forest #Lands
+1 Fyndhorn Elves #Ramp
+1 Giantfall #Removal #Finisher
+1 Grove of the Burnwillows #Lands
+1 Hardened Scales #Synergy
+1 Heroic Intervention #Protection
+1 Hexing Squelcher #Synergy
+1 Hunter's Insight #Synergy
+1 Hunter's Talent #Draw #Finisher
+1 Karplusan Forest #Lands
+1 Kediss, Emberclaw Familiar #Synergy
+1 Keen Sense #Draw
+1 Khalni Ambush // Khalni Territory #MDFC #Ramp
+1 Kodama of the West Tree #Ramp
+1 Legolas's Quick Reflexes #Finisher
+1 Level Up #Draw
+1 Llanowar Elves #Ramp
+1 Misty Rainforest #Lands #UtilityLand
+1 Mjölnir, Hammer of Thor #Synergy
+2 Mountain #Lands
+1 Nature's Lore #Ramp
+1 Neyith of the Dire Hunt #Draw
+1 Nibelheim Aflame #Draw #Recursion
+1 Opal Palace #Lands
+1 Ozolith, the Shattered Spire #Synergy
+1 Pain for All #Finisher
+1 Power Fist #Synergy
+1 Prismatic Vista #Lands #UtilityLand
+1 Ram Through #Finisher
+1 Rancor #Synergy
+1 Return of the Wildspeaker #Draw #Finisher
+1 Rhythm of the Wild #Synergy
+1 Rockfall Vale #Lands
+1 Rootbound Crag #Lands
+1 Scythecat Cub #Synergy
+1 Season of Growth #Draw
+1 Shadowspear #Synergy
+1 Shinka, the Bloodsoaked Keep #Lands
+1 Snakeskin Veil #Protection
+1 Sol Ring #Ramp
+1 Spire Garden #Lands
+1 Stomping Ground #Lands
+1 Strength of Will #Protection
+1 Stump Stomp // Burnwillow Clearing #MDFC #Ramp
+1 Swiftfoot Boots #Synergy
+1 Sylvan Library #Synergy
+1 Taiga #Lands
+1 Tail Swipe #Synergy
+1 Tamiyo's Safekeeping #Protection
+1 Terrasymbiosis #Synergy
+1 The Last Agni Kai #Synergy
+1 The Ozolith #Synergy
+1 Thornspire Verge #Lands
+1 Three Visits #Ramp
+1 Tyrite Sanctum #Lands
+1 Tyvar's Stand #Protection
+1 Ulvenwald Tracker #Synergy
+1 Untimely Malfunction #Protection #Removal
+1 Utopia Sprawl #Synergy
+1 Vandalblast #Removal
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Wild Growth #Synergy
+1 Windswept Heath #Lands #UtilityLand
+1 Wolverine, Claws Out #Synergy
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Ride the Shoopuf #BudgetSwap #Synergy
+1 Promising Vein #BudgetSwap #Lands #UtilityLand
+1 Mask of Avacyn #BudgetSwap #Synergy
+1 Mossfire Valley #BudgetSwap #Lands
+1 Force of Vigor #BudgetSwap #Synergy
+1 Dragonfire Blade #BudgetSwap #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+1 Sword of Feast and Famine #MetaTech #Protection
+
+CONSIDERING:
+1 Plaza of Heroes #VerifiedAlt #Lands
+1 Avengers Tower #VerifiedAlt #Lands
+1 Okina, Temple to the Grandfathers #VerifiedAlt #Lands
+1 Cavern of Souls #VerifiedAlt #Lands
+1 Xenagos, God of Revels #RunnerUp #Synergy
+1 Deflecting Swat #RunnerUp #Synergy
+1 Kessig Wolf Run #RunnerUp #Lands
+1 Rogue's Passage #RunnerUp #Lands
+1 Innkeeper's Talent #RunnerUp #Synergy
+1 Rite of Passage #RunnerUp #Synergy
+1 Halana and Alena, Partners #RunnerUp #Synergy
+1 Forgotten Ancient #RunnerUp #Synergy
+1 Jeska's Will #RunnerUp #Ramp #Draw
+1 Bear Umbra #RunnerUp #Synergy
+1 Lizard Blades #RunnerUp #Finisher
+1 Basilisk Collar #RunnerUp #Synergy
+1 Arena #FromPrevious #Lands #UtilityLand
+1 Beast Whisperer #FromPrevious #Draw
+1 Blasphemous Act #FromPrevious #Synergy
+1 Bolt Bend #FromPrevious #Protection
+1 Branching Evolution #FromPrevious #Synergy
+1 Brash Taunter #FromPrevious #Synergy
+1 Chaos Warp #FromPrevious #Synergy

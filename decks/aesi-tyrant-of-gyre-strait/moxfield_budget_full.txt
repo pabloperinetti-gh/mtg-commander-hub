@@ -1,0 +1,125 @@
+1 Aesi, Tyrant of Gyre Strait #Commander
+1 Aetherize #Synergy
+1 An Offer You Can't Refuse #Protection
+1 Ancient Greenwarden #Synergy
+1 Arcane Denial #Protection #Draw
+1 Archdruid's Charm #Removal #Finisher
+1 Avenger of Zendikar #Synergy
+1 Azusa, Lost but Seeking #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Breeding Pool #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Counterspell #Protection
+1 Craterhoof Behemoth #Finisher
+1 Dreamroot Cascade #Lands
+1 Dryad of the Ilysian Grove #Synergy
+1 Edge of Autumn #Ramp
+1 Entish Restoration #Ramp
+1 Exploration #Synergy
+1 Exploration Broodship #Recursion
+1 Explore #Draw
+1 Fabled Passage #Lands #UtilityLand
+1 Farseek #Ramp
+1 Flooded Grove #Lands
+1 Flooded Strand #Lands #UtilityLand
+1 Force of Negation #Protection
+1 Force of Vigor #Synergy
+8 Forest #Lands
+1 Greensleeves, Maro-Sorcerer #Protection
+1 Growth Spiral #Ramp #Draw
+1 Heroic Intervention #Protection
+1 Hinterland Harbor #Lands
+1 Horizon of Progress #Lands #UtilityLand
+1 Icetill Explorer #Synergy
+1 Into the Roil #Draw
+8 Island #Lands
+1 Kiora, the Crashing Wave #Protection #Draw
+1 Loot, Exuberant Explorer #Synergy
+1 Lotus Cobra #Ramp
+1 Mistrise Village #Lands
+1 Mole Man, Moloid Master #Synergy
+1 Mossborn Hydra #Synergy
+1 Mystic Remora #Draw
+1 Mystic Sanctuary #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Nature's Rhythm #Tutor
+1 Nissa, Resurgent Animist #Ramp
+1 Oboro, Palace in the Clouds #Lands
+1 Oracle of Mul Daya #Synergy
+1 Overflowing Basin #Lands
+1 Planar Engineering #Synergy
+1 Pongify #Removal
+1 Promising Vein #Lands #UtilityLand
+1 Rampaging Baloths #Finisher
+1 Ramunap Excavator #Synergy
+1 Rejuvenating Springs #Lands
+1 Rending Vines #Removal #Draw
+1 Return of the Wildspeaker #Draw #Finisher
+1 Return to Nature #Removal
+1 Sakura-Tribe Elder #Ramp
+1 Sakura-Tribe Scout #Ramp
+1 Scute Swarm #Synergy
+1 Simic Charm #Protection
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sodden Verdure #Lands
+1 Sol Ring #Ramp
+1 Spelunking #Ramp #Draw
+1 Splendid Reclamation #Recursion
+1 Springheart Nantuko #Synergy
+1 Stubborn Denial #Protection
+1 Swan Song #Protection
+1 Tatyova, Benthic Druid #Draw
+1 Three Visits #Ramp
+1 Tireless Provisioner #Ramp
+1 Uro, Titan of Nature's Wrath #Ramp #Draw
+1 Veil of Summer #Protection #Draw
+1 Waterlogged Grove #Lands #UtilityLand
+1 Willowrush Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya Coast #Lands
+
+SIDEBOARD:
+1 Tropical Island #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Otawara, Soaring City #UpgradeTarget #Lands #UtilityLand
+1 Verdant Catacombs #UpgradeTarget #Lands #UtilityLand
+1 Prismatic Vista #UpgradeTarget #Lands #UtilityLand
+1 Burgeoning #UpgradeTarget #Ramp
+1 Sylvan Library #UpgradeTarget #Synergy
+1 Polluted Delta #UpgradeTarget #Lands #UtilityLand
+1 Delighted Halfling #UpgradeTarget #Ramp
+1 Yavimaya, Cradle of Growth #UpgradeTarget #Lands
+
+CONSIDERING:
+1 Broken Bond #VerifiedAlt #Removal #Ramp
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Bonny Pall, Clearcutter #VerifiedAlt #Draw
+1 Crop Rotation #RunnerUp #Ramp
+1 Crucible of Worlds #RunnerUp #Synergy
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Simic Growth Chamber #RunnerUp #Lands
+1 Field of the Dead #RunnerUp #Lands
+1 Reliquary Tower #RunnerUp #Lands
+1 Kodama of the East Tree #RunnerUp #Synergy
+1 Ashaya, Soul of the Wild #RunnerUp #Synergy
+1 Mana Drain #RunnerUp #Protection
+1 Rhystic Study #RunnerUp #Draw
+1 Strip Mine #RunnerUp #Lands #UtilityLand
+1 Cultivator Colossus #RunnerUp #Ramp #Draw
+1 Roil Elemental #RunnerUp #Finisher
+1 Alchemist's Refuge #FromPrevious #Lands
+1 Arcane Denial #FromPrevious #Protection #Draw
+1 Barkchannel Pathway // Tidechannel Pathway #FromPrevious #Lands
+1 Bristly Bill, Spine Sower #FromPrevious #Synergy
+1 Cavern of Souls #FromPrevious #Lands
+1 Conduit of Worlds #FromPrevious #Synergy
+1 Constant Mists #FromPrevious #Protection

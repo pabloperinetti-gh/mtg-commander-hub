@@ -1,0 +1,130 @@
+1 Eriette of the Charmed Apple #Commander
+1 All That Glitters #Synergy
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Archon of Cruelty #Draw #Finisher
+1 Archon of Sun's Grace #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Blind Obedience #Synergy
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Break the Spell #Removal #Draw
+1 Brightclimb Pathway // Grimclimb Pathway #Lands
+1 Castle Locthwain #Lands #UtilityLand
+1 Caves of Koilos #Lands
+1 Changing Loyalty #Synergy
+1 Coercive Impetus #Draw
+1 Command Tower #Lands
+1 Concealed Courtyard #Lands
+1 Damn #Removal
+1 Darksteel Mutation #Synergy
+1 Deadly Rollick #Removal
+1 Desolate Mire #Lands
+1 Eclipsed Steppe #Lands
+1 Eiganjo Dynastorian // Replenish #Recursion
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Enduring Tenacity #Synergy
+1 Esper Sentinel #Draw
+1 Ethereal Armor #Synergy
+1 Exotic Orchard #Lands
+1 Eye of Nidhogg #Synergy
+1 Feather of Flight #Draw
+1 Federation Resupply #Tutor
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Fetid Heath #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Folk Hero #Draw
+1 Fracture #Removal
+1 General's Enforcer #Synergy
+1 Generous Gift #Removal
+1 Ghoulish Impetus #Synergy
+1 Gift of Immortality #Synergy
+1 Godless Shrine #Lands
+1 Grim Guardian #Finisher
+1 Hateful Eidolon #Draw
+1 Herald of Amity #Synergy
+1 Isolated Chapel #Lands
+1 Kaya's Ghostform #Synergy
+1 Killian, Decisive Mentor #Draw
+1 Killian, Ink Duelist #Synergy
+1 Kor Spiritdancer #Draw
+1 Light-Paws, Emperor's Voice #Tutor
+1 Lord Skitter's Blessing #Synergy
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Mantle of the Ancients #Recursion
+1 Marsh Flats #Lands #UtilityLand
+1 Mesa Enchantress #Draw
+1 Not Dead After All #Synergy
+1 Open the Armory #Tutor
+1 Orzhov Signet #Ramp
+1 Parasitic Impetus #Synergy
+1 Path to Exile #Removal
+1 Pearl-Ear, Imperial Advisor #Draw
+5 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Retether #Recursion
+1 Sage's Reverie #Draw
+1 Scriv, the Obligator #Synergy
+1 Shadowy Backstreet #Lands
+1 Shattered Sanctum #Lands
+1 Sheltered by Ghosts #Removal
+1 Silent Clearing #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Spirit Link #Synergy
+1 Spirit Mantle #Protection
+1 Sram, Senior Edificer #Draw
+1 Starfield Mystic #Ramp
+1 Supernatural Stamina #Synergy
+4 Swamp #Lands
+1 Swords to Plowshares #Removal
+1 Tainted Field #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talisman of Hierarchy #Ramp
+1 Timely Ward #Synergy
+1 Transcendent Envoy #Ramp
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Vampiric Link #Synergy
+1 Vault of Champions #Lands
+1 Vito, Thorn of the Dusk Rose #Synergy
+1 Winds of Rath #Wipe
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Scrubland #UpgradeTarget #Lands
+1 Hall of Heliod's Generosity #UpgradeTarget #Lands
+1 Dawn's Truce #UpgradeTarget #Protection
+1 Clever Concealment #UpgradeTarget #Protection
+1 Land Tax #UpgradeTarget #Ramp
+1 Teferi's Protection #MetaTech #Protection
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Unquestioned Authority #MetaTech #Protection #Draw
+1 Flickering Ward #MetaTech #Protection
+
+CONSIDERING:
+1 Turbulent Moor #VerifiedAlt #Lands
+1 Reflecting Pool #VerifiedAlt #Lands
+1 Tainted Field #VerifiedAlt #Lands
+1 Snow-Covered Swamp #VerifiedAlt #Lands
+1 Nykthos, Shrine to Nyx #VerifiedAlt #Lands
+1 Greater Auramancy #RunnerUp #Synergy
+1 Songbirds' Blessing #RunnerUp #Synergy
+1 Ondu Spiritdancer #RunnerUp #Synergy
+1 Serra's Sanctum #RunnerUp #Lands
+1 Sphere of Safety #RunnerUp #Synergy
+1 Arcane Lighthouse #RunnerUp #Lands
+1 Reprobation #RunnerUp #Synergy
+1 Replenish #RunnerUp #Recursion
+1 Minion's Return #RunnerUp #Synergy
+1 Danitha Capashen, Paragon #RunnerUp #Ramp
+1 Nurgle's Rot #RunnerUp #Synergy
+1 Archivist of Oghma #FromPrevious #Draw
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Benevolent Blessing #FromPrevious #Protection
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Chains of Custody #FromPrevious #Removal
+1 City of Brass #FromPrevious #Lands
+1 Daybreak Coronet #FromPrevious #Synergy

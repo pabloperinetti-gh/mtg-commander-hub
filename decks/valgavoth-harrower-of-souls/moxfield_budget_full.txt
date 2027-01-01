@@ -1,0 +1,130 @@
+1 Valgavoth, Harrower of Souls #Commander
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 Ankh of Mishra #Synergy
+1 Arcane Signet #Ramp
+1 Basilisk Collar #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Blackcleave Cliffs #Lands
+1 Blasphemous Act #Synergy
+1 Blazemire Verge #Lands
+1 Blightstep Pathway // Searstep Pathway #Lands
+1 Blood Artist #Synergy
+1 Blood Crypt #Lands
+1 Blood Seeker #Synergy
+1 Bloodchief Ascension #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Bolt Bend #Protection
+1 Castle Locthwain #Lands #UtilityLand
+1 Chandra's Ignition #Finisher
+1 Chaos Warp #Synergy
+1 Command Tower #Lands
+1 Dark Ritual #Ramp
+1 Deadly Rollick #Removal
+1 Dragonskull Summit #Lands
+1 Enchanter's Bane #Finisher
+1 Exotic Orchard #Lands
+1 Fate Unraveler #Synergy
+1 Feed the Swarm #Removal
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Gideon the Oathless #Synergy
+1 Gleeful Arsonist #Finisher
+1 Graven Cairns #Lands
+1 Harsh Mentor #Synergy
+1 Haunted Ridge #Lands
+1 Kardur, Doomscourge #Finisher
+1 Kaya's Ghostform #Synergy
+1 Kederekt Parasite #Synergy
+1 Lightning Bolt #Removal
+1 Luxury Suite #Lands
+1 Magebane Lizard #Synergy
+1 Mai, Scornful Striker #Synergy
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Manabarbs #Synergy
+1 Mind Stone #Ramp #Draw
+1 Mithril Coat #Synergy
+1 Mogis, God of Slaughter #Synergy
+1 Morbid Opportunist #Draw
+1 Mount Doom #Lands
+5 Mountain #Lands
+1 Not Dead After All #Synergy
+1 Ob Nixilis, Captive Kingpin #Draw
+1 Ojer Axonil, Deepest Might // Temple of Power #Ramp #Finisher
+1 Polluted Delta #Lands #UtilityLand
+1 Pyroblast #Protection #Removal
+1 Rakdos Charm #Wipe #HateTech
+1 Rakdos Signet #Ramp
+1 Razorkin Needlehead #Synergy
+1 Red Elemental Blast #Protection
+1 Roiling Vortex #HateTech
+1 Scrawling Crawler #Synergy
+1 Shadowblood Ridge #Lands
+1 Shadowspear #Synergy
+1 Sign in Blood #Synergy
+1 Smoldering Marsh #Lands
+1 Sokenzan, Crucible of Defiance #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Spiteful Visions #Synergy
+1 Stormfist Crusader #Synergy
+1 Sulfuric Vortex #Synergy
+1 Sulfurous Springs #Lands
+1 Suspended Sentence #Removal
+9 Swamp #Lands
+1 Swiftfoot Boots #Synergy
+1 Tainted Peak #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talisman of Indulgence #Ramp
+1 Tectonic Giant #Draw
+1 Terminate #Removal
+1 The Lord of Pain #HateTech #Finisher
+1 Theater of Horrors #Removal
+1 Thought Vessel #Ramp
+1 Tibalt's Trickery #Protection
+1 Toxic Deluge #Synergy
+1 Underworld Dreams #Synergy
+1 Untimely Malfunction #Protection #Removal
+1 Vandalblast #Removal
+1 Withering Torment #Removal
+
+SIDEBOARD:
+1 Badlands #UpgradeTarget #Lands
+1 Sheoldred, the Apocalypse #UpgradeTarget #Draw
+1 Urborg, Tomb of Yawgmoth #UpgradeTarget #Lands
+1 Bloodthirsty Conqueror #UpgradeTarget #Synergy
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Arid Mesa #UpgradeTarget #Lands #UtilityLand
+1 Verdant Catacombs #UpgradeTarget #Lands #UtilityLand
+1 Marsh Flats #UpgradeTarget #Lands #UtilityLand
+1 Hexing Squelcher #UpgradeTarget #Synergy
+1 Witch's Clinic #UpgradeTarget #Lands
+1 Lotus Petal #UpgradeTarget #Ramp
+1 Solphim, Mayhem Dominus #UpgradeTarget #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+1 Cemetery Gatekeeper #MetaTech #Synergy
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Archfiend of Despair #MetaTech #HateTech #Finisher
+
+CONSIDERING:
+1 Viv Vision, Teen Synthezoid #VerifiedAlt #Draw
+1 Rankle, Master of Pranks #VerifiedAlt #Synergy
+1 Shelob, Dread Weaver #VerifiedAlt #Draw
+1 Sahir, Visitor in Darkness #VerifiedAlt #Draw
+1 Star Athlete #VerifiedAlt #Synergy
+1 Orcish Bowmasters #RunnerUp #Removal
+1 Lightning Greaves #RunnerUp #Synergy
+1 Deflecting Swat #RunnerUp #Synergy
+1 Rug of Smothering #RunnerUp #Synergy
+1 Zo-Zu the Punisher #RunnerUp #Synergy
+1 Jeska's Will #RunnerUp #Ramp #Draw
+1 Demonic Tutor #RunnerUp #Tutor
+1 Spellshock #RunnerUp #Synergy
+1 Leechridden Swamp #RunnerUp #Lands
+1 Exquisite Blood #RunnerUp #Synergy
+1 Raucous Theater #RunnerUp #Lands
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Chandra, Awakened Inferno #FromPrevious #Synergy
+1 Court of Ambition #FromPrevious #Draw #Finisher
+1 Damnation #FromPrevious #Wipe
+1 Dauthi Voidwalker #FromPrevious #Synergy
+1 Exsanguinate #FromPrevious #Finisher
