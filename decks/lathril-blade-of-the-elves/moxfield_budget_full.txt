@@ -1,0 +1,130 @@
+1 Lathril, Blade of the Elves #Commander
+1 Abrupt Decay #Removal
+1 Allosaurus Shepherd #Synergy
+1 Arbor Elf #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Assassin's Trophy #Removal
+1 Beast Whisperer #Draw
+1 Blooming Marsh #Lands
+1 Canopy Tactician #Ramp
+1 Cavern of Souls #Lands
+1 Champions of the Perfect #Draw
+1 Chord of Calling #Tutor
+1 Circle of Dreams Druid #Ramp
+1 Command Tower #Lands
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Dionus, Elvish Archdruid #Synergy
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Eclipsed Realms #Lands
+1 Eladamri, Korvecdal #Synergy
+1 Elven Ambush #Synergy
+1 Elven Chorus #Ramp
+1 Elves of Deep Shadow #Ramp
+1 Elvish Archdruid #Ramp
+1 Elvish Champion #Synergy
+1 Elvish Harbinger #Ramp #Tutor
+1 Elvish Mystic #Ramp
+1 Elvish Warmaster #Synergy
+1 Ezuri, Renegade Leader #Finisher
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Force of Vigor #Synergy
+5 Forest #Lands
+1 Freyalise, Llanowar's Fury #Removal #Ramp
+1 Fyndhorn Elves #Ramp
+1 Galadhrim Brigade #Synergy
+1 Gilt-Leaf Palace #Lands
+1 Glissa Sunslayer #Removal #Draw
+1 Golgari Charm #Wipe
+1 Heritage Druid #Ramp
+1 Heroic Intervention #Protection
+1 High Perfect Morcant #Synergy
+1 Imperious Perfect #Synergy
+1 Joraga Warcaller #Synergy
+1 Kindred Dominance #Wipe
+1 Leaf-Crowned Visionary #Draw
+1 Llanowar Elves #Ramp
+1 Llanowar Visionary #Ramp #Draw
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marwyn, the Nurturer #Synergy
+1 Miara, Thorn of the Glade #Draw
+1 Morcant's Loyalist #Recursion
+1 Nullmage Shepherd #Removal
+1 Nurturing Peatland #Lands #UtilityLand
+1 Overgrown Tomb #Lands
+1 Pact of the Serpent #Synergy
+1 Paradise Druid #Ramp
+1 Priest of Titania #Ramp
+1 Quest for Renewal #Synergy
+1 Quirion Ranger #Synergy
+1 Realmwalker #Synergy
+1 Reclamation Sage #Removal
+1 Return to Nature #Removal
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Selfless Safewright #Protection
+1 Shaman of the Pack #Synergy
+1 Skemfar Shadowsage #Finisher
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+8 Swamp #Lands
+1 Twilight Mire #Lands
+1 Tyvar Kell #Ramp #Draw
+1 Tyvar, the Pummeler #Protection #Finisher
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Viridescent Bog #Lands
+1 Vitalize #Synergy
+1 Wastewood Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Wirewood Channeler #Synergy
+1 Wirewood Symbiote #Synergy
+1 Witherbloom Charm #Removal #Draw
+1 Wooded Foothills #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Bayou #UpgradeTarget #Lands
+1 Eladamri, Lord of Leaves #UpgradeTarget #Synergy
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Three Tree City #UpgradeTarget #Lands #UtilityLand
+1 Formidable Speaker #UpgradeTarget #Tutor
+1 Wirewood Lodge #UpgradeTarget #Lands
+1 Tyvar the Bellicose #UpgradeTarget #Synergy
+1 Legolas's Quick Reflexes #UpgradeTarget #Finisher
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 Green Sun's Zenith #UpgradeTarget #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Collective Resistance #VerifiedAlt #Protection #Removal
+1 Return to Nature #VerifiedAlt #Removal
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Craterhoof Behemoth #RunnerUp #Finisher
+1 Seedborn Muse #RunnerUp #Synergy
+1 Staff of Domination #RunnerUp #Draw
+1 Elvish Promenade #RunnerUp #Synergy
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Elvish Harbinger #RunnerUp #Ramp #Tutor
+1 Lys Alana Huntmaster #RunnerUp #Synergy
+1 Tyvar Kell #RunnerUp #Ramp #Draw
+1 Wolverine Riders #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Guardian Project #RunnerUp #Draw
+1 Umbral Mantle #RunnerUp #Synergy
+1 Timberwatch Elf #RunnerUp #Synergy
+1 Abomination of Llanowar #FromPrevious #Synergy
+1 Arcane Signet #FromPrevious #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Beastmaster Ascension #FromPrevious #Finisher
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Castle Garenbrig #FromPrevious #Lands
+1 Diabolic Intent #FromPrevious #Tutor

@@ -1,0 +1,93 @@
+1 Skullbriar, the Walking Grave
+1 Lotus Petal
+1 Sol Ring
+1 Birds of Paradise
+1 Delighted Halfling
+1 Deathrite Shaman
+1 Elves of Deep Shadow
+1 Llanowar Elves
+1 Elvish Mystic
+1 Arcane Signet
+1 Nature's Lore
+1 Three Visits
+1 Kodama of the West Tree
+1 Hardened Scales
+1 The Ozolith
+1 Berserk
+1 Ozolith, the Shattered Spire
+1 Winding Constrictor
+1 Innkeeper's Talent
+1 Bristly Bill, Spine Sower
+1 Scythecat Cub
+1 Level Up
+1 Sphere Grid
+1 Branching Evolution
+1 High Score
+1 Kami of Whispered Hopes
+1 Dr. Joseph M'Benga
+1 Finale of Devastation
+1 Overwhelming Stampede
+1 Rancor
+1 Shadowspear
+1 Unexpected Fangs
+1 Hornbash Mentor
+1 Qarsi Revenant
+1 Daring Fiendbonder
+1 Slippery Bogbonder
+1 Scavenged Brawler
+1 Titanoth Rex
+1 Void Beckoner
+1 Vraska Joins Up
+1 Hollowmurk Siege
+1 Sylvan Library
+1 Terrasymbiosis
+1 Greater Good
+1 Return of the Wildspeaker
+1 Legolas's Quick Reflexes
+1 Tamiyo's Safekeeping
+1 Tyvar's Stand
+1 Veil of Summer
+1 Heroic Intervention
+1 Collective Resistance
+1 Origin of Metalbending
+1 Nature's Claim
+1 Assassin's Trophy
+1 Diabolic Intent
+1 Golgari Charm
+1 Heritage Reclamation
+1 Dina's Guidance
+1 Toxic Deluge
+1 Damnation
+1 Deadly Rollick
+1 Jarad's Orders
+1 Revitalizing Repast // Old-Growth Grove
+1 Malakir Rebirth // Malakir Mire
+1 Fell the Profane // Fell Mire
+1 Bridgeworks Battle // Tanglespan Bridgeworks
+1 Boggart Trawler // Boggart Bog
+1 Disciple of Freyalise // Garden of Freyalise
+1 Bayou
+1 Overgrown Tomb
+1 Verdant Catacombs
+1 Misty Rainforest
+1 Windswept Heath
+1 Bloodstained Mire
+1 Marsh Flats
+1 Command Tower
+1 Undergrowth Stadium
+1 Woodland Cemetery
+1 Deathcap Glade
+1 Llanowar Wastes
+1 Wastewood Verge
+1 Twilight Mire
+1 Darkbore Pathway // Slitherbore Pathway
+1 Nurturing Peatland
+1 Blooming Marsh
+1 Mana Confluence
+1 City of Brass
+1 Urborg, Tomb of Yawgmoth
+1 Yavimaya, Cradle of Growth
+1 Boseiju, Who Endures
+1 Shizo, Death's Storehouse
+5 Forest
+4 Swamp

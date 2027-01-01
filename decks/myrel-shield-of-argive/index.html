@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const saved = localStorage.getItem("mtg-studio-color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>MTG Commander Studio v9.5.0</title>
+  <style>
+    @view-transition { navigation: auto; }
+    :root {
+      color-scheme: light dark;
+      &:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
+      &:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+
+      --bg: light-dark(#f8fafc, #070b14);
+      --surface: light-dark(#ffffff, #0f172a);
+      --surface-2: light-dark(#f1f5f9, #1e293b);
+      --border: light-dark(#cbd5e1, #293548);
+      --border-soft: light-dark(#e2e8f0, #1b2436);
+      --fg: light-dark(#0f172a, #f1f5f9);
+      --muted: light-dark(#475569, #94a3b8);
+      --accent: light-dark(#2563eb, #60a5fa);
+      --accent-soft: light-dark(rgba(37, 99, 235, 0.10), rgba(96, 165, 250, 0.15));
+      --accent-fg: light-dark(#ffffff, #070b14);
+      --ok: light-dark(#15803d, #4ade80);
+      --ok-soft: light-dark(rgba(21, 128, 61, 0.10), rgba(74, 222, 128, 0.14));
+      --warn: light-dark(#b45309, #fbbf24);
+      --warn-soft: light-dark(rgba(180, 83, 9, 0.10), rgba(251, 191, 36, 0.14));
+      --err: light-dark(#b91c1c, #f87171);
+      --err-soft: light-dark(rgba(185, 28, 28, 0.10), rgba(248, 113, 113, 0.14));
+      --c1: light-dark(#2563eb, #60a5fa);
+      --c2: light-dark(#0d9488, #2dd4bf);
+      --c3: light-dark(#d97706, #fbbf24);
+      --c4: light-dark(#9333ea, #c084fc);
+      --c5: light-dark(#e11d48, #fb7185);
+      --c6: light-dark(#0284c7, #38bdf8);
+      --shadow: light-dark(0 1px 3px rgba(15,23,42,.08), 0 6px 24px rgba(0,0,0,.4));
+      --radius: 12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; line-height: 1.48; -webkit-font-smoothing: antialiased; }
+    .studio { max-width: 1320px; margin: 0 auto; padding: 14px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+
+    /* Unified Sticky Site Nav (visible inside Web Hub) */
+    .hub-nav { display: none; align-items: center; gap: 6px; flex-wrap: wrap; position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 12px; box-shadow: var(--shadow); }
+    .hub-nav.visible { display: flex; }
+    .hub-nav a { position: relative; display: inline-flex; align-items: center; gap: 5px; padding: 6px 10px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: 12.5px; font-weight: 700; white-space: nowrap; transition: color .15s, background .15s; }
+    .hub-nav a:hover { color: var(--fg); background: var(--surface-2); }
+    .hub-nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+    .hub-nav a[aria-current="page"]::after { content: ""; position: absolute; inset: auto 8px 2px; border-bottom: 2px solid var(--accent); border-radius: 2px; }
+    .hub-nav-spacer { flex: 1; min-width: 8px; }
+    .kbd { font-size: 10.5px; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); font-family: ui-monospace, monospace; }
+
+    /* Cinematic Editorial Hero Header */
+    .topbar { position: relative; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center 22%; opacity: .16; pointer-events: none; filter: saturate(1.15); }
+    .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--surface) 18%, color-mix(in srgb, var(--surface) 68%, transparent) 65%, var(--surface) 100%); }
+    .topbar > * { position: relative; z-index: 1; }
+    .brand { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1 1 360px; }
+    .brand-title { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .brand-sub { font-size: 12.5px; color: var(--muted); }
+    .brand-verdict { font-size: 12.5px; color: var(--fg); background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 5px 10px; border-radius: 0 7px 7px 0; margin-top: 4px; max-width: 72ch; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .pill-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .pips { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+    .pip { width: 17px; height: 17px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 900; border: 1px solid rgba(0,0,0,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.45); }
+    .pip-W { background: #f8f3dc; color: #3d3518; } .pip-U { background: #3b82f6; color: #fff; } .pip-B { background: #334155; color: #e2e8f0; } .pip-R { background: #ef4444; color: #fff; } .pip-G { background: #16a34a; color: #fff; } .pip-C { background: #94a3b8; color: #0f172a; }
+
+    /* Native Popover Export Menu (Modern Web Guidance) */
+    .exp-pop { margin: 0; padding: 6px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--fg); box-shadow: 0 16px 36px rgba(0,0,0,.42); min-width: 245px; }
+    .exp-pop:is(:popover-open, .\:popover-open) { display: flex; flex-direction: column; gap: 3px; }
+    .exp-pop .pop-item { width: 100%; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border: none; border-radius: 8px; background: transparent; color: var(--fg); font-size: 12.5px; font-weight: 600; text-decoration: none; cursor: pointer; }
+    .exp-pop .pop-item:hover { background: var(--surface-2); color: var(--accent); }
+    .exp-pop hr { border: 0; border-top: 1px solid var(--border-soft); margin: 4px 0; }
+
+    /* Ctrl+K Quick Deck Switcher Dialog */
+    dialog.switcher { width: min(560px, 92vw); max-height: 76vh; padding: 0; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--fg); box-shadow: 0 24px 60px rgba(0,0,0,.55); overflow: hidden; }
+    dialog.switcher::backdrop { background: rgba(7, 11, 20, .62); backdrop-filter: blur(4px); }
+    .sw-hd { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--border-soft); }
+    .sw-hd input { flex: 1; border: none; background: transparent; outline: none; font-size: 14px; color: var(--fg); }
+    .sw-list { max-height: 56vh; overflow-y: auto; padding: 6px; display: flex; flex-direction: column; gap: 3px; }
+    .sw-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; border-radius: 9px; text-decoration: none; color: var(--fg); font-size: 13px; }
+    .sw-item:hover, .sw-item:focus-visible { background: var(--accent-soft); outline: none; }
+    .mcard { content-visibility: auto; contain-intrinsic-size: auto 150px auto 260px; }
+
+    button, select, input { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); color: var(--fg); font-size: 12px; font-weight: 600; transition: border-color .15s, background .15s; white-space: nowrap; }
+    .btn:hover { border-color: var(--accent); }
+    .btn-pri { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+    .btn-pri:hover { opacity: .92; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; border: 1.5px solid var(--border); background: var(--surface-2); font-size: 12px; font-weight: 600; }
+    .pill[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+    .sel { padding: 5px 9px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); font-size: 12px; }
+    .inp { padding: 6px 10px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; min-width: 210px; }
+
+    /* Badges */
+    .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .01em; border: 1px solid transparent; white-space: nowrap; }
+    .b-ok { color: var(--ok); background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 35%, transparent); }
+    .b-warn { color: var(--warn); background: var(--warn-soft); border-color: color-mix(in srgb, var(--warn) 35%, transparent); }
+    .b-err { color: var(--err); background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 35%, transparent); }
+    .b-acc { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+    .b-mut { color: var(--muted); background: var(--surface-2); border-color: var(--border-soft); }
+
+    /* Accessible single-row scrollable Tabs (WCAG 1.4.1 underline via ::after) */
+    .tabs-bar { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: thin; border-bottom: 1px solid var(--border); background: var(--surface); border-radius: var(--radius) var(--radius) 0 0; padding: 0 8px; scroll-snap-type: inline proximity; }
+    .tab-btn { position: relative; flex: none; padding: 10px 14px; border: none; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600; scroll-snap-align: start; white-space: nowrap; }
+    .tab-btn:hover { color: var(--fg); }
+    .tab-btn[aria-selected="true"] { color: var(--accent); }
+    .tab-btn[aria-selected="true"]::after { content: ""; position: absolute; inset: auto 8px 0; border-block-end: 3px solid var(--accent); border-radius: 2px 2px 0 0; }
+
+    /* Panels: zero padding/border on hidden=until-found host; styles go on .panel-inner */
+    .panels-wrap { display: block; }
+    .panel-inner { display: flex; flex-direction: column; gap: 14px; padding-top: 2px; }
+
+    /* Cards & Grids */
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); min-width: 0; }
+    .card-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .card-title { font-size: 14px; font-weight: 700; }
+    .card-sub { font-size: 12px; color: var(--muted); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 13px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 4px; }
+    .kpi-lbl { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    .kpi-val { font-size: 21px; font-weight: 800; line-height: 1.15; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .kpi-sub { font-size: 12px; color: var(--muted); }
+    .grid-2 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; }
+    .col-12 { grid-column: span 12; }
+    .col-7 { grid-column: span 7; }
+    .col-6 { grid-column: span 6; }
+    .col-5 { grid-column: span 5; }
+    .col-8 { grid-column: span 8; }
+    .col-4 { grid-column: span 4; }
+    @media (max-width: 900px) { .col-7, .col-6, .col-5, .col-8, .col-4 { grid-column: span 12; } }
+
+    /* Bars & Metrics */
+    .bar-track { height: 8px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width .25s ease; }
+    .cmp-row { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border-soft); }
+    .cmp-row:last-child { border-bottom: none; }
+    .cmp-hd { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
+    .seat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    @media (max-width: 600px) { .seat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .seat-box { background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 8px; padding: 8px 10px; text-align: center; }
+
+    /* Semantic Sortable Tables */
+    .tbl-region { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; min-inline-size: 620px; font-size: 13px; }
+    caption { text-align: left; font-size: 12px; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--border-soft); background: var(--surface-2); }
+    thead th { text-align: left; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); border-bottom: 1px solid var(--border); padding: 8px 10px; white-space: nowrap; }
+    thead th:has(> button) { padding: 0; }
+    thead th > button { width: 100%; min-height: 32px; padding: 8px 10px; border: none; background: transparent; color: inherit; font: inherit; text-transform: inherit; letter-spacing: inherit; display: inline-flex; align-items: center; gap: 5px; justify-content: flex-start; }
+    thead th.num, thead th.num > button, td.num { text-align: right; justify-content: flex-end; font-variant-numeric: tabular-nums; }
+    th[aria-sort="ascending"] .sort-ic::after { content: " ▲"; color: var(--accent); }
+    th[aria-sort="descending"] .sort-ic::after { content: " ▼"; color: var(--accent); }
+    th:not([aria-sort]) .sort-ic::after { content: " ⇅"; opacity: .45; }
+    tbody td { padding: 7px 10px; border-top: 1px solid var(--border-soft); vertical-align: middle; }
+    tbody tr:hover { background: var(--surface-2); }
+    .card-link { color: var(--fg); text-decoration: none; font-weight: 600; border-bottom: 1px dashed var(--border); }
+    .card-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    .sr-only { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
+
+    /* Filters & Hand Simulator */
+    .filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .hand-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .mcard { background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform .12s, border-color .12s; }
+    .mcard:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .mcard.bottomed { opacity: .42; border-style: dashed; border-color: var(--err); }
+    .mcard img { width: 100%; aspect-ratio: 488 / 680; object-fit: cover; background: var(--bg); display: block; }
+    .mcard-fb { padding: 10px; min-height: 110px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+    .mcard-ft { padding: 7px 9px; display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+
+    /* Non-focus-stealing Scryfall Hovercard */
+    #card-hovercard { position: fixed; z-index: 9999; pointer-events: none; width: 258px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.45); padding: 8px; display: none; flex-direction: column; gap: 6px; }
+    #card-hovercard.open { display: flex; }
+    #card-hovercard img { width: 100%; border-radius: 8px; aspect-ratio: 488 / 680; object-fit: cover; background: var(--surface-2); }
+    #card-hovercard .hc-meta { font-size: 11.5px; color: var(--muted); display: flex; flex-direction: column; gap: 2px; }
+
+    /* Toast */
+    #toast { position: fixed; right: 18px; bottom: 18px; z-index: 9998; background: var(--fg); color: var(--bg); padding: 9px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 600; box-shadow: 0 8px 24px rgba(0,0,0,.35); opacity: 0; transform: translateY(8px); transition: opacity .18s, transform .18s; pointer-events: none; }
+    #toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Note box */
+    .note-box { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 9px 12px; border-radius: 0 7px 7px 0; font-size: 12.5px; color: var(--fg); }
+
+    /* Print / PDF */
+    @media print {
+      .topbar .controls, .tabs-bar, #card-hovercard, #toast, .no-print { display: none !important; }
+      body { background: #fff; color: #000; }
+      .card, .kpi { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="studio">
+    <nav class="hub-nav" id="hub-nav" aria-label="Navegación del mazo">
+      <a href="../../index.html" title="Volver al portal de mazos">← Hub</a>
+      <a href="report.html">Historia &amp; Guía</a>
+      <a href="index.html" aria-current="page">Studio Dashboard</a>
+      <a href="diff.html">Diff &amp; Upgrades</a>
+      <a href="unlimited.html">Lista Unlimited</a>
+      <a href="budget.html">Lista Budget</a>
+      <span class="hub-nav-spacer"></span>
+      <button type="button" class="btn" id="btn-switcher" title="Cambiar de comandante (Ctrl+K)">Buscar mazo <span class="kbd">Ctrl+K</span></button>
+    </nav>
+    <header class="topbar">
+      <div class="hero-bg" id="hero-bg"></div>
+      <div class="brand">
+        <div class="brand-title">
+          <span id="hdr-commander">MTG Commander Studio</span>
+          <span id="hdr-pips" class="pips" aria-label="Identidad de color"></span>
+          <span id="hdr-status-badge" class="badge b-ok">PASS</span>
+          <span id="hdr-score-badge" class="badge b-acc">0/100</span>
+          <span id="hdr-forge-badge" class="badge b-ok" style="display:none"></span>
+        </div>
+        <div class="brand-sub" id="hdr-sub">Bracket 3 Clash · 0 GC · 0 Combos 2c · Offline-Safe v9.5.0 Studio</div>
+        <div class="brand-verdict" id="hdr-verdict" style="display:none"></div>
+      </div>
+      <div class="controls">
+        <div class="pill-row" id="deck-pills" aria-label="Selector de track"></div>
+        <label class="card-sub" style="display:inline-flex;align-items:center;gap:5px;">
+          vs:
+          <select id="compare-select" class="sel" aria-label="Comparar contra"></select>
+        </label>
+        <button type="button" class="btn btn-pri" id="btn-copy-mox" title="Copiar lista limpia 100 cartas para Moxfield">Copiar Moxfield</button>
+        <button type="button" class="btn" id="btn-export-trigger" popovertarget="export-menu" aria-controls="export-menu">Exportar ▾</button>
+        <div id="export-menu" class="exp-pop" popover="auto">
+          <button type="button" class="pop-item" id="btn-copy-mox-full">Moxfield + #Tags + SB + Considering</button>
+          <button type="button" class="pop-item" id="btn-copy-primer">Copiar Primer Moxfield (Markdown)</button>
+          <hr />
+          <button type="button" class="pop-item" id="btn-copy-print">Copiar para MTGPrint (Proxies A3)</button>
+          <button type="button" class="pop-item" id="btn-dl-txt">Descargar lista limpia (.txt)</button>
+          <button type="button" class="pop-item" id="btn-copy-diff">Copiar Diff Out → In</button>
+          <hr />
+          <button type="button" class="pop-item" id="btn-print">Imprimir / Guardar PDF</button>
+        </div>
+        <button type="button" class="btn" id="btn-theme" aria-label="Cambiar tema claro u oscuro">Tema</button>
+      </div>
+    </header>
+    <dialog id="deck-switcher" class="switcher" aria-label="Cambiar de comandante">
+      <div class="sw-hd">
+        <input type="search" id="sw-q" placeholder="Saltar a otro comandante (ej. Giada, Atraxa, BG)..." autocomplete="off" />
+        <button type="button" class="btn" id="sw-close">Esc</button>
+      </div>
+      <div class="sw-list" id="sw-list"></div>
+    </dialog>
+    <div id="stale-banner" class="card" style="display:none;border-color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,var(--surface));margin-bottom:12px;">
+      <strong>⚠️ Métricas desactualizadas (`stale=true`):</strong> se aplicaron swaps después de la última validación. Re-ejecutá <code>validate_deck.ps1</code> o <code>run_full_build.ps1</code> para refrescar resultados.
+    </div>
+
+    <div role="tablist" class="tabs-bar" id="main-tablist" aria-label="Vistas del mazo">
+      <button type="button" role="tab" class="tab-btn" id="tab-compare" aria-selected="true">Comparador A vs B</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-map" aria-selected="false">Mapa 4v4 &amp; Radar 6D</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-cards" aria-selected="false">Cartas (100)</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-diff" aria-selected="false">Diff Visual (Out → In)</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-budget" aria-selected="false">Presupuesto (Pareto)</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-hand" aria-selected="false">Probar Manos</button>
+      <button type="button" role="tab" class="tab-btn" id="tab-matches" aria-selected="false">Mesa Real &amp; Calibración</button>
+    </div>
+
+    <main class="panels-wrap">
+      <section role="tabpanel" id="view-compare" aria-labelledby="tab-compare"><div class="panel-inner" id="body-compare"></div></section>
+      <section role="tabpanel" id="view-map" aria-labelledby="tab-map" hidden="until-found"><div class="panel-inner" id="body-map"></div></section>
+      <section role="tabpanel" id="view-cards" aria-labelledby="tab-cards" hidden="until-found"><div class="panel-inner" id="body-cards"></div></section>
+      <section role="tabpanel" id="view-diff" aria-labelledby="tab-diff" hidden="until-found"><div class="panel-inner" id="body-diff"></div></section>
+      <section role="tabpanel" id="view-budget" aria-labelledby="tab-budget" hidden="until-found"><div class="panel-inner" id="body-budget"></div></section>
+      <section role="tabpanel" id="view-hand" aria-labelledby="tab-hand" hidden="until-found"><div class="panel-inner" id="body-hand"></div></section>
+      <section role="tabpanel" id="view-matches" aria-labelledby="tab-matches" hidden="until-found"><div class="panel-inner" id="body-matches"></div></section>
+    </main>
+  </div>
+
+  <div id="card-hovercard" role="tooltip" aria-hidden="true"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const DECKS = [{"label":"Unlimited ($915)","raw_label":"auto_20270101_004347","file_slug":"myrel-shield-of-argive-unlimited","is_budget":false,"commander":"Myrel, Shield of Argive","ci":"W","status":"PASS","score100":83,"avg_mv":2.94,"eff_lands":37,"tapped_lands":0,"gc_count":0,"combos_2c":0,"combos_legal":0,"x_tempo":69.7,"y_axis":56.2,"radar":{"mana":98.5,"tempo":89,"synergy":77.5,"quality":66.7,"coverage":87.3,"sustain":72},"curve":{"mv0":0,"mv1":10,"mv2":18,"mv3":19,"mv4":12,"mv5":3,"mv6":1,"mv7":3},"mc":{"keep":100,"t3":89.7,"t4":73.6,"cmd":88.4,"act":95.2,"ramp":44.9,"draw":70.3,"inter":95,"spells_t5":98.8,"mana_eff":88.1},"safeguards":{"grave_hate":1,"art_ench":4,"instant":7,"wincons":4,"flying":3},"nonbos":0,"gaps":0,"budget":{"total_usd":914.88,"cap":0,"pass":true,"unknown":0,"top10_pct":54.8,"score_per_100usd":9.07,"spend":{"Tierras":205.41,"Rampa":14.66,"Robo":112.14,"Interaccion":123.95,"Proteccion":90.48,"Nucleo":243.9,"Otros":124.34},"price_index":"2026-12-31T10:06:31.197+00:00"},"hyper":{"lands_k":37,"p_2plus_open7":81.4,"p_3plus_t3":80,"p_4plus_t4":64.9,"p_5plus_t5":48.8},"v4":{"commanders":["Myrel, Shield of Argive"],"karsten_delta":-1.6,"colorless_headroom":3,"ppr_mean":0.01092,"ppr_connected_ratio":0.671,"ppr_max_noncmd":0.02612,"louvain_modularity_q":0.1814,"wastes_diag":{"base_cast":90.4,"base_delay":0.14,"wastes_delta_cast":0.2,"wastes_delta_delay":0,"best_basic":"W","best_basic_delta_cast":0.6,"verdict":"Base equilibrada","short":"Equilibrada"},"cast_rate_on_curve":90.5,"avg_cast_delay":0.14,"p_fail_to_find_t7":0,"p_win_or_lethal_by_t7":70.6,"p_win_t7_with_prot":52,"mean_lethal_turn":6.61,"mean_lethal_turn_uncensored":6.94,"mean_turn_cmdr_cast":3.72,"physical_friction":{"dfc_count":4,"shuffle_count":5,"unique_counter_types":2,"complex_triggers":2,"friction_score":48},"avg_salt_score":0.019,"total_salt_sum":1.86,"salted_cards_count":1,"mc_simulations":500000,"pressure_simulations":150000,"ablation_sims_per_card":20000,"ablation_total_hands":1520000,"top_salt_cards":[{"name":"Esper Sentinel","salt":1.858}],"portfolio_var_95_usd":47.97,"portfolio_var_method":"parametric_corr_ewma","weights_method":"canonical_prior_guarded","forge_4v4":null,"pressure_4v4":{"sims":150000,"resilience_pct":86.4,"cmd_recast_pct":87.2,"survive_wipe_pct":19.2,"seat1_win_t7":48.5,"seat4_win_t7":46.8},"vulnerability":{"cmd_dep_pct":64.5,"grave_dep_pct":1.5,"art_ench_exposure":20,"land_removal_count":1,"stack_inter":13,"spot_removal":9},"risk_total_usd":957.42,"buyout_count":0,"overlap_compression_ratio":0.54,"trigger_fuel_ces":3.64,"role_counts":{"wipe":2,"interaction":15,"artench":4,"instant":7,"evasion":6,"protection":12,"ramp":11,"early_ramp":7,"flying":3,"gravehate":1,"draw":10},"top_mvp":[{"name":"Sol Ring","impact":16.82,"d_win_t7":5.7,"d_cast":1.1,"d_cmd_t":0.213},{"name":"Mind Stone","impact":11.99,"d_win_t7":4,"d_cast":0.8,"d_cmd_t":0.071},{"name":"Skullclamp","impact":9.56,"d_win_t7":3.1,"d_cast":0.7,"d_cmd_t":0.023},{"name":"Esper Sentinel","impact":9.55,"d_win_t7":3.3,"d_cast":0.5,"d_cmd_t":0.02},{"name":"Bastion Protector","impact":8.3,"d_win_t7":3.4,"d_cast":-0.3,"d_cmd_t":-0.016},{"name":"Haliya, Guided by Light","impact":7.72,"d_win_t7":2.7,"d_cast":0.4,"d_cmd_t":0.014}],"bottom_weak":[{"name":"Urza\u0027s Saga","impact":-7.38,"d_win_t7":-2.5,"d_cast":-0.9,"d_cmd_t":-0.051},{"name":"Martial Coup","impact":-2.44,"d_win_t7":-1,"d_cast":-0.2,"d_cmd_t":0},{"name":"Hour of Reckoning","impact":-2.17,"d_win_t7":-0.9,"d_cast":0,"d_cmd_t":0.001},{"name":"Galadriel\u0027s Dismissal","impact":-0.45,"d_win_t7":-0.2,"d_cast":0.1,"d_cmd_t":-0.001},{"name":"Anointed Procession","impact":-0.18,"d_win_t7":-0.1,"d_cast":0,"d_cmd_t":0},{"name":"Ojer Taq, Deepest Foundation // Temple of Civilization","impact":-0.14,"d_win_t7":-0.1,"d_cast":-0.2,"d_cmd_t":-0.004}]}},{"label":"Budget ($471)","raw_label":"auto_20270101_004347_budget500","file_slug":"myrel-shield-of-argive-budget500","is_budget":true,"commander":"Myrel, Shield of Argive","ci":"W","status":"PASS","score100":86,"avg_mv":2.92,"eff_lands":38,"tapped_lands":0,"gc_count":0,"combos_2c":0,"combos_legal":0,"x_tempo":69.2,"y_axis":52.8,"radar":{"mana":100,"tempo":88.5,"synergy":79.5,"quality":64.7,"coverage":99.3,"sustain":74},"curve":{"mv0":0,"mv1":10,"mv2":18,"mv3":19,"mv4":10,"mv5":5,"mv6":0,"mv7":3},"mc":{"keep":100,"t3":90.8,"t4":75.7,"cmd":90.8,"act":95.3,"ramp":39.1,"draw":74.2,"inter":96.9,"spells_t5":99,"mana_eff":87.7},"safeguards":{"grave_hate":2,"art_ench":6,"instant":9,"wincons":4,"flying":5},"nonbos":0,"gaps":0,"budget":{"total_usd":471.29,"cap":500,"pass":true,"unknown":0,"top10_pct":58.8,"score_per_100usd":18.25,"spend":{"Tierras":67.92,"Rampa":15.11,"Robo":89.37,"Interaccion":72.2,"Proteccion":90.48,"Nucleo":110.35,"Otros":25.86},"price_index":"2026-12-31T10:06:31.197+00:00"},"hyper":{"lands_k":38,"p_2plus_open7":82.9,"p_3plus_t3":81.9,"p_4plus_t4":67.6,"p_5plus_t5":51.9},"v4":{"commanders":["Myrel, Shield of Argive"],"karsten_delta":-0.55,"colorless_headroom":6,"ppr_mean":0.01152,"ppr_connected_ratio":0.681,"ppr_max_noncmd":0.02703,"louvain_modularity_q":0.1717,"wastes_diag":{"base_cast":92.9,"base_delay":0.11,"wastes_delta_cast":0,"wastes_delta_delay":0,"best_basic":"W","best_basic_delta_cast":0.4,"verdict":"Base equilibrada","short":"Equilibrada"},"cast_rate_on_curve":93,"avg_cast_delay":0.11,"p_fail_to_find_t7":0,"p_win_or_lethal_by_t7":70,"p_win_t7_with_prot":57,"mean_lethal_turn":6.64,"mean_lethal_turn_uncensored":6.94,"mean_turn_cmdr_cast":3.74,"physical_friction":{"dfc_count":4,"shuffle_count":4,"unique_counter_types":2,"complex_triggers":4,"friction_score":48},"avg_salt_score":0.019,"total_salt_sum":1.86,"salted_cards_count":1,"mc_simulations":250000,"pressure_simulations":100000,"ablation_sims_per_card":0,"ablation_total_hands":0,"top_salt_cards":[{"name":"Esper Sentinel","salt":1.858}],"portfolio_var_95_usd":30.4,"portfolio_var_method":"parametric_corr_ewma","weights_method":"canonical_prior_guarded","forge_4v4":null,"pressure_4v4":{"sims":100000,"resilience_pct":88.2,"cmd_recast_pct":90.3,"survive_wipe_pct":23.1,"seat1_win_t7":48.7,"seat4_win_t7":46},"vulnerability":{"cmd_dep_pct":63.9,"grave_dep_pct":1.5,"art_ench_exposure":17,"land_removal_count":2,"stack_inter":11,"spot_removal":9},"risk_total_usd":498.97,"buyout_count":0,"overlap_compression_ratio":0.55,"trigger_fuel_ces":3.64,"role_counts":{"wipe":3,"interaction":18,"artench":6,"instant":9,"evasion":8,"protection":13,"ramp":11,"early_ramp":6,"flying":5,"gravehate":2,"draw":11},"top_mvp":{},"bottom_weak":{}}}];
+    const _RAW_DECK_CARDS = {"db":{"myrel, shield of argive":{"n":"Myrel, Shield of Argive","mv":4,"t":"Creature","tl":"Legendary Creature — Human Soldier","mc":"{3}{W}","u":17.89,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Myrel%2C%20Shield%20of%20Argive","url":"https://scryfall.com/card/bro/18/myrel-shield-of-argive","ot":"During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.\nWhenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of…"},"abandoned air temple":{"n":"Abandoned Air Temple","mv":0,"t":"Land","tl":"Land","mc":"","u":7.27,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Abandoned%20Air%20Temple","url":"https://scryfall.com/card/tla/263/abandoned-air-temple","ot":"This land enters tapped unless you control a basic land.\n{T}: Add {W}.\n{3}{W}, {T}: Put a +1/+1 counter on each creature you control."},"akroma's will":{"n":"Akroma's Will","mv":4,"t":"Instant","tl":"Instant","mc":"{3}{W}","u":17.81,"s":0.0,"r":["flying","protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Akroma%27s%20Will","url":"https://scryfall.com/card/lcc/125/akromas-will","ot":"Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Creatures you control gain flying, vigilance, and double strike until end of turn.\n• Creatures you control gain lifelink, inde…"},"anointed procession":{"n":"Anointed Procession","mv":4,"t":"Enchantment","tl":"Enchantment","mc":"{3}{W}","u":65.84,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Anointed%20Procession","url":"https://scryfall.com/card/akh/2/anointed-procession","ot":"If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead."},"arcane signet":{"n":"Arcane Signet","mv":2,"t":"Artifact","tl":"Artifact","mc":"{2}","u":0.4,"s":0.0,"r":["mana-rock","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Arcane%20Signet","url":"https://scryfall.com/card/frc/20/arcane-signet","ot":"{T}: Add one mana of any color in your commander's color identity."},"archaeomancer's map":{"n":"Archaeomancer's Map","mv":3,"t":"Artifact","tl":"Artifact","mc":"{2}{W}","u":1.32,"s":0.0,"r":["land-ramp","ramp","tutor-to-hand"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Archaeomancer%27s%20Map","url":"https://scryfall.com/card/soc/136/archaeomancers-map","ot":"When this artifact enters, search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle.\nWhenever a land an opponent controls enters, if that player controls more lands than yo…"},"ballyrush banneret":{"n":"Ballyrush Banneret","mv":2,"t":"Creature","tl":"Creature — Kithkin Soldier","mc":"{1}{W}","u":0.2,"s":0.0,"r":["ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Ballyrush%20Banneret","url":"https://scryfall.com/card/fdn/567/ballyrush-banneret","ot":"Kithkin spells and Soldier spells you cast cost {1} less to cast."},"bastion protector":{"n":"Bastion Protector","mv":3,"t":"Creature","tl":"Creature — Human Soldier","mc":"{2}{W}","u":0.27,"s":0.0,"r":["protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Bastion%20Protector","url":"https://scryfall.com/card/msc/122/bastion-protector","ot":"Commander creatures you control get +2/+2 and have indestructible."},"boromir, warden of the tower":{"n":"Boromir, Warden of the Tower","mv":3,"t":"Creature","tl":"Legendary Creature — Human Soldier","mc":"{2}{W}","u":4.48,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Boromir%2C%20Warden%20of%20the%20Tower","url":"https://scryfall.com/card/ltr/4/boromir-warden-of-the-tower","ot":"Vigilance\nWhenever an opponent casts a spell, if no mana was spent to cast it, counter that spell.\nSacrifice Boromir: Creatures you control gain indestructible until end of turn. The Ring tempts you."},"brimaz, king of oreskos":{"n":"Brimaz, King of Oreskos","mv":3,"t":"Creature","tl":"Legendary Creature — Cat Soldier","mc":"{1}{W}{W}","u":7.85,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Brimaz%2C%20King%20of%20Oreskos","url":"https://scryfall.com/card/j25/58/brimaz-king-of-oreskos","ot":"Vigilance\nWhenever Brimaz attacks, create a 1/1 white Cat Soldier creature token with vigilance that's attacking.\nWhenever Brimaz blocks a creature, create a 1/1 white Cat Soldier creature token with vigilance that's blo…"},"caretaker's talent":{"n":"Caretaker's Talent","mv":3,"t":"Enchantment","tl":"Enchantment — Class","mc":"{2}{W}","u":12.44,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Caretaker%27s%20Talent","url":"https://scryfall.com/card/blb/6/caretakers-talent","ot":"(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token t…"},"castle ardenvale":{"n":"Castle Ardenvale","mv":0,"t":"Land","tl":"Land","mc":"","u":0.32,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Castle%20Ardenvale","url":"https://scryfall.com/card/tdc/346/castle-ardenvale","ot":"This land enters tapped unless you control a Plains.\n{T}: Add {W}.\n{2}{W}{W}, {T}: Create a 1/1 white Human creature token."},"cathar commando":{"n":"Cathar Commando","mv":2,"t":"Creature","tl":"Creature — Human Soldier","mc":"{1}{W}","u":0.19,"s":0.0,"r":["interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Cathar%20Commando","url":"https://scryfall.com/card/inr/15/cathar-commando","ot":"Flash\n{1}, Sacrifice this creature: Destroy target artifact or enchantment."},"cathars' crusade":{"n":"Cathars' Crusade","mv":5,"t":"Enchantment","tl":"Enchantment","mc":"{3}{W}{W}","u":5.54,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Cathars%27%20Crusade","url":"https://scryfall.com/card/inr/17/cathars-crusade","ot":"Whenever a creature you control enters, put a +1/+1 counter on each creature you control."},"cavern of souls":{"n":"Cavern of Souls","mv":0,"t":"Land","tl":"Land","mc":"","u":47.93,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Cavern%20of%20Souls","url":"https://scryfall.com/card/lci/269/cavern-of-souls","ot":"As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered."},"clever concealment":{"n":"Clever Concealment","mv":4,"t":"Instant","tl":"Instant","mc":"{2}{W}{W}","u":5.5,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Clever%20Concealment","url":"https://scryfall.com/card/msc/125/clever-concealment","ot":"Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat t…"},"cosmogrand zenith":{"n":"Cosmogrand Zenith","mv":3,"t":"Creature","tl":"Creature — Human Soldier","mc":"{2}{W}","u":5.48,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Cosmogrand%20Zenith","url":"https://scryfall.com/card/eoe/9/cosmogrand-zenith","ot":"Whenever you cast your second spell each turn, choose one —\n• Create two 1/1 white Human Soldier creature tokens.\n• Put a +1/+1 counter on each creature you control."},"daru warchief":{"n":"Daru Warchief","mv":4,"t":"Creature","tl":"Creature — Human Soldier","mc":"{2}{W}{W}","u":1.95,"s":0.0,"r":["ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Daru%20Warchief","url":"https://scryfall.com/card/scg/6/daru-warchief","ot":"Soldier spells you cast cost {1} less to cast.\nSoldier creatures you control get +1/+2."},"dawn's truce":{"n":"Dawn's Truce","mv":2,"t":"Instant","tl":"Instant","mc":"{1}{W}","u":6.0,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Dawn%27s%20Truce","url":"https://scryfall.com/card/blb/9/dawns-truce","ot":"Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nYou and permanents you control gain hexproof until end of turn. If the gift was promised, per…"},"dispatch":{"n":"Dispatch","mv":1,"t":"Instant","tl":"Instant","mc":"{W}","u":0.5,"s":0.0,"r":["spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Dispatch","url":"https://scryfall.com/card/msc/130/dispatch","ot":"Tap target creature.\nMetalcraft — If you control three or more artifacts, exile that creature."},"dolmen gate":{"n":"Dolmen Gate","mv":2,"t":"Artifact","tl":"Artifact","mc":"{2}","u":25.42,"s":0.0,"r":["protection"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Dolmen%20Gate","url":"https://scryfall.com/card/lrw/256/dolmen-gate","ot":"Prevent all combat damage that would be dealt to attacking creatures you control."},"eiganjo, seat of the empire":{"n":"Eiganjo, Seat of the Empire","mv":0,"t":"Land","tl":"Legendary Land","mc":"","u":6.55,"s":0.0,"r":["land","spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Eiganjo%2C%20Seat%20of%20the%20Empire","url":"https://scryfall.com/card/neo/268/eiganjo-seat-of-the-empire","ot":"{T}: Add {W}.\nChannel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control."},"elspeth, storm slayer":{"n":"Elspeth, Storm Slayer","mv":5,"t":"Planeswalker","tl":"Legendary Planeswalker — Elspeth","mc":"{3}{W}{W}","u":49.17,"s":0.0,"r":["flying","interaction","spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Elspeth%2C%20Storm%20Slayer","url":"https://scryfall.com/card/tdm/11/elspeth-storm-slayer","ot":"If one or more tokens would be created under your control, twice that many of those tokens are created instead.\n+1: Create a 1/1 white Soldier creature token.\n0: Put a +1/+1 counter on each creature you control. Those cr…"},"emeria's call // emeria, shattered skyclave":{"n":"Emeria's Call // Emeria, Shattered Skyclave","mv":7,"t":"Sorcery","tl":"Sorcery // Land","mc":"{4}{W}{W}{W}","u":4.28,"s":0.0,"r":["flying","mdfc-land","protection","ramp"],"sp":false,"mdfc":true,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Emeria%27s%20Call%20//%20Emeria%2C%20Shattered%20Skyclave","url":"https://scryfall.com/card/znr/12/emerias-call-emeria-shattered-skyclave","ot":"Create two 4/4 white Angel Warrior creature tokens with flying. Non-Angel creatures you control gain indestructible until your next turn. // As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: A…"},"enduring innocence":{"n":"Enduring Innocence","mv":3,"t":"Creature","tl":"Enchantment Creature — Sheep Glimmer","mc":"{1}{W}{W}","u":3.09,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Enduring%20Innocence","url":"https://scryfall.com/card/dsk/6/enduring-innocence","ot":"Lifelink\nWhenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.\nWhen Enduring Innocence dies, if it was a creature, return it to the battlefie…"},"esper sentinel":{"n":"Esper Sentinel","mv":1,"t":"Creature","tl":"Artifact Creature — Human Soldier","mc":"{W}","u":60.47,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Esper%20Sentinel","url":"https://scryfall.com/card/mh2/12/esper-sentinel","ot":"Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power."},"exalted sunborn":{"n":"Exalted Sunborn","mv":5,"t":"Creature","tl":"Creature — Angel Wizard","mc":"{3}{W}{W}","u":22.71,"s":0.0,"r":["anti-flying","flying"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Exalted%20Sunborn","url":"https://scryfall.com/card/eoe/15/exalted-sunborn","ot":"Flying, lifelink\nIf one or more tokens would be created under your control, twice that many of those tokens are created instead.\nWarp {1}{W} (You may cast this card from your hand for its warp cost. Exile this creature a…"},"field marshal":{"n":"Field Marshal","mv":3,"t":"Creature","tl":"Creature — Human Soldier","mc":"{1}{W}{W}","u":4.4,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Field%20Marshal","url":"https://scryfall.com/card/10e/15/field-marshal","ot":"Other Soldier creatures get +1/+1 and have first strike. (They deal combat damage before creatures without first strike.)"},"flare of fortitude":{"n":"Flare of Fortitude","mv":4,"t":"Instant","tl":"Instant","mc":"{2}{W}{W}","u":3.94,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Flare%20of%20Fortitude","url":"https://scryfall.com/card/mh3/26/flare-of-fortitude","ot":"You may sacrifice a nontoken white creature rather than pay this spell's mana cost.\nUntil end of turn, your life total can't change, and permanents you control gain hexproof and indestructible."},"flawless maneuver":{"n":"Flawless Maneuver","mv":3,"t":"Instant","tl":"Instant","mc":"{2}{W}","u":10.18,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Flawless%20Maneuver","url":"https://scryfall.com/card/frc/25/flawless-maneuver","ot":"If you control a commander, you may cast this spell without paying its mana cost.\nCreatures you control gain indestructible until end of turn."},"flowering of the white tree":{"n":"Flowering of the White Tree","mv":2,"t":"Enchantment","tl":"Legendary Enchantment","mc":"{W}{W}","u":7.69,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Flowering%20of%20the%20White%20Tree","url":"https://scryfall.com/card/ltr/15/flowering-of-the-white-tree","ot":"Legendary creatures you control get +2/+1 and have ward {1}.\nNonlegendary creatures you control get +1/+1."},"galadriel's dismissal":{"n":"Galadriel's Dismissal","mv":1,"t":"Instant","tl":"Instant","mc":"{W}","u":25.74,"s":0.0,"r":["protection"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Galadriel%27s%20Dismissal","url":"https://scryfall.com/card/ltc/500/galadriels-dismissal","ot":"Kicker {2}{W} (You may pay an additional {2}{W} as you cast this spell.)\nTarget creature phases out. If this spell was kicked, each creature target player controls phases out instead. (Treat phased-out creatures and anyt…"},"generous gift":{"n":"Generous Gift","mv":3,"t":"Instant","tl":"Instant","mc":"{2}{W}","u":1.1,"s":0.0,"r":["interaction","spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Generous%20Gift","url":"https://scryfall.com/card/lcc/128/generous-gift","ot":"Destroy target permanent. Its controller creates a 3/3 green Elephant creature token."},"goldnight commander":{"n":"Goldnight Commander","mv":4,"t":"Creature","tl":"Creature — Human Cleric Soldier","mc":"{3}{W}","u":0.12,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Goldnight%20Commander","url":"https://scryfall.com/card/tdc/117/goldnight-commander","ot":"Whenever another creature you control enters, creatures you control get +1/+1 until end of turn."},"haliya, guided by light":{"n":"Haliya, Guided by Light","mv":3,"t":"Creature","tl":"Legendary Creature — Human Soldier","mc":"{2}{W}","u":3.77,"s":0.0,"r":["draw"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Haliya%2C%20Guided%20by%20Light","url":"https://scryfall.com/card/eoe/19/haliya-guided-by-light","ot":"Whenever Haliya or another creature or artifact you control enters, you gain 1 life.\nAt the beginning of your end step, draw a card if you've gained 3 or more life this turn.\nWarp {W} (You may cast this card from your ha…"},"hour of reckoning":{"n":"Hour of Reckoning","mv":7,"t":"Sorcery","tl":"Sorcery","mc":"{4}{W}{W}{W}","u":0.2,"s":0.0,"r":["sweeper","wipe"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Hour%20of%20Reckoning","url":"https://scryfall.com/card/tdc/120/hour-of-reckoning","ot":"Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nDestroy all nontoken creatures."},"idol of oblivion":{"n":"Idol of Oblivion","mv":2,"t":"Artifact","tl":"Artifact","mc":"{2}","u":3.03,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Idol%20of%20Oblivion","url":"https://scryfall.com/card/tdc/319/idol-of-oblivion","ot":"{T}: Draw a card. Activate only if you created a token this turn.\n{8}, {T}, Sacrifice this artifact: Create a 10/10 colorless Eldrazi creature token."},"kinscaer sentry":{"n":"Kinscaer Sentry","mv":2,"t":"Creature","tl":"Creature — Kithkin Soldier","mc":"{1}{W}","u":0.29,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Kinscaer%20Sentry","url":"https://scryfall.com/card/ecl/22/kinscaer-sentry","ot":"First strike, lifelink\nWhenever this creature attacks, you may put a creature card with mana value X or less from your hand onto the battlefield tapped and attacking, where X is the number of attacking creatures you cont…"},"kjeldoran outpost":{"n":"Kjeldoran Outpost","mv":0,"t":"Land","tl":"Land","mc":"","u":9.88,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Kjeldoran%20Outpost","url":"https://scryfall.com/card/vma/301/kjeldoran-outpost","ot":"If this land would enter, sacrifice a Plains instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add {W}.\n{1}{W}, {T}: Create a 1/1 white Soldier creature token."},"land tax":{"n":"Land Tax","mv":1,"t":"Enchantment","tl":"Enchantment","mc":"{W}","u":16.92,"s":0.0,"r":["ramp","tutor-to-hand"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Land%20Tax","url":"https://scryfall.com/card/soc/153/land-tax","ot":"At the beginning of your upkeep, if an opponent controls more lands than you, you may search your library for up to three basic land cards, reveal them, put them into your hand, then shuffle."},"martial coup":{"n":"Martial Coup","mv":2,"t":"Sorcery","tl":"Sorcery","mc":"{X}{W}{W}","u":0.24,"s":0.0,"r":["sweeper","wipe"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Martial%20Coup","url":"https://scryfall.com/card/frc/28/martial-coup","ot":"Create X 1/1 white Soldier creature tokens. If X is 5 or more, destroy all other creatures."},"mentor of the meek":{"n":"Mentor of the Meek","mv":3,"t":"Creature","tl":"Creature — Human Soldier","mc":"{2}{W}","u":0.21,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Mentor%20of%20the%20Meek","url":"https://scryfall.com/card/hoc/170/mentor-of-the-meek","ot":"Whenever another creature you control with power 2 or less enters, you may pay {1}. If you do, draw a card."},"minas tirith":{"n":"Minas Tirith","mv":0,"t":"Land","tl":"Legendary Land","mc":"","u":5.92,"s":0.0,"r":["draw","draw-engine","land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Minas%20Tirith","url":"https://scryfall.com/card/ltr/256/minas-tirith","ot":"Minas Tirith enters tapped unless you control a legendary creature.\n{T}: Add {W}.\n{1}{W}, {T}: Draw a card. Activate only if you attacked with two or more creatures this turn."},"mind stone":{"n":"Mind Stone","mv":2,"t":"Artifact","tl":"Artifact","mc":"{2}","u":0.26,"s":0.0,"r":["draw","mana-rock","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Mind%20Stone","url":"https://scryfall.com/card/soc/352/mind-stone","ot":"{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card."},"mondrak, glory dominus":{"n":"Mondrak, Glory Dominus","mv":4,"t":"Creature","tl":"Legendary Creature — Phyrexian Horror","mc":"{2}{W}{W}","u":45.49,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Mondrak%2C%20Glory%20Dominus","url":"https://scryfall.com/card/one/23/mondrak-glory-dominus","ot":"If one or more tokens would be created under your control, twice that many of those tokens are created instead.\n{1}{W/P}{W/P}, Sacrifice two other artifacts and/or creatures: Put an indestructible counter on Mondrak. ({W…"},"moonshaker cavalry":{"n":"Moonshaker Cavalry","mv":8,"t":"Creature","tl":"Creature — Spirit Knight","mc":"{5}{W}{W}{W}","u":9.94,"s":0.0,"r":["anti-flying","flying"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Moonshaker%20Cavalry","url":"https://scryfall.com/card/soc/110/moonshaker-cavalry","ot":"Flying\nWhen this creature enters, creatures you control gain flying and get +X/+X until end of turn, where X is the number of creatures you control."},"mother of runes":{"n":"Mother of Runes","mv":1,"t":"Creature","tl":"Creature — Human Cleric","mc":"{W}","u":7.27,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Mother%20of%20Runes","url":"https://scryfall.com/card/clb/702/mother-of-runes","ot":"{T}: Target creature you control gains protection from the color of your choice until end of turn."},"nykthos, shrine to nyx":{"n":"Nykthos, Shrine to Nyx","mv":0,"t":"Land","tl":"Legendary Land","mc":"","u":55.06,"s":0.0,"r":["land","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Nykthos%2C%20Shrine%20to%20Nyx","url":"https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx","ot":"{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you …"},"odric, master tactician":{"n":"Odric, Master Tactician","mv":4,"t":"Creature","tl":"Legendary Creature — Human Soldier","mc":"{2}{W}{W}","u":0.32,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Odric%2C%20Master%20Tactician","url":"https://scryfall.com/card/cmm/46/odric-master-tactician","ot":"First strike (This creature deals combat damage before creatures without first strike.)\nWhenever Odric and at least three other creatures attack, you choose which creatures block this combat and how those creatures block…"},"ojer taq, deepest foundation // temple of civilization":{"n":"Ojer Taq, Deepest Foundation // Temple of Civilization","mv":6,"t":"Creature","tl":"Legendary Creature — God // Land","mc":"{4}{W}{W}","u":35.85,"s":0.0,"r":["land-ramp","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Ojer%20Taq%2C%20Deepest%20Foundation%20//%20Temple%20of%20Civilization","url":"https://scryfall.com/card/lci/26/ojer-taq-deepest-foundation-temple-of-civilization","ot":"Vigilance\nIf one or more creature tokens would be created under your control, three times that many of those tokens are created instead.\nWhen Ojer Taq dies, return it to the battlefield tapped and transformed under its o…"},"patchwork banner":{"n":"Patchwork Banner","mv":3,"t":"Artifact","tl":"Artifact","mc":"{3}","u":1.74,"s":0.0,"r":["mana-rock","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Patchwork%20Banner","url":"https://scryfall.com/card/msc/207/patchwork-banner","ot":"As this artifact enters, choose a creature type.\nCreatures you control of the chosen type get +1/+1.\n{T}: Add one mana of any color."},"path to exile":{"n":"Path to Exile","mv":1,"t":"Instant","tl":"Instant","mc":"{W}","u":1.0,"s":0.0,"r":["interaction","land-ramp","ramp","spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Path%20to%20Exile","url":"https://scryfall.com/card/frc/30/path-to-exile","ot":"Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle."},"pearl medallion":{"n":"Pearl Medallion","mv":2,"t":"Artifact","tl":"Artifact","mc":"{2}","u":9.28,"s":0.0,"r":["ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Pearl%20Medallion","url":"https://scryfall.com/card/mh3/294/pearl-medallion","ot":"White spells you cast cost {1} less to cast."},"plains":{"n":"Plains","mv":0,"t":"Land","tl":"Basic Land — Plains","mc":"","u":0.07,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Plains","url":"https://scryfall.com/card/mdd/292/plains","ot":"({T}: Add {W}.)"},"plaza of heroes":{"n":"Plaza of Heroes","mv":0,"t":"Land","tl":"Land","mc":"","u":4.98,"s":0.0,"r":["land","protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Plaza%20of%20Heroes","url":"https://scryfall.com/card/msc/255/plaza-of-heroes","ot":"{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell.\n{T}: Add one mana of any color among legendary permanents you control.\n{3}, {T}, Exile this land: Target legendary creature ga…"},"preeminent captain":{"n":"Preeminent Captain","mv":3,"t":"Creature","tl":"Creature — Kithkin Soldier","mc":"{2}{W}","u":0.53,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Preeminent%20Captain","url":"https://scryfall.com/card/m15/25/preeminent-captain","ot":"First strike (This creature deals combat damage before creatures without first strike.)\nWhenever this creature attacks, you may put a Soldier creature card from your hand onto the battlefield tapped and attacking."},"ranger-captain of eos":{"n":"Ranger-Captain of Eos","mv":3,"t":"Creature","tl":"Creature — Human Soldier Ranger","mc":"{1}{W}{W}","u":31.07,"s":0.0,"r":["tutor-to-hand"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Ranger-Captain%20of%20Eos","url":"https://scryfall.com/card/mh1/21/ranger-captain-of-eos","ot":"When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\nSacrifice this creature: Your opponents can't cast noncreature spells …"},"razorgrass ambush // razorgrass field":{"n":"Razorgrass Ambush // Razorgrass Field","mv":2,"t":"Instant","tl":"Instant // Land","mc":"{1}{W}","u":0.33,"s":0.0,"r":["mdfc-land","ramp"],"sp":false,"mdfc":true,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Razorgrass%20Ambush%20//%20Razorgrass%20Field","url":"https://scryfall.com/card/mh3/238/razorgrass-ambush-razorgrass-field","ot":"Razorgrass Ambush deals 3 damage to target attacking or blocking creature. // As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {W}."},"reconnaissance":{"n":"Reconnaissance","mv":1,"t":"Enchantment","tl":"Enchantment","mc":"{W}","u":4.17,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Reconnaissance","url":"https://scryfall.com/card/exo/17/reconnaissance","ot":"{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)"},"recruiter of the guard":{"n":"Recruiter of the Guard","mv":3,"t":"Creature","tl":"Creature — Human Soldier","mc":"{2}{W}","u":6.62,"s":0.0,"r":["tutor-to-hand"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Recruiter%20of%20the%20Guard","url":"https://scryfall.com/card/mh3/266/recruiter-of-the-guard","ot":"When this creature enters, you may search your library for a creature card with toughness 2 or less, reveal it, put it into your hand, then shuffle."},"renewed solidarity":{"n":"Renewed Solidarity","mv":3,"t":"Enchantment","tl":"Enchantment","mc":"{2}{W}","u":6.45,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Renewed%20Solidarity","url":"https://scryfall.com/card/drc/7/renewed-solidarity","ot":"As this enchantment enters, choose a creature type.\nCreatures you control of the chosen type get +1/+0.\nAt the beginning of your end step, for each token you control of the chosen type that entered this turn, create a to…"},"resolute reinforcements":{"n":"Resolute Reinforcements","mv":2,"t":"Creature","tl":"Creature — Human Soldier","mc":"{1}{W}","u":0.12,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Resolute%20Reinforcements","url":"https://scryfall.com/card/fdn/145/resolute-reinforcements","ot":"Flash (You may cast this spell any time you could cast an instant.)\nWhen this creature enters, create a 1/1 white Soldier creature token."},"roaming throne":{"n":"Roaming Throne","mv":4,"t":"Creature","tl":"Artifact Creature — Golem","mc":"{4}","u":52.21,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Roaming%20Throne","url":"https://scryfall.com/card/lci/258/roaming-throne","ot":"Ward {2}\nAs this creature enters, choose a creature type.\nThis creature is the chosen type in addition to its other types.\nIf a triggered ability of another creature you control of the chosen type triggers, it triggers a…"},"skullclamp":{"n":"Skullclamp","mv":1,"t":"Artifact","tl":"Artifact — Equipment","mc":"{1}","u":4.54,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Skullclamp","url":"https://scryfall.com/card/msc/210/skullclamp","ot":"Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}"},"sol ring":{"n":"Sol Ring","mv":1,"t":"Artifact","tl":"Artifact","mc":"{1}","u":1.46,"s":0.0,"r":["mana-rock","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Sol%20Ring","url":"https://scryfall.com/card/frc/21/sol-ring","ot":"{T}: Add {C}{C}."},"swiftfoot boots":{"n":"Swiftfoot Boots","mv":2,"t":"Artifact","tl":"Artifact — Equipment","mc":"{2}","u":1.8,"s":0.0,"r":["protection","protects-creature"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Swiftfoot%20Boots","url":"https://scryfall.com/card/msc/216/swiftfoot-boots","ot":"Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.)\nEquip {1} ({1}: Attach to target creature…"},"swords to plowshares":{"n":"Swords to Plowshares","mv":1,"t":"Instant","tl":"Instant","mc":"{W}","u":1.42,"s":0.0,"r":["interaction","spot-removal"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Swords%20to%20Plowshares","url":"https://scryfall.com/card/frc/37/swords-to-plowshares","ot":"Exile target creature. Its controller gains life equal to its power."},"thalia, heretic cathar":{"n":"Thalia, Heretic Cathar","mv":3,"t":"Creature","tl":"Legendary Creature — Human Soldier","mc":"{2}{W}","u":1.05,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Thalia%2C%20Heretic%20Cathar","url":"https://scryfall.com/card/inr/44/thalia-heretic-cathar","ot":"First strike\nCreatures and nonbasic lands your opponents control enter tapped."},"the mind stone":{"n":"The Mind Stone","mv":2,"t":"Artifact","tl":"Legendary Artifact — Infinity Stone","mc":"{1}{W}","u":54.22,"s":0.0,"r":["interaction","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=The%20Mind%20Stone","url":"https://scryfall.com/card/msh/21/the-mind-stone","ot":"Indestructible\n{T}: Add {W}.\n{5}{W}, {T}: Harness The Mind Stone. (Once harnessed, its ∞ ability is active.)\n∞ — At the beginning of your end step, exile up to one other target nonland permanent you control, then return …"},"thraben charm":{"n":"Thraben Charm","mv":2,"t":"Instant","tl":"Instant","mc":"{1}{W}","u":0.28,"s":0.0,"r":["hate-graveyard","interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Thraben%20Charm","url":"https://scryfall.com/card/mh3/45/thraben-charm","ot":"Choose one —\n• Thraben Charm deals damage equal to twice the number of creatures you control to target creature.\n• Destroy target enchantment.\n• Exile any number of target players' graveyards."},"three tree city":{"n":"Three Tree City","mv":0,"t":"Land","tl":"Legendary Land","mc":"","u":29.74,"s":0.0,"r":["land","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Three%20Tree%20City","url":"https://scryfall.com/card/blb/260/three-tree-city","ot":"As Three Tree City enters, choose a creature type.\n{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to the number of creatures you control of the chosen type."},"tocasia's welcome":{"n":"Tocasia's Welcome","mv":3,"t":"Enchantment","tl":"Enchantment","mc":"{2}{W}","u":1.82,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Tocasia%27s%20Welcome","url":"https://scryfall.com/card/soc/181/tocasias-welcome","ot":"Whenever one or more creatures you control with mana value 3 or less enter, draw a card. This ability triggers only once each turn."},"trouble in pairs":{"n":"Trouble in Pairs","mv":4,"t":"Enchantment","tl":"Enchantment","mc":"{2}{W}{W}","u":22.77,"s":0.0,"r":["draw","draw-engine"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Trouble%20in%20Pairs","url":"https://scryfall.com/card/mkc/15/trouble-in-pairs","ot":"If an opponent would begin an extra turn, that player skips that turn instead.\nWhenever an opponent attacks you with two or more creatures, draws their second card each turn, or casts their second spell each turn, you dr…"},"urza's saga":{"n":"Urza's Saga","mv":0,"t":"Land","tl":"Enchantment Land — Urza's Saga","mc":"","u":34.78,"s":0.0,"r":["land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Urza%27s%20Saga","url":"https://scryfall.com/card/mh2/259/urzas-saga","ot":"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — This Saga gains \"{T}: Add {C}.\"\nII — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with '…"},"valiant veteran":{"n":"Valiant Veteran","mv":2,"t":"Creature","tl":"Creature — Kor Soldier","mc":"{1}{W}","u":0.33,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Valiant%20Veteran","url":"https://scryfall.com/card/dmu/38/valiant-veteran","ot":"Other Soldiers you control get +1/+1.\n{3}{W}{W}, Exile this card from your graveyard: Put a +1/+1 counter on each Soldier you control."},"war room":{"n":"War Room","mv":0,"t":"Land","tl":"Land","mc":"","u":1.37,"s":0.0,"r":["draw","draw-engine","land"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=War%20Room","url":"https://scryfall.com/card/soc/422/war-room","ot":"{T}: Add {C}.\n{3}, {T}, Pay life equal to the number of colors in your commanders' color identity: Draw a card."},"winds of abandon":{"n":"Winds of Abandon","mv":2,"t":"Sorcery","tl":"Sorcery","mc":"{1}{W}","u":6.12,"s":0.0,"r":["interaction","sweeper"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Winds%20of%20Abandon","url":"https://scryfall.com/card/mh1/37/winds-of-abandon","ot":"Exile target creature you don't control. For each creature exiled this way, its controller searches their library for a basic land card. Those players put those cards onto the battlefield tapped, then shuffle.\nOverload {…"},"witch enchanter // witch-blessed meadow":{"n":"Witch Enchanter // Witch-Blessed Meadow","mv":4,"t":"Creature","tl":"Creature — Human Warlock // Land","mc":"{3}{W}","u":4.38,"s":0.0,"r":["interaction","mdfc-land","ramp","spot-removal"],"sp":false,"mdfc":true,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Witch%20Enchanter%20//%20Witch-Blessed%20Meadow","url":"https://scryfall.com/card/mh3/239/witch-enchanter-witch-blessed-meadow","ot":"When this creature enters, destroy target artifact or enchantment an opponent controls. // As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {W}."},"aerial extortionist":{"n":"Aerial Extortionist","mv":5,"t":"Creature","tl":"Creature — Bird Soldier","mc":"{3}{W}{W}","u":0.92,"s":0.0,"r":["anti-flying","draw","flying","interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Aerial%20Extortionist","url":"https://scryfall.com/card/mkc/54/aerial-extortionist","ot":"Flying\nWhenever this creature enters or deals combat damage to a player, exile up to one target nonland permanent. For as long as that card remains exiled, its owner may cast it.\nWhenever another player casts a spell fro…"},"bounty agent":{"n":"Bounty Agent","mv":2,"t":"Creature","tl":"Creature — Human Soldier","mc":"{1}{W}","u":0.3,"s":0.0,"r":["interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Bounty%20Agent","url":"https://scryfall.com/card/c20/78/bounty-agent","ot":"Vigilance\n{T}, Sacrifice this creature: Destroy target legendary permanent that's an artifact, creature, or enchantment."},"cosmic cube":{"n":"Cosmic Cube","mv":5,"t":"Artifact","tl":"Artifact","mc":"{5}","u":9.19,"s":0.0,"r":[],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Cosmic%20Cube","url":"https://scryfall.com/card/msh/245/cosmic-cube","ot":"Ward {2}\nWhenever you attack, look at the top six cards of your library. You may cast a spell from among them with mana value less than or equal to the greatest power among attacking creatures you control without paying …"},"dion, bahamut's dominant // bahamut, warden of light":{"n":"Dion, Bahamut's Dominant // Bahamut, Warden of Light","mv":4,"t":"Creature","tl":"Legendary Creature — Human Noble Knight // Legendary Enchantment Creature — Saga Dragon","mc":"{3}{W}","u":0.82,"s":0.0,"r":["flying","interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Dion%2C%20Bahamut%27s%20Dominant%20//%20Bahamut%2C%20Warden%20of%20Light","url":"https://scryfall.com/card/fin/16/dion-bahamuts-dominant-bahamut-warden-of-light","ot":"Dragonfire Dive — During your turn, Dion and other Knights you control have flying.\nWhen Dion enters, create a 2/2 white Knight creature token.\n{4}{W}{W}, {T}: Exile Dion, then return it to the battlefield transformed un…"},"keeper of the accord":{"n":"Keeper of the Accord","mv":4,"t":"Creature","tl":"Creature — Human Soldier","mc":"{3}{W}","u":0.45,"s":0.0,"r":["land-ramp","ramp"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Keeper%20of%20the%20Accord","url":"https://scryfall.com/card/mkc/70/keeper-of-the-accord","ot":"At the beginning of each opponent's end step, if that player controls more creatures than you, create a 1/1 white Soldier creature token.\nAt the beginning of each opponent's end step, if that player controls more lands t…"},"rebuff the wicked":{"n":"Rebuff the Wicked","mv":1,"t":"Instant","tl":"Instant","mc":"{W}","u":4.94,"s":0.0,"r":["interaction"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Rebuff%20the%20Wicked","url":"https://scryfall.com/card/tsr/35/rebuff-the-wicked","ot":"Counter target spell that targets a permanent you control."},"reprieve":{"n":"Reprieve","mv":2,"t":"Instant","tl":"Instant","mc":"{1}{W}","u":1.61,"s":0.0,"r":["draw"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Reprieve","url":"https://scryfall.com/card/ltr/26/reprieve","ot":"Return target spell to its owner's hand.\nDraw a card."},"rest in peace":{"n":"Rest in Peace","mv":2,"t":"Enchantment","tl":"Enchantment","mc":"{1}{W}","u":0.51,"s":0.0,"r":["grave_hate","hate-graveyard"],"sp":false,"mdfc":false,"img":"https://api.scryfall.com/cards/named?format=image&version=normal&exact=Rest%20in%20Peace","url":"https://scryfall.com/card/big/4/rest-in-peace","ot":"When this enchantment enters, exile all graveyards.\nIf a card or token would be put into a graveyard from anywhere, exile it instead."}},"decks":[[{"k":"myrel, shield of argive","q":1,"cmd":true,"ab":0.0,"sc":0.0},{"k":"abandoned air temple","q":1,"cmd":false,"ab":0.93,"sc":55.0},{"k":"akroma's will","q":1,"cmd":false,"ab":4.2,"sc":71.0},{"k":"anointed procession","q":1,"cmd":false,"ab":-0.18,"sc":63.0},{"k":"arcane signet","q":1,"cmd":false,"ab":5.53,"sc":61.0},{"k":"archaeomancer's map","q":1,"cmd":false,"ab":6.02,"sc":63.0},{"k":"ballyrush banneret","q":1,"cmd":false,"ab":1.13,"sc":75.0},{"k":"bastion protector","q":1,"cmd":false,"ab":8.3,"sc":72.0},{"k":"boromir, warden of the tower","q":1,"cmd":false,"ab":0.53,"sc":82.0},{"k":"brimaz, king of oreskos","q":1,"cmd":false,"ab":1.13,"sc":68.0},{"k":"caretaker's talent","q":1,"cmd":false,"ab":2.5,"sc":63.0},{"k":"castle ardenvale","q":1,"cmd":false,"ab":0.28,"sc":64.0},{"k":"cathar commando","q":1,"cmd":false,"ab":1.21,"sc":83.0},{"k":"cathars' crusade","q":1,"cmd":false,"ab":0.36,"sc":53.0},{"k":"cavern of souls","q":1,"cmd":false,"ab":0.32,"sc":74.0},{"k":"clever concealment","q":1,"cmd":false,"ab":2.84,"sc":74.0},{"k":"cosmogrand zenith","q":1,"cmd":false,"ab":2.52,"sc":71.0},{"k":"daru warchief","q":1,"cmd":false,"ab":1.58,"sc":67.0},{"k":"dawn's truce","q":1,"cmd":false,"ab":3.1,"sc":56.0},{"k":"dispatch","q":1,"cmd":false,"ab":0.45,"sc":54.0},{"k":"dolmen gate","q":1,"cmd":false,"ab":0.18,"sc":48.0},{"k":"eiganjo, seat of the empire","q":1,"cmd":false,"ab":0.76,"sc":71.0},{"k":"elspeth, storm slayer","q":1,"cmd":false,"ab":2.45,"sc":82.0},{"k":"emeria's call // emeria, shattered skyclave","q":1,"cmd":false,"ab":6.46,"sc":67.0},{"k":"enduring innocence","q":1,"cmd":false,"ab":3.72,"sc":62.0},{"k":"esper sentinel","q":1,"cmd":false,"ab":9.55,"sc":96.0},{"k":"exalted sunborn","q":1,"cmd":false,"ab":2.89,"sc":64.0},{"k":"field marshal","q":1,"cmd":false,"ab":0.17,"sc":65.0},{"k":"flare of fortitude","q":1,"cmd":false,"ab":5.44,"sc":84.0},{"k":"flawless maneuver","q":1,"cmd":false,"ab":5.25,"sc":89.0},{"k":"flowering of the white tree","q":1,"cmd":false,"ab":2.71,"sc":62.0},{"k":"galadriel's dismissal","q":1,"cmd":false,"ab":-0.45,"sc":59.0},{"k":"generous gift","q":1,"cmd":false,"ab":2.8,"sc":67.0},{"k":"goldnight commander","q":1,"cmd":false,"ab":1.74,"sc":64.0},{"k":"haliya, guided by light","q":1,"cmd":false,"ab":7.72,"sc":84.0},{"k":"hour of reckoning","q":1,"cmd":false,"ab":-2.17,"sc":63.0},{"k":"idol of oblivion","q":1,"cmd":false,"ab":6.93,"sc":63.0},{"k":"kinscaer sentry","q":1,"cmd":false,"ab":0.96,"sc":58.0},{"k":"kjeldoran outpost","q":1,"cmd":false,"ab":0.67,"sc":75.0},{"k":"land tax","q":1,"cmd":false,"ab":3.37,"sc":55.0},{"k":"martial coup","q":1,"cmd":false,"ab":-2.44,"sc":81.0},{"k":"mentor of the meek","q":1,"cmd":false,"ab":4.0,"sc":77.0},{"k":"minas tirith","q":1,"cmd":false,"ab":0.58,"sc":71.0},{"k":"mind stone","q":1,"cmd":false,"ab":11.99,"sc":62.0},{"k":"mondrak, glory dominus","q":1,"cmd":false,"ab":1.04,"sc":60.0},{"k":"moonshaker cavalry","q":1,"cmd":false,"ab":0.09,"sc":53.0},{"k":"mother of runes","q":1,"cmd":false,"ab":0.95,"sc":58.0},{"k":"nykthos, shrine to nyx","q":1,"cmd":false,"ab":1.7,"sc":63.0},{"k":"odric, master tactician","q":1,"cmd":false,"ab":0.0,"sc":58.0},{"k":"ojer taq, deepest foundation // temple of civilization","q":1,"cmd":false,"ab":-0.14,"sc":57.0},{"k":"patchwork banner","q":1,"cmd":false,"ab":2.25,"sc":69.0},{"k":"path to exile","q":1,"cmd":false,"ab":2.8,"sc":83.0},{"k":"pearl medallion","q":1,"cmd":false,"ab":2.39,"sc":67.0},{"k":"plains","q":23,"cmd":false,"ab":0.0,"sc":52.0},{"k":"plaza of heroes","q":1,"cmd":false,"ab":0.59,"sc":59.0},{"k":"preeminent captain","q":1,"cmd":false,"ab":0.18,"sc":64.0},{"k":"ranger-captain of eos","q":1,"cmd":false,"ab":2.39,"sc":74.0},{"k":"razorgrass ambush // razorgrass field","q":1,"cmd":false,"ab":4.1,"sc":78.0},{"k":"reconnaissance","q":1,"cmd":false,"ab":0.52,"sc":52.0},{"k":"recruiter of the guard","q":1,"cmd":false,"ab":2.07,"sc":66.0},{"k":"renewed solidarity","q":1,"cmd":false,"ab":0.23,"sc":72.0},{"k":"resolute reinforcements","q":1,"cmd":false,"ab":0.7,"sc":67.0},{"k":"roaming throne","q":1,"cmd":false,"ab":0.96,"sc":69.0},{"k":"skullclamp","q":1,"cmd":false,"ab":9.56,"sc":88.0},{"k":"sol ring","q":1,"cmd":false,"ab":16.82,"sc":74.0},{"k":"swiftfoot boots","q":1,"cmd":false,"ab":0.21,"sc":57.0},{"k":"swords to plowshares","q":1,"cmd":false,"ab":2.72,"sc":73.0},{"k":"thalia, heretic cathar","q":1,"cmd":false,"ab":0.44,"sc":61.0},{"k":"the mind stone","q":1,"cmd":false,"ab":5.76,"sc":72.0},{"k":"thraben charm","q":1,"cmd":false,"ab":1.24,"sc":74.0},{"k":"three tree city","q":1,"cmd":false,"ab":0.0,"sc":71.0},{"k":"tocasia's welcome","q":1,"cmd":false,"ab":2.31,"sc":49.0},{"k":"trouble in pairs","q":1,"cmd":false,"ab":0.77,"sc":56.0},{"k":"urza's saga","q":1,"cmd":false,"ab":-7.38,"sc":63.0},{"k":"valiant veteran","q":1,"cmd":false,"ab":3.58,"sc":81.0},{"k":"war room","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"winds of abandon","q":1,"cmd":false,"ab":0.0,"sc":47.0},{"k":"witch enchanter // witch-blessed meadow","q":1,"cmd":false,"ab":4.19,"sc":80.0}],[{"k":"myrel, shield of argive","q":1,"cmd":true,"ab":0.0,"sc":0.0},{"k":"abandoned air temple","q":1,"cmd":false,"ab":0.0,"sc":55.0},{"k":"aerial extortionist","q":1,"cmd":false,"ab":0.0,"sc":71.0},{"k":"akroma's will","q":1,"cmd":false,"ab":0.0,"sc":67.0},{"k":"arcane signet","q":1,"cmd":false,"ab":0.0,"sc":56.0},{"k":"archaeomancer's map","q":1,"cmd":false,"ab":0.0,"sc":58.0},{"k":"ballyrush banneret","q":1,"cmd":false,"ab":0.0,"sc":74.0},{"k":"bastion protector","q":1,"cmd":false,"ab":0.0,"sc":64.0},{"k":"boromir, warden of the tower","q":1,"cmd":false,"ab":0.0,"sc":81.0},{"k":"bounty agent","q":1,"cmd":false,"ab":0.0,"sc":74.0},{"k":"brimaz, king of oreskos","q":1,"cmd":false,"ab":0.0,"sc":67.0},{"k":"caretaker's talent","q":1,"cmd":false,"ab":0.0,"sc":59.0},{"k":"castle ardenvale","q":1,"cmd":false,"ab":0.0,"sc":63.0},{"k":"cathar commando","q":1,"cmd":false,"ab":0.0,"sc":79.0},{"k":"cathars' crusade","q":1,"cmd":false,"ab":0.0,"sc":52.0},{"k":"clever concealment","q":1,"cmd":false,"ab":0.0,"sc":70.0},{"k":"cosmic cube","q":1,"cmd":false,"ab":0.0,"sc":37.0},{"k":"cosmogrand zenith","q":1,"cmd":false,"ab":0.0,"sc":69.0},{"k":"daru warchief","q":1,"cmd":false,"ab":0.0,"sc":65.0},{"k":"dawn's truce","q":1,"cmd":false,"ab":0.0,"sc":53.0},{"k":"dion, bahamut's dominant // bahamut, warden of light","q":1,"cmd":false,"ab":0.0,"sc":78.0},{"k":"dispatch","q":1,"cmd":false,"ab":0.0,"sc":53.0},{"k":"eiganjo, seat of the empire","q":1,"cmd":false,"ab":0.0,"sc":69.0},{"k":"elspeth, storm slayer","q":1,"cmd":false,"ab":0.0,"sc":79.0},{"k":"emeria's call // emeria, shattered skyclave","q":1,"cmd":false,"ab":0.0,"sc":59.0},{"k":"enduring innocence","q":1,"cmd":false,"ab":0.0,"sc":60.0},{"k":"esper sentinel","q":1,"cmd":false,"ab":0.0,"sc":89.0},{"k":"exalted sunborn","q":1,"cmd":false,"ab":0.0,"sc":60.0},{"k":"field marshal","q":1,"cmd":false,"ab":0.0,"sc":65.0},{"k":"flare of fortitude","q":1,"cmd":false,"ab":0.0,"sc":79.0},{"k":"flawless maneuver","q":1,"cmd":false,"ab":0.0,"sc":84.0},{"k":"flowering of the white tree","q":1,"cmd":false,"ab":0.0,"sc":61.0},{"k":"galadriel's dismissal","q":1,"cmd":false,"ab":0.0,"sc":58.0},{"k":"generous gift","q":1,"cmd":false,"ab":0.0,"sc":63.0},{"k":"goldnight commander","q":1,"cmd":false,"ab":0.0,"sc":62.0},{"k":"haliya, guided by light","q":1,"cmd":false,"ab":0.0,"sc":78.0},{"k":"hour of reckoning","q":1,"cmd":false,"ab":0.0,"sc":62.0},{"k":"idol of oblivion","q":1,"cmd":false,"ab":0.0,"sc":55.0},{"k":"keeper of the accord","q":1,"cmd":false,"ab":0.0,"sc":68.0},{"k":"kinscaer sentry","q":1,"cmd":false,"ab":0.0,"sc":58.0},{"k":"kjeldoran outpost","q":1,"cmd":false,"ab":0.0,"sc":74.0},{"k":"martial coup","q":1,"cmd":false,"ab":0.0,"sc":80.0},{"k":"mentor of the meek","q":1,"cmd":false,"ab":0.0,"sc":74.0},{"k":"minas tirith","q":1,"cmd":false,"ab":0.0,"sc":70.0},{"k":"mind stone","q":1,"cmd":false,"ab":0.0,"sc":55.0},{"k":"moonshaker cavalry","q":1,"cmd":false,"ab":0.0,"sc":52.0},{"k":"mother of runes","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"odric, master tactician","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"patchwork banner","q":1,"cmd":false,"ab":0.0,"sc":66.0},{"k":"path to exile","q":1,"cmd":false,"ab":0.0,"sc":79.0},{"k":"pearl medallion","q":1,"cmd":false,"ab":0.0,"sc":63.0},{"k":"plains","q":27,"cmd":false,"ab":0.0,"sc":52.0},{"k":"plaza of heroes","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"preeminent captain","q":1,"cmd":false,"ab":0.0,"sc":64.0},{"k":"ranger-captain of eos","q":1,"cmd":false,"ab":0.0,"sc":72.0},{"k":"razorgrass ambush // razorgrass field","q":1,"cmd":false,"ab":0.0,"sc":75.0},{"k":"rebuff the wicked","q":1,"cmd":false,"ab":0.0,"sc":64.0},{"k":"reconnaissance","q":1,"cmd":false,"ab":0.0,"sc":52.0},{"k":"recruiter of the guard","q":1,"cmd":false,"ab":0.0,"sc":64.0},{"k":"renewed solidarity","q":1,"cmd":false,"ab":0.0,"sc":71.0},{"k":"reprieve","q":1,"cmd":false,"ab":0.0,"sc":65.0},{"k":"resolute reinforcements","q":1,"cmd":false,"ab":0.0,"sc":66.0},{"k":"rest in peace","q":1,"cmd":false,"ab":0.0,"sc":65.0},{"k":"skullclamp","q":1,"cmd":false,"ab":0.0,"sc":81.0},{"k":"sol ring","q":1,"cmd":false,"ab":0.0,"sc":67.0},{"k":"swiftfoot boots","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"swords to plowshares","q":1,"cmd":false,"ab":0.0,"sc":69.0},{"k":"thalia, heretic cathar","q":1,"cmd":false,"ab":0.0,"sc":60.0},{"k":"thraben charm","q":1,"cmd":false,"ab":0.0,"sc":70.0},{"k":"three tree city","q":1,"cmd":false,"ab":0.0,"sc":72.0},{"k":"tocasia's welcome","q":1,"cmd":false,"ab":0.0,"sc":47.0},{"k":"valiant veteran","q":1,"cmd":false,"ab":0.0,"sc":76.0},{"k":"war room","q":1,"cmd":false,"ab":0.0,"sc":57.0},{"k":"witch enchanter // witch-blessed meadow","q":1,"cmd":false,"ab":0.0,"sc":77.0}]]} || [];
+    const DECK_CARDS = (() => {
+      if (Array.isArray(_RAW_DECK_CARDS)) return _RAW_DECK_CARDS;
+      const db = _RAW_DECK_CARDS.db || {};
+      return (_RAW_DECK_CARDS.decks || []).map(arr => (arr || []).map(e => {
+        const base = db[e.k] || {};
+        return { ...base, q: e.q, cmd: !!e.cmd, t: e.cmd ? 'Commander' : (base.t || 'Other'), ab: e.ab ?? 0, sc: e.sc ?? 0 };
+      }));
+    })();
+    const MATCH_LOG = [] || [];
+    const VERIFIED_SWAPS = {"commander":"Myrel, Shield of Argive","sims_per_swap":50000,"pressure_sims":25000,"elapsed_s":5.47,"baseline":{"win_t7":67.37,"win_prot":49.62,"resil_4v4":85.2,"cast_rate":88.91,"avg_delay":0.165,"cmd_t":3.8},"verified_swaps":[{"out":"Coat of Arms","in":"The Mind Stone","static_delta":24,"d_win_t7":2.84,"d_win_prot":1.82,"d_resil_4v4":1.26,"d_cast_rate":0.81,"d_avg_delay":-0.015,"d_cmd_t":-0.064,"emp_score":6.64,"emp_se":0.17,"std_err":0.17,"min_eff":0.2,"z_score":37.88,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":false,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Emeria, the Sky Ruin","in":"Kjeldoran Outpost","static_delta":20.7,"d_win_t7":0.41,"d_win_prot":0.32,"d_resil_4v4":0.2,"d_cast_rate":0.95,"d_avg_delay":-0.012,"d_cmd_t":-0.028,"emp_score":1.92,"emp_se":0.096,"std_err":0.096,"min_eff":0.2,"z_score":17.92,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":false,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Emeria, the Sky Ruin","in":"Inventors\u0027 Fair","static_delta":18.2,"d_win_t7":0.28,"d_win_prot":0.21,"d_resil_4v4":0.19,"d_cast_rate":0.48,"d_avg_delay":-0.005,"d_cmd_t":-0.027,"emp_score":1.25,"emp_se":0.115,"std_err":0.115,"min_eff":0.2,"z_score":9.13,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":true,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Emeria, the Sky Ruin","in":"Strip Mine","static_delta":18.2,"d_win_t7":0.28,"d_win_prot":0.21,"d_resil_4v4":0.19,"d_cast_rate":0.48,"d_avg_delay":-0.005,"d_cmd_t":-0.027,"emp_score":1.25,"emp_se":0.115,"std_err":0.115,"min_eff":0.2,"z_score":9.13,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":true,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Emeria, the Sky Ruin","in":"Rogue\u0027s Passage","static_delta":19.8,"d_win_t7":0.28,"d_win_prot":0.21,"d_resil_4v4":0.19,"d_cast_rate":0.48,"d_avg_delay":-0.005,"d_cmd_t":-0.027,"emp_score":1.25,"emp_se":0.115,"std_err":0.115,"min_eff":0.2,"z_score":9.13,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":true,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Emeria, the Sky Ruin","in":"Fountainport","static_delta":22.7,"d_win_t7":0.28,"d_win_prot":0.21,"d_resil_4v4":0.19,"d_cast_rate":0.48,"d_avg_delay":-0.005,"d_cmd_t":-0.027,"emp_score":1.25,"emp_se":0.115,"std_err":0.115,"min_eff":0.2,"z_score":9.13,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"CONFIRMED_UPGRADE","bucket_collision":true,"weight_stability_pct":100,"pareto_dominant":true},{"out":"Moonshaker Cavalry","in":"Aerial Extortionist","static_delta":21.9,"d_win_t7":0.33,"d_win_prot":0.46,"d_resil_4v4":0.69,"d_cast_rate":-0.83,"d_avg_delay":0.01,"d_cmd_t":0.002,"emp_score":0.39,"emp_se":0.133,"std_err":0.133,"min_eff":0.2,"z_score":1.43,"p_value":0.079033,"q_value":0.07903,"q_by":0.22358,"significant":false,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"SIDEGRADE","bucket_collision":false,"weight_stability_pct":63.6,"pareto_dominant":false},{"out":"Winds of Abandon","in":"Final Showdown","static_delta":18.6,"d_win_t7":-0.29,"d_win_prot":-0.19,"d_resil_4v4":-0.19,"d_cast_rate":-0.24,"d_avg_delay":0.005,"d_cmd_t":0,"emp_score":-0.83,"emp_se":0.063,"std_err":0.063,"min_eff":0.2,"z_score":-10,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"REGRESSION","bucket_collision":false,"weight_stability_pct":0,"pareto_dominant":false}],"sa_package_ver":{"swap_count":5,"swaps":[{"out":"Coat of Arms","in":"The Mind Stone"},{"out":"Emeria, the Sky Ruin","in":"Fountainport"},{"out":"Winds of Abandon","in":"Final Showdown"},{"out":"Moonshaker Cavalry","in":"Firemane Commando"},{"out":"Ojer Taq, Deepest Foundation // Temple of Civilization","in":"Aerial Extortionist"}],"d_win_t7":4,"d_win_prot":2.91,"d_resil_4v4":3.13,"d_cast_rate":0.46,"d_avg_delay":-0.009,"d_cmd_t":-0.094,"emp_score":9.96,"emp_se":0.247,"std_err":0.247,"min_eff":0.35,"z_score":38.91,"p_value":0,"q_value":0,"q_by":0,"significant":true,"reactive_cut_warning":false,"combo_2c_safe":true,"verdict":"MIXED_PACKAGE_REVIEW","has_regression_member":true,"regression_members":["Winds of Abandon -\u003e Final Showdown"]}} || null;
+    const FORGE_AB = null || null;
+    const CALIBRATED_WEIGHTS = {"schema_version":9,"updated_at":"2026-12-31T23:51:24.696913+00:00","calibration_method":"canonical_prior_guarded","prior_strength_lambda":12.0,"n_bootstrap_samples":21,"n_playgroup_games":0,"prior_pillar_weights":{"mana":20.0,"tempo":20.0,"synergy":20.0,"quality":15.0,"coverage":15.0,"sustain":10.0},"posterior_pillar_weights":{"mana":20.0,"tempo":20.0,"synergy":20.0,"quality":15.0,"coverage":15.0,"sustain":10.0},"emp_score_weights":{"d_win_t7":1.2,"d_win_prot":0.5,"d_resil_4v4":0.8,"d_cast_rate":0.8,"d_avg_delay":-10.0,"d_cmd_t":-8.0},"playgroup_failure_rates":{},"n_forge_samples":21,"total_forge_games":280,"ridge_r2":0.2307,"loocv_r2":-0.6814,"weighting_scheme":"inverse_variance_gls_cluster_balanced","cv_scheme":"leave_one_commander_out","unique_commanders":15,"low_variance_pillars":["quality"],"seat_win_rates_pct":{"seat_1":48.4,"seat_2":30.6,"seat_3":17.7,"seat_4":38.7},"loco_cv_r2":-0.6814} || null;
+    const TELEMETRY = {"schema_version":4,"plugin_version":"9.5.0","run_id":"20270101_004347","started_at":"2027-01-01 00:43:49","commander":"Myrel, Shield of Argive","mode":"Deep","overall_status":"OK","host":{"cpu":"AMD Ryzen 5 5600X 6-Core Processor","cores":6,"threads":12,"ram_gb":31.9,"ps_ver":"5.1.26100.10248","py_ver":"Python 3.15.3"},"stages":[{"id":"1_preflight","label":"Pre-flight Sync","status":"SKIPPED","elapsed_s":0,"exit_code":0,"note":"-SkipPreflight"},{"id":"2_baseline","label":"Baseline Validation","status":"OK","elapsed_s":15.68,"exit_code":0,"note":"Goldfish + Karsten + Spellbook"},{"id":"3_swaps","label":"Suggest \u0026 Verify Swaps","status":"OK","elapsed_s":10.28,"exit_code":0,"note":"Deep-SA + Global SVD + CRN + BY-FDR + Dirichlet"},{"id":"4_apply_swaps","label":"Apply Confirmed Swaps","status":"OK","elapsed_s":1.3,"exit_code":0,"note":"Upgrades applied -\u003e auto_20270101_004347.txt"},{"id":"5_deep_validate","label":"Final Deep Validation","status":"OK","elapsed_s":17.62,"exit_code":0,"note":"Deep Goldfish + Pressure + Ablation"},{"id":"6_budget_milp","label":"Budget MILP + Gate","status":"OK","elapsed_s":29.89,"exit_code":0,"note":"HiGHS MILP \u003c= $500 + Portfolio-VaR + Bipartite Diff"},{"id":"6b_forge_ab","label":"Forge 360 A/B Comparison","status":"SKIPPED","elapsed_s":0,"exit_code":0,"note":"CompareForgeAB not requested"},{"id":"7_deliverables","label":"Export 3-Layer Deliverables","status":"OK","elapsed_s":0.78,"exit_code":0,"note":"Markdown + Chat Summary + Role-Paired Diff"}],"compute":{"goldfish_hands_unl":500000,"pressure_sims_unl":150000,"ablation_hands_unl":1520000,"goldfish_hands_bud":250000,"pressure_sims_bud":100000,"ablation_hands_bud":0,"forge_games_unl":0,"forge_games_ab":0,"forge_total_games":0,"pool_cards":815,"moxfield_decks":10,"archidekt_decks":28,"milp_vars":518,"milp_solve_ms":61.9,"budget_swaps":12,"total_goldfish_hands":2520000},"total_elapsed_s":77.47} || null;
+    const BUDGET_DIFF = {"max_budget":500,"target":500,"start_total":914.88,"end_total":471.29,"cards":100,"swaps":12,"value_start":63.2,"value_end":62.7,"gate_ok":true,"base_win_t7":70.6,"end_win_t7":70.3,"tempo_warning":"","price_index":"2026-12-31T10:06:31.197+00:00","milp_meta":{"n_vars":518,"solve_ms":61.9,"status":0,"relaxed":""},"paired_swaps":[{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","role":"Sinergia / Motor","out":"Anointed Procession","out_usd":65.84,"out_val":62.9,"out_cmc":4.0,"out_printed_cmc":4.0,"out_role":"Sinergia / Motor","in":"Cosmic Cube","in_usd":9.19,"in_val":57.4,"in_cmc":5.0,"in_printed_cmc":5.0,"in_role":"Sinergia / Motor","delta_usd":-56.65,"delta_mv":1.0,"delta_val":-5.5,"justification":"Ahorra $56.65 en Sinergia / Motor: cede velocidad efectiva (+1 MV) [ablation OUT -0.2]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","role":"Tierras","out":"Nykthos, Shrine to Nyx","out_usd":55.06,"out_val":63.0,"out_cmc":0.0,"out_printed_cmc":0.0,"out_role":"Tierras","in":"Plains","in_usd":0.07,"in_val":52.0,"in_cmc":0.0,"in_printed_cmc":0.0,"in_role":"Tierras","delta_usd":-54.99,"delta_mv":0.0,"delta_val":-11.0,"justification":"Ahorra $54.99 manteniendo conteo/fixing de tierras; cede rampa explosiva por devoción/tribu [ablation OUT +1.7]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","role":"Rampa","out":"The Mind Stone","out_usd":54.22,"out_val":70.5,"out_cmc":2.0,"out_printed_cmc":2.0,"out_role":"Rampa","in":"Keeper of the Accord","in_usd":0.45,"in_val":57.5,"in_cmc":4.0,"in_printed_cmc":4.0,"in_role":"Rampa","delta_usd":-53.77,"delta_mv":2.0,"delta_val":-13.0,"justification":"Ahorra $53.77 en Rampa: cede velocidad efectiva (+2 MV); refuerza densidad tribal [ablation OUT +5.8]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","role":"Tierras","out":"Cavern of Souls","out_usd":47.93,"out_val":74.2,"out_cmc":0.0,"out_printed_cmc":0.0,"out_role":"Tierras","in":"Plains","in_usd":0.07,"in_val":52.0,"in_cmc":0.0,"in_printed_cmc":0.0,"in_role":"Tierras","delta_usd":-47.86,"delta_mv":0.0,"delta_val":-22.2,"justification":"Ahorra $47.86 manteniendo conteo/fixing de tierras [ablation OUT +0.3]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","role":"Tierras","out":"Urza\u0027s Saga","out_usd":34.78,"out_val":64.6,"out_cmc":0.0,"out_printed_cmc":0.0,"out_role":"Tierras","in":"Plains","in_usd":0.07,"in_val":52.0,"in_cmc":0.0,"in_printed_cmc":0.0,"in_role":"Tierras","delta_usd":-34.71,"delta_mv":0.0,"delta_val":-12.6,"justification":"Ahorra $34.71 manteniendo conteo/fixing de tierras; cede rampa explosiva por devoción/tribu [ablation OUT -7.4]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","role":"Robo","out":"Trouble in Pairs","out_usd":22.77,"out_val":55.5,"out_cmc":4.0,"out_printed_cmc":4.0,"out_role":"Robo","in":"Reprieve","in_usd":1.61,"in_val":58.4,"in_cmc":2.0,"in_printed_cmc":2.0,"in_role":"Robo","delta_usd":-21.16,"delta_mv":-2.0,"delta_val":2.9,"justification":"Ahorra $21.16 en Robo: curva efectiva más baja (-2 MV); cede motor de robo repetible [ablation OUT +0.8]."},{"phase":"MILP","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","role":"Wipes","out":"Winds of Abandon","out_usd":6.12,"out_val":47.0,"out_cmc":2.0,"out_printed_cmc":2.0,"out_role":"Wipes","in":"Rest in Peace","in_usd":0.51,"in_val":48.0,"in_cmc":2.0,"in_printed_cmc":2.0,"in_role":"Wipes","delta_usd":-5.61,"delta_mv":0.0,"delta_val":1.0,"justification":"Ahorra $5.61 en Wipes: misma velocidad efectiva [ablation OUT +0.0]."},{"phase":"MILP","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","role":"Criaturas / Núcleo → Interacción","out":"Roaming Throne","out_usd":52.21,"out_val":68.6,"out_cmc":4.0,"out_printed_cmc":4.0,"out_role":"Criaturas / Núcleo","in":"Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light","in_usd":0.82,"in_val":60.6,"in_cmc":4.0,"in_printed_cmc":4.0,"in_role":"Interacción","delta_usd":-51.39,"delta_mv":0.0,"delta_val":-8.0,"justification":"Libera $51.39 (Criaturas / Núcleo → Interacción): misma velocidad efectiva [ablation OUT +1.0]."},{"phase":"MILP","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","role":"Criaturas / Núcleo → Tierras","out":"Mondrak, Glory Dominus","out_usd":45.49,"out_val":59.6,"out_cmc":4.0,"out_printed_cmc":4.0,"out_role":"Criaturas / Núcleo","in":"Plains","in_usd":0.07,"in_val":52.0,"in_cmc":0.0,"in_printed_cmc":0.0,"in_role":"Tierras","delta_usd":-45.42,"delta_mv":-4.0,"delta_val":-7.6,"justification":"Libera $45.42 (Criaturas / Núcleo → Tierras): curva efectiva más baja (-4 MV) [ablation OUT +1.0]."},{"phase":"MILP","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","role":"Criaturas / Núcleo → Robo","out":"Ojer Taq, Deepest Foundation // Temple of Civilization","out_usd":35.85,"out_val":56.9,"out_cmc":6.0,"out_printed_cmc":6.0,"out_role":"Criaturas / Núcleo","in":"Aerial Extortionist","in_usd":0.92,"in_val":61.8,"in_cmc":5.0,"in_printed_cmc":5.0,"in_role":"Robo","delta_usd":-34.93,"delta_mv":-1.0,"delta_val":4.9,"justification":"Libera $34.93 (Criaturas / Núcleo → Robo): curva efectiva más baja (-1 MV); refuerza densidad tribal [ablation OUT -0.1]."},{"phase":"MILP","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","role":"Sinergia / Motor → Interacción","out":"Dolmen Gate","out_usd":25.42,"out_val":47.1,"out_cmc":2.0,"out_printed_cmc":2.0,"out_role":"Sinergia / Motor","in":"Bounty Agent","in_usd":0.3,"in_val":65.1,"in_cmc":2.0,"in_printed_cmc":2.0,"in_role":"Interacción","delta_usd":-25.12,"delta_mv":0.0,"delta_val":18.0,"justification":"Libera $25.12 (Sinergia / Motor → Interacción): misma velocidad efectiva; refuerza densidad tribal [ablation OUT +0.2]."},{"phase":"MILP","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","role":"Sinergia / Motor → Protección","out":"Land Tax","out_usd":16.92,"out_val":55.0,"out_cmc":1.0,"out_printed_cmc":1.0,"out_role":"Sinergia / Motor","in":"Rebuff the Wicked","in_usd":4.94,"in_val":57.4,"in_cmc":1.0,"in_printed_cmc":1.0,"in_role":"Protección","delta_usd":-11.98,"delta_mv":0.0,"delta_val":2.4,"justification":"Libera $11.98 (Sinergia / Motor → Protección): misma velocidad efectiva [ablation OUT +3.4]."}],"swap_log":[{"phase":"MILP","role":"Sinergia / Motor","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","out":"Anointed Procession","out_usd":65.84,"in":"Cosmic Cube","in_usd":9.19,"delta_usd":-56.65,"justification":"Ahorra $56.65 en Sinergia / Motor: cede velocidad efectiva (+1 MV) [ablation OUT -0.2]."},{"phase":"MILP","role":"Tierras","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","out":"Nykthos, Shrine to Nyx","out_usd":55.06,"in":"Plains","in_usd":0.07,"delta_usd":-54.99,"justification":"Ahorra $54.99 manteniendo conteo/fixing de tierras; cede rampa explosiva por devoción/tribu [ablation OUT +1.7]."},{"phase":"MILP","role":"Rampa","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","out":"The Mind Stone","out_usd":54.22,"in":"Keeper of the Accord","in_usd":0.45,"delta_usd":-53.77,"justification":"Ahorra $53.77 en Rampa: cede velocidad efectiva (+2 MV); refuerza densidad tribal [ablation OUT +5.8]."},{"phase":"MILP","role":"Tierras","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","out":"Cavern of Souls","out_usd":47.93,"in":"Plains","in_usd":0.07,"delta_usd":-47.86,"justification":"Ahorra $47.86 manteniendo conteo/fixing de tierras [ablation OUT +0.3]."},{"phase":"MILP","role":"Tierras","match_type":"ROLE_SWAP","reason_code":"LAND_REBALANCE","out":"Urza\u0027s Saga","out_usd":34.78,"in":"Plains","in_usd":0.07,"delta_usd":-34.71,"justification":"Ahorra $34.71 manteniendo conteo/fixing de tierras; cede rampa explosiva por devoción/tribu [ablation OUT -7.4]."},{"phase":"MILP","role":"Robo","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","out":"Trouble in Pairs","out_usd":22.77,"in":"Reprieve","in_usd":1.61,"delta_usd":-21.16,"justification":"Ahorra $21.16 en Robo: curva efectiva más baja (-2 MV); cede motor de robo repetible [ablation OUT +0.8]."},{"phase":"MILP","role":"Wipes","match_type":"ROLE_SWAP","reason_code":"BUDGET_CUT","out":"Winds of Abandon","out_usd":6.12,"in":"Rest in Peace","in_usd":0.51,"delta_usd":-5.61,"justification":"Ahorra $5.61 en Wipes: misma velocidad efectiva [ablation OUT +0.0]."},{"phase":"MILP","role":"Criaturas / Núcleo → Interacción","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","out":"Roaming Throne","out_usd":52.21,"in":"Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light","in_usd":0.82,"delta_usd":-51.39,"justification":"Libera $51.39 (Criaturas / Núcleo → Interacción): misma velocidad efectiva [ablation OUT +1.0]."},{"phase":"MILP","role":"Criaturas / Núcleo → Tierras","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","out":"Mondrak, Glory Dominus","out_usd":45.49,"in":"Plains","in_usd":0.07,"delta_usd":-45.42,"justification":"Libera $45.42 (Criaturas / Núcleo → Tierras): curva efectiva más baja (-4 MV) [ablation OUT +1.0]."},{"phase":"MILP","role":"Criaturas / Núcleo → Robo","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","out":"Ojer Taq, Deepest Foundation // Temple of Civilization","out_usd":35.85,"in":"Aerial Extortionist","in_usd":0.92,"delta_usd":-34.93,"justification":"Libera $34.93 (Criaturas / Núcleo → Robo): curva efectiva más baja (-1 MV); refuerza densidad tribal [ablation OUT -0.1]."},{"phase":"MILP","role":"Sinergia / Motor → Interacción","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","out":"Dolmen Gate","out_usd":25.42,"in":"Bounty Agent","in_usd":0.3,"delta_usd":-25.12,"justification":"Libera $25.12 (Sinergia / Motor → Interacción): misma velocidad efectiva; refuerza densidad tribal [ablation OUT +0.2]."},{"phase":"MILP","role":"Sinergia / Motor → Protección","match_type":"STRUCTURAL_REBALANCE","reason_code":"STRUCTURAL_REBALANCE","out":"Land Tax","out_usd":16.92,"in":"Rebuff the Wicked","in_usd":4.94,"delta_usd":-11.98,"justification":"Libera $11.98 (Sinergia / Motor → Protección): misma velocidad efectiva [ablation OUT +3.4]."}]} || null;
+    const DECK_STORY = {"cmd_art":"https://api.scryfall.com/cards/named?format=image\u0026version=art_crop\u0026exact=Myrel%2C%20Shield%20of%20Argive","verdict_headline":"Budget ($471.29) ahorra $443.59 frente a Unlimited ($914.88) reteniendo Score 86/100 (Δ +3.0 pts).","moxfield":{"unlimited_clean":"1 Myrel, Shield of Argive\n1 Abandoned Air Temple\n1 Akroma\u0027s Will\n1 Anointed Procession\n1 Arcane Signet\n1 Archaeomancer\u0027s Map\n1 Ballyrush Banneret\n1 Bastion Protector\n1 Boromir, Warden of the Tower\n1 Brimaz, King of Oreskos\n1 Caretaker\u0027s Talent\n1 Castle Ardenvale\n1 Cathar Commando\n1 Cathars\u0027 Crusade\n1 Cavern of Souls\n1 Clever Concealment\n1 Cosmogrand Zenith\n1 Daru Warchief\n1 Dawn\u0027s Truce\n1 Dispatch\n1 Dolmen Gate\n1 Eiganjo, Seat of the Empire\n1 Elspeth, Storm Slayer\n1 Emeria\u0027s Call // Emeria, Shattered Skyclave\n1 Enduring Innocence\n1 Esper Sentinel\n1 Exalted Sunborn\n1 Field Marshal\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Flowering of the White Tree\n1 Galadriel\u0027s Dismissal\n1 Generous Gift\n1 Goldnight Commander\n1 Haliya, Guided by Light\n1 Hour of Reckoning\n1 Idol of Oblivion\n1 Kinscaer Sentry\n1 Kjeldoran Outpost\n1 Land Tax\n1 Martial Coup\n1 Mentor of the Meek\n1 Minas Tirith\n1 Mind Stone\n1 Mondrak, Glory Dominus\n1 Moonshaker Cavalry\n1 Mother of Runes\n1 Nykthos, Shrine to Nyx\n1 Odric, Master Tactician\n1 Ojer Taq, Deepest Foundation // Temple of Civilization\n1 Patchwork Banner\n1 Path to Exile\n1 Pearl Medallion\n23 Plains\n1 Plaza of Heroes\n1 Preeminent Captain\n1 Ranger-Captain of Eos\n1 Razorgrass Ambush // Razorgrass Field\n1 Reconnaissance\n1 Recruiter of the Guard\n1 Renewed Solidarity\n1 Resolute Reinforcements\n1 Roaming Throne\n1 Skullclamp\n1 Sol Ring\n1 Swiftfoot Boots\n1 Swords to Plowshares\n1 Thalia, Heretic Cathar\n1 The Mind Stone\n1 Thraben Charm\n1 Three Tree City\n1 Tocasia\u0027s Welcome\n1 Trouble in Pairs\n1 Urza\u0027s Saga\n1 Valiant Veteran\n1 War Room\n1 Winds of Abandon\n1 Witch Enchanter // Witch-Blessed Meadow","unlimited_full":"1 Myrel, Shield of Argive #Commander\n1 Abandoned Air Temple #Lands #UtilityLand\n1 Akroma\u0027s Will #Protection #Finisher\n1 Anointed Procession #Synergy\n1 Arcane Signet #Ramp\n1 Archaeomancer\u0027s Map #Ramp #Tutor\n1 Ballyrush Banneret #Ramp\n1 Bastion Protector #Finisher\n1 Boromir, Warden of the Tower #Protection\n1 Brimaz, King of Oreskos #Synergy\n1 Caretaker\u0027s Talent #Draw\n1 Castle Ardenvale #Lands\n1 Cathar Commando #Removal\n1 Cathars\u0027 Crusade #Synergy\n1 Cavern of Souls #Lands\n1 Clever Concealment #Protection\n1 Cosmogrand Zenith #Synergy\n1 Daru Warchief #Ramp\n1 Dawn\u0027s Truce #Protection\n1 Dispatch #Synergy\n1 Dolmen Gate #Protection\n1 Eiganjo, Seat of the Empire #Lands #UtilityLand\n1 Elspeth, Storm Slayer #Removal\n1 Emeria\u0027s Call // Emeria, Shattered Skyclave #MDFC #Protection\n1 Enduring Innocence #Draw\n1 Esper Sentinel #Draw\n1 Exalted Sunborn #Synergy\n1 Field Marshal #Synergy\n1 Flare of Fortitude #Protection\n1 Flawless Maneuver #Protection\n1 Flowering of the White Tree #Finisher\n1 Galadriel\u0027s Dismissal #Synergy\n1 Generous Gift #Removal\n1 Goldnight Commander #Synergy\n1 Haliya, Guided by Light #Draw\n1 Hour of Reckoning #Synergy\n1 Idol of Oblivion #Draw\n1 Kinscaer Sentry #Synergy\n1 Kjeldoran Outpost #Lands\n1 Land Tax #Ramp\n1 Martial Coup #Synergy\n1 Mentor of the Meek #Draw\n1 Minas Tirith #Lands #UtilityLand\n1 Mind Stone #Ramp #Draw\n1 Mondrak, Glory Dominus #Synergy\n1 Moonshaker Cavalry #Finisher\n1 Mother of Runes #Protection\n1 Nykthos, Shrine to Nyx #Lands\n1 Odric, Master Tactician #Synergy\n1 Ojer Taq, Deepest Foundation // Temple of Civilization #Ramp\n1 Patchwork Banner #Ramp\n1 Path to Exile #Removal\n1 Pearl Medallion #Ramp\n23 Plains #Lands\n1 Plaza of Heroes #Lands\n1 Preeminent Captain #Synergy\n1 Ranger-Captain of Eos #Tutor #HateTech\n1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal\n1 Reconnaissance #Synergy\n1 Recruiter of the Guard #Tutor\n1 Renewed Solidarity #Synergy\n1 Resolute Reinforcements #Synergy\n1 Roaming Throne #Synergy\n1 Skullclamp #Draw\n1 Sol Ring #Ramp\n1 Swiftfoot Boots #Synergy\n1 Swords to Plowshares #Removal\n1 Thalia, Heretic Cathar #Synergy\n1 The Mind Stone #Ramp\n1 Thraben Charm #Removal #Finisher\n1 Three Tree City #Lands #UtilityLand\n1 Tocasia\u0027s Welcome #Draw\n1 Trouble in Pairs #Draw\n1 Urza\u0027s Saga #Lands #UtilityLand\n1 Valiant Veteran #Synergy\n1 War Room #Lands #UtilityLand\n1 Winds of Abandon #Removal\n1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal\n\nSIDEBOARD:\n1 Cosmic Cube #BudgetSwap #Synergy\n1 Keeper of the Accord #BudgetSwap #Ramp\n1 Reprieve #BudgetSwap #Draw\n1 Rest in Peace #BudgetSwap #HateTech\n1 Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light #BudgetSwap #Removal\n1 Aerial Extortionist #BudgetSwap #Draw\n1 Bounty Agent #BudgetSwap #Synergy\n1 Rebuff the Wicked #BudgetSwap #Protection\n1 Teferi\u0027s Protection #MetaTech #Protection\n1 The One Ring #MetaTech #Protection #Draw\n1 Commander\u0027s Plate #MetaTech #Protection\n1 Farewell #MetaTech #Wipe #HateTech\n\nCONSIDERING:\n1 Inventors\u0027 Fair #VerifiedAlt #Lands #UtilityLand\n1 Strip Mine #VerifiedAlt #Lands #UtilityLand\n1 Rogue\u0027s Passage #VerifiedAlt #Lands\n1 Fountainport #VerifiedAlt #Lands #UtilityLand\n1 Aerial Extortionist #VerifiedAlt #Draw\n1 Lightning Greaves #RunnerUp #Synergy\n1 Smothering Tithe #RunnerUp #Ramp\n1 Emeria, the Sky Ruin #RunnerUp #Lands\n1 Enlightened Tutor #RunnerUp #Tutor\n1 Coat of Arms #RunnerUp #Synergy\n1 Captain of the Watch #RunnerUp #Synergy\n1 Ancient Tomb #RunnerUp #Lands\n1 Catapult Master #RunnerUp #Removal\n1 Call the Coppercoats #RunnerUp #Synergy\n1 Firemane Commando #RunnerUp #Draw\n1 Halo Fountain #RunnerUp #Draw #Finisher\n1 Adeline, Resplendent Cathar #FromPrevious #Synergy\n1 Austere Command #FromPrevious #Wipe\n1 Authority of the Consuls #FromPrevious #Synergy\n1 Bennie Bracks, Zoologist #FromPrevious #Draw\n1 Daxos, Blessed by the Sun #FromPrevious #Synergy\n1 Desert of the True #FromPrevious #Lands","budget_clean":"1 Myrel, Shield of Argive\n1 Abandoned Air Temple\n1 Aerial Extortionist\n1 Akroma\u0027s Will\n1 Arcane Signet\n1 Archaeomancer\u0027s Map\n1 Ballyrush Banneret\n1 Bastion Protector\n1 Boromir, Warden of the Tower\n1 Bounty Agent\n1 Brimaz, King of Oreskos\n1 Caretaker\u0027s Talent\n1 Castle Ardenvale\n1 Cathar Commando\n1 Cathars\u0027 Crusade\n1 Clever Concealment\n1 Cosmic Cube\n1 Cosmogrand Zenith\n1 Daru Warchief\n1 Dawn\u0027s Truce\n1 Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light\n1 Dispatch\n1 Eiganjo, Seat of the Empire\n1 Elspeth, Storm Slayer\n1 Emeria\u0027s Call // Emeria, Shattered Skyclave\n1 Enduring Innocence\n1 Esper Sentinel\n1 Exalted Sunborn\n1 Field Marshal\n1 Flare of Fortitude\n1 Flawless Maneuver\n1 Flowering of the White Tree\n1 Galadriel\u0027s Dismissal\n1 Generous Gift\n1 Goldnight Commander\n1 Haliya, Guided by Light\n1 Hour of Reckoning\n1 Idol of Oblivion\n1 Keeper of the Accord\n1 Kinscaer Sentry\n1 Kjeldoran Outpost\n1 Martial Coup\n1 Mentor of the Meek\n1 Minas Tirith\n1 Mind Stone\n1 Moonshaker Cavalry\n1 Mother of Runes\n1 Odric, Master Tactician\n1 Patchwork Banner\n1 Path to Exile\n1 Pearl Medallion\n27 Plains\n1 Plaza of Heroes\n1 Preeminent Captain\n1 Ranger-Captain of Eos\n1 Razorgrass Ambush // Razorgrass Field\n1 Rebuff the Wicked\n1 Reconnaissance\n1 Recruiter of the Guard\n1 Renewed Solidarity\n1 Reprieve\n1 Resolute Reinforcements\n1 Rest in Peace\n1 Skullclamp\n1 Sol Ring\n1 Swiftfoot Boots\n1 Swords to Plowshares\n1 Thalia, Heretic Cathar\n1 Thraben Charm\n1 Three Tree City\n1 Tocasia\u0027s Welcome\n1 Valiant Veteran\n1 War Room\n1 Witch Enchanter // Witch-Blessed Meadow","budget_full":"1 Myrel, Shield of Argive #Commander\n1 Abandoned Air Temple #Lands #UtilityLand\n1 Aerial Extortionist #Draw\n1 Akroma\u0027s Will #Protection #Finisher\n1 Arcane Signet #Ramp\n1 Archaeomancer\u0027s Map #Ramp #Tutor\n1 Ballyrush Banneret #Ramp\n1 Bastion Protector #Finisher\n1 Boromir, Warden of the Tower #Protection\n1 Bounty Agent #Synergy\n1 Brimaz, King of Oreskos #Synergy\n1 Caretaker\u0027s Talent #Draw\n1 Castle Ardenvale #Lands\n1 Cathar Commando #Removal\n1 Cathars\u0027 Crusade #Synergy\n1 Clever Concealment #Protection\n1 Cosmic Cube #Synergy\n1 Cosmogrand Zenith #Synergy\n1 Daru Warchief #Ramp\n1 Dawn\u0027s Truce #Protection\n1 Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light #Removal\n1 Dispatch #Synergy\n1 Eiganjo, Seat of the Empire #Lands #UtilityLand\n1 Elspeth, Storm Slayer #Removal\n1 Emeria\u0027s Call // Emeria, Shattered Skyclave #MDFC #Protection\n1 Enduring Innocence #Draw\n1 Esper Sentinel #Draw\n1 Exalted Sunborn #Synergy\n1 Field Marshal #Synergy\n1 Flare of Fortitude #Protection\n1 Flawless Maneuver #Protection\n1 Flowering of the White Tree #Finisher\n1 Galadriel\u0027s Dismissal #Synergy\n1 Generous Gift #Removal\n1 Goldnight Commander #Synergy\n1 Haliya, Guided by Light #Draw\n1 Hour of Reckoning #Synergy\n1 Idol of Oblivion #Draw\n1 Keeper of the Accord #Ramp\n1 Kinscaer Sentry #Synergy\n1 Kjeldoran Outpost #Lands\n1 Martial Coup #Synergy\n1 Mentor of the Meek #Draw\n1 Minas Tirith #Lands #UtilityLand\n1 Mind Stone #Ramp #Draw\n1 Moonshaker Cavalry #Finisher\n1 Mother of Runes #Protection\n1 Odric, Master Tactician #Synergy\n1 Patchwork Banner #Ramp\n1 Path to Exile #Removal\n1 Pearl Medallion #Ramp\n27 Plains #Lands\n1 Plaza of Heroes #Lands\n1 Preeminent Captain #Synergy\n1 Ranger-Captain of Eos #Tutor #HateTech\n1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal\n1 Rebuff the Wicked #Protection\n1 Reconnaissance #Synergy\n1 Recruiter of the Guard #Tutor\n1 Renewed Solidarity #Synergy\n1 Reprieve #Draw\n1 Resolute Reinforcements #Synergy\n1 Rest in Peace #HateTech\n1 Skullclamp #Draw\n1 Sol Ring #Ramp\n1 Swiftfoot Boots #Synergy\n1 Swords to Plowshares #Removal\n1 Thalia, Heretic Cathar #Synergy\n1 Thraben Charm #Removal #Finisher\n1 Three Tree City #Lands #UtilityLand\n1 Tocasia\u0027s Welcome #Draw\n1 Valiant Veteran #Synergy\n1 War Room #Lands #UtilityLand\n1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal\n\nSIDEBOARD:\n1 Anointed Procession #UpgradeTarget #Synergy\n1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands\n1 The Mind Stone #UpgradeTarget #Ramp\n1 Cavern of Souls #UpgradeTarget #Lands\n1 Urza\u0027s Saga #UpgradeTarget #Lands #UtilityLand\n1 Trouble in Pairs #UpgradeTarget #Draw\n1 Winds of Abandon #UpgradeTarget #Removal\n1 Roaming Throne #UpgradeTarget #Synergy\n1 Mondrak, Glory Dominus #UpgradeTarget #Synergy\n1 Ojer Taq, Deepest Foundation // Temple of Civilization #UpgradeTarget #Ramp\n1 Dolmen Gate #UpgradeTarget #Protection\n1 Land Tax #UpgradeTarget #Ramp\n1 Teferi\u0027s Protection #MetaTech #Protection\n1 The One Ring #MetaTech #Protection #Draw\n1 Commander\u0027s Plate #MetaTech #Protection\n1 Farewell #MetaTech #Wipe #HateTech\n\nCONSIDERING:\n1 Inventors\u0027 Fair #VerifiedAlt #Lands #UtilityLand\n1 Strip Mine #VerifiedAlt #Lands #UtilityLand\n1 Rogue\u0027s Passage #VerifiedAlt #Lands\n1 Fountainport #VerifiedAlt #Lands #UtilityLand\n1 Aerial Extortionist #VerifiedAlt #Draw\n1 Lightning Greaves #RunnerUp #Synergy\n1 Smothering Tithe #RunnerUp #Ramp\n1 Emeria, the Sky Ruin #RunnerUp #Lands\n1 Enlightened Tutor #RunnerUp #Tutor\n1 Coat of Arms #RunnerUp #Synergy\n1 Captain of the Watch #RunnerUp #Synergy\n1 Ancient Tomb #RunnerUp #Lands\n1 Catapult Master #RunnerUp #Removal\n1 Call the Coppercoats #RunnerUp #Synergy\n1 Firemane Commando #RunnerUp #Draw\n1 Halo Fountain #RunnerUp #Draw #Finisher\n1 Adeline, Resplendent Cathar #FromPrevious #Synergy\n1 Austere Command #FromPrevious #Wipe\n1 Authority of the Consuls #FromPrevious #Synergy\n1 Bennie Bracks, Zoologist #FromPrevious #Draw\n1 Daxos, Blessed by the Sun #FromPrevious #Synergy\n1 Desert of the True #FromPrevious #Lands","primer_md":"# Myrel, Shield of Argive — Bracket 3 Clash Primer\n\n\u003e Budget ($471.29) ahorra $443.59 frente a Unlimited ($914.88) reteniendo Score 86/100 (Δ +3.0 pts).\n\n## Gameplan \u0026 Timeline (4v4)\n### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano\nTu primer mulligan es gratis en Commander. Buscá manos con acción en T2–T3 y al menos una pieza de robo o aceleración; evitá manos pasivas (retraso objetivo ≤ 0.14 turnos · 37 tierras efectivas, 0 taplands).\n\n### Turnos 1–3 · Setup \u0026 Motor — Desplegá rampa y establecé a Myrel, Shield of Argive\nAcelerá maná y protegé tu primer motor de valor antes de sobre-extender la mesa. Tus piezas con mayor impacto marginal (Ablation) en el arranque son: Sol Ring, Mind Stone, Skullclamp, Esper Sentinel.\n\n### Turnos 4–6 · Escala \u0026 Presión — Convertí sinergia en presión letal sin regalar 3-por-1\nEl mazo alcanza mesa letal alrededor de T6.94 (~7 de cada 10 partidas (70.6%)). Usá tus 9 spot removals para frenar al jugador más adelantado y reservá tus wipes (0) solo cuando la mesa te supere.\n\n### Turnos 7+ · Cierre \u0026 Archenemy 1v3 — Guardá protección antes de comprometer el golpe final\nCuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (13 interacciones de stack / 9 protecciones) para cerrar con respaldo (52% c/protección). Dependencia del comandante: 64.5% · Exposición art/enc: 20 permanentes · Cementerio: 1.5%.\n\n## Key MVPs (Highest Marginal Impact)\n- **[[Sol Ring]]** (Ablation impact `16.82`)\n- **[[Mind Stone]]** (Ablation impact `11.99`)\n- **[[Skullclamp]]** (Ablation impact `9.56`)\n- **[[Esper Sentinel]]** (Ablation impact `9.55`)\n- **[[Bastion Protector]]** (Ablation impact `8.3`)\n- **[[Haliya, Guided by Light]]** (Ablation impact `7.72`)\n\n## Modular Budget Swap Guide (Unlimited $914.88 ↔ Budget $471.29)\nSee the **Sideboard** for the exact drop-in modular swaps:\n- `OUT` [[Anointed Procession]] → `IN` [[Cosmic Cube]] (Sinergia / Motor, Δ `$-56.65`)\n- `OUT` [[Nykthos, Shrine to Nyx]] → `IN` [[Plains]] (Tierras, Δ `$-54.99`)\n- `OUT` [[The Mind Stone]] → `IN` [[Keeper of the Accord]] (Rampa, Δ `$-53.77`)\n- `OUT` [[Cavern of Souls]] → `IN` [[Plains]] (Tierras, Δ `$-47.86`)\n- `OUT` [[Urza\u0027s Saga]] → `IN` [[Plains]] (Tierras, Δ `$-34.71`)\n- `OUT` [[Trouble in Pairs]] → `IN` [[Reprieve]] (Robo, Δ `$-21.16`)\n- `OUT` [[Winds of Abandon]] → `IN` [[Rest in Peace]] (Wipes, Δ `$-5.61`)\n- `OUT` [[Roaming Throne]] → `IN` [[Dion, Bahamut\u0027s Dominant // Bahamut, Warden of Light]] (Criaturas / Núcleo → Interacción, Δ `$-51.39`)\n- `OUT` [[Mondrak, Glory Dominus]] → `IN` [[Plains]] (Criaturas / Núcleo → Tierras, Δ `$-45.42`)\n- `OUT` [[Ojer Taq, Deepest Foundation // Temple of Civilization]] → `IN` [[Aerial Extortionist]] (Criaturas / Núcleo → Robo, Δ `$-34.93`)\n- `OUT` [[Dolmen Gate]] → `IN` [[Bounty Agent]] (Sinergia / Motor → Interacción, Δ `$-25.12`)\n- `OUT` [[Land Tax]] → `IN` [[Rebuff the Wicked]] (Sinergia / Motor → Protección, Δ `$-11.98`)\n\n## Notable Considering \u0026 Meta Flex Slots\n- **[[Inventors\u0027 Fair]]** (`#VerifiedAlt #Lands #UtilityLand`) — Upgrade verificado sobre Emeria, the Sky Ruin (Δ empírico +1.25)\n- **[[Strip Mine]]** (`#VerifiedAlt #Lands #UtilityLand`) — Upgrade verificado sobre Emeria, the Sky Ruin (Δ empírico +1.25)\n- **[[Rogue\u0027s Passage]]** (`#VerifiedAlt #Lands`) — Upgrade verificado sobre Emeria, the Sky Ruin (Δ empírico +1.25)\n- **[[Fountainport]]** (`#VerifiedAlt #Lands #UtilityLand`) — Upgrade verificado sobre Emeria, the Sky Ruin (Δ empírico +1.25)\n- **[[Aerial Extortionist]]** (`#VerifiedAlt #Draw`) — Alternativa equivalente (Sidegrade) sobre Moonshaker Cavalry (Δ empírico +0.39)\n- **[[Lightning Greaves]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Smothering Tithe]]** (`#RunnerUp #Ramp`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Emeria, the Sky Ruin]]** (`#RunnerUp #Lands`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Enlightened Tutor]]** (`#RunnerUp #Tutor`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n- **[[Coat of Arms]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)\n\n## Rebuild Changelog (vs moxfield_previous)\nConservadas: **63** cartas | Cambios: **37** slots.\n- `OUT` [[Daxos, Blessed by the Sun]] → `IN` [[Kinscaer Sentry]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Captain of the Watch]] → `IN` [[Exalted Sunborn]] — Baja curva (ΔMV -1) · MVP empírico (Ablation +2.9)\n- `OUT` [[Grasp of Fate]] → `IN` [[Brimaz, King of Oreskos]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Windborn Muse]] → `IN` [[Goldnight Commander]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Hero of Bladehold]] → `IN` [[Cosmogrand Zenith]] — Baja curva (ΔMV -1) · MVP empírico (Ablation +2.5)\n- `OUT` [[Soul Warden]] → `IN` [[Dispatch]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Adeline, Resplendent Cathar]] → `IN` [[Renewed Solidarity]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Lightning Greaves]] → `IN` [[Martial Coup]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Authority of the Consuls]] → `IN` [[Galadriel\u0027s Dismissal]] — Upgrade directo en rol #Synergy para consistencia 4v4\n- `OUT` [[Ghostly Prison]] → `IN` [[Resolute Reinforcements]] — Baja curva (ΔMV -1)\n- `OUT` [[Coat of Arms]] → `IN` [[Reconnaissance]] — Baja curva (ΔMV -4)\n- `OUT` [[Stroke of Midnight]] → `IN` [[Cathar Commando]] — Baja curva (ΔMV -1)\n- `OUT` [[Excise the Imperfect]] → `IN` [[Razorgrass Ambush // Razorgrass Field]] — Baja curva (ΔMV -1) · MVP empírico (Ablation +4.1)\n"},"sideboard_count":12,"considering_count":22,"has_prior_diff":true} || null;
+    const STALE_WARNING = false || false;
+    const COLORS = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)', 'var(--c6)'];
+    const COLLATOR = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+    const CARD_LOOKUP = (() => {
+      const m = new Map();
+      for (const list of (DECK_CARDS || [])) {
+        for (const c of (list || [])) {
+          if (c && c.n) {
+            m.set(c.n.toLowerCase(), c);
+            m.set(c.n.split(' // ')[0].trim().toLowerCase(), c);
+          }
+        }
+      }
+      return m;
+    })();
+    function resolveCardObj(name) {
+      const k = String(name || '').trim().toLowerCase();
+      const hit = CARD_LOOKUP.get(k) || CARD_LOOKUP.get(k.split(' // ')[0].trim());
+      if (hit) return hit;
+      const enc = encodeURIComponent(name || '');
+      return { n: name, t: '', tl: '', mc: '', u: 0, ab: 0, r: [], ot: '', url: `https://scryfall.com/search?q=!%22${enc}%22`, img: `https://api.scryfall.com/cards/named?format=image&version=normal&exact=${enc}` };
+    }
+    function wireHoverLinks(container) {
+      if (!container) return;
+      container.querySelectorAll('[data-card-name]').forEach(a => {
+        const c = resolveCardObj(a.dataset.cardName);
+        a.addEventListener('mouseenter', () => showHovercard(c, a));
+        a.addEventListener('mouseleave', hideHovercard);
+        a.addEventListener('focus', () => showHovercard(c, a));
+        a.addEventListener('blur', hideHovercard);
+      });
+    }
+
+    let activeIdx = 0;
+    let compareIdx = DECKS.length > 1 ? 1 : -1;
+    let currentTab = 'compare';
+    let cardSearch = '';
+    let cardFilter = 'all';
+    let handState = { library: [], hand: [], bottomed: new Set(), mulligans: 0, draws: 0, cmd: null };
+
+    function escHtml(val) {
+      return String(val == null ? '' : val)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+    function num(v, d = 0) { const n = Number(v); return Number.isFinite(n) ? n : d; }
+    function asArr(v) { return Array.isArray(v) ? v : (v ? [v] : []); }
+    function fmt(v, dec = 1) { return Number.isFinite(Number(v)) ? Number(v).toFixed(dec) : '-'; }
+    function natFreq(pct) { const p = num(pct, 0); return `~${Math.max(0, Math.min(10, Math.round(p / 10)))} de 10 partidas`; }
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+    function copyText(txt, okMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => toast(okMsg)).catch(() => fallbackCopy(txt, okMsg));
+      } else { fallbackCopy(txt, okMsg); }
+    }
+    function fallbackCopy(txt, okMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(okMsg); } catch { toast('No se pudo copiar automáticamente'); }
+      ta.remove();
+    }
+
+    // Modern Web Guidance: 2-state Dark/Light toggle reverting cleanly to System when matching OS
+    function getSystemScheme() { return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+    function getEffectiveScheme() {
+      const m = document.querySelector('meta[name="color-scheme"]')?.content;
+      return (m === 'light' || m === 'dark') ? m : getSystemScheme();
+    }
+    function updateThemeBtn() {
+      const eff = getEffectiveScheme();
+      const b = document.getElementById('btn-theme');
+      b.textContent = eff === 'dark' ? '☀ Claro' : '☾ Oscuro';
+      b.title = `Cambiar a tema ${eff === 'dark' ? 'claro' : 'oscuro'}`;
+    }
+    function toggleTheme() {
+      const target = getEffectiveScheme() === 'dark' ? 'light' : 'dark';
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      if (target === getSystemScheme()) {
+        try { localStorage.removeItem('mtg-studio-color-scheme'); } catch {}
+        meta.content = 'light dark';
+      } else {
+        try { localStorage.setItem('mtg-studio-color-scheme', target); } catch {}
+        meta.content = target;
+      }
+      updateThemeBtn();
+    }
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'mtg-studio-color-scheme') {
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        meta.content = (e.newValue === 'light' || e.newValue === 'dark') ? e.newValue : 'light dark';
+        updateThemeBtn();
+      }
+    });
+
+    // Scryfall Hovercard (non-focus-stealing, viewport-aware flip, offline-safe)
+    const hcEl = document.getElementById('card-hovercard');
+    function showHovercard(card, anchorEl) {
+      if (!card || !anchorEl) return;
+      const rolesHtml = (card.r || []).slice(0, 4).map(r => `<span class="badge b-mut">${escHtml(r)}</span>`).join(' ');
+      hcEl.innerHTML = `
+        <img src="${escHtml(card.img)}" alt="${escHtml(card.n)}" loading="lazy" onerror="this.style.display='none'" />
+        <div style="font-weight:700;font-size:13px;">${escHtml(card.n)} <span style="color:var(--muted);font-weight:500;">${escHtml(card.mc || '')}</span></div>
+        <div class="hc-meta">
+          <span>${escHtml(card.tl || card.t)} · $${fmt(card.u, 2)} · Ablation ${num(card.ab) >= 0 ? '+' : ''}${fmt(card.ab, 2)}</span>
+          ${card.ot ? `<span style="color:var(--fg);margin-top:2px;">${escHtml(card.ot)}</span>` : ''}
+        </div>
+        ${rolesHtml ? `<div style="display:flex;flex-wrap:wrap;gap:4px;">${rolesHtml}</div>` : ''}`;
+      hcEl.classList.add('open');
+      hcEl.setAttribute('aria-hidden', 'false');
+      const rect = anchorEl.getBoundingClientRect();
+      const vw = window.innerWidth, vh = window.innerHeight;
+      const hw = hcEl.offsetWidth || 266;
+      const hh = Math.min(430, hcEl.offsetHeight || 360);
+      let left = rect.right + 12;
+      if (left + hw > vw - 8) left = Math.max(8, rect.left - hw - 12);
+      let top = Math.min(Math.max(8, vh - hh - 8), Math.max(8, rect.top - 40));
+      hcEl.style.left = left + 'px';
+      hcEl.style.top = top + 'px';
+    }
+    function hideHovercard() {
+      hcEl.classList.remove('open');
+      hcEl.setAttribute('aria-hidden', 'true');
+    }
+
+    function spreadLabels(items, minGap, minY, maxY) {
+      const sorted = items.slice().sort((a, b) => a.ly - b.ly);
+      for (let pass = 0; pass < 6; pass++) {
+        for (let i = 1; i < sorted.length; i++) {
+          if (Math.abs(sorted[i].cx - sorted[i - 1].cx) < 115 && (sorted[i].ly - sorted[i - 1].ly) < minGap) {
+            const push = (minGap - (sorted[i].ly - sorted[i - 1].ly)) * 0.5;
+            sorted[i - 1].ly = Math.max(minY, sorted[i - 1].ly - push);
+            sorted[i].ly = Math.min(maxY, sorted[i].ly + push);
+          }
+        }
+      }
+      return sorted;
+    }
+
+    // Tabs (hidden="until-found" + beforematch + keyboard arrows)
+    const TAB_IDS = ['compare', 'map', 'cards', 'diff', 'budget', 'hand', 'matches'];
+    function switchTab(t) {
+      currentTab = t;
+      TAB_IDS.forEach(k => {
+        const btn = document.getElementById('tab-' + k);
+        const pnl = document.getElementById('view-' + k);
+        const sel = (k === t);
+        btn.setAttribute('aria-selected', String(sel));
+        if (sel) {
+          pnl.removeAttribute('hidden');
+          btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        } else {
+          pnl.setAttribute('hidden', 'until-found');
+        }
+      });
+    }
+
+    function getDeckCards(idx) {
+      return (Array.isArray(DECK_CARDS) && Array.isArray(DECK_CARDS[idx])) ? DECK_CARDS[idx] : [];
+    }
+    function buildMoxfieldText(idx) {
+      const cards = getDeckCards(idx);
+      if (!cards.length) return '';
+      return cards.map(c => `${c.q} ${c.n}`).join('\n');
+    }
+    function computeDeckDiff(idxA, idxB) {
+      const a = getDeckCards(idxA), b = getDeckCards(idxB);
+      if (!a.length || !b.length) return null;
+      const mapA = new Map(), mapB = new Map(), meta = new Map();
+      a.forEach(c => { mapA.set(c.n, (mapA.get(c.n) || 0) + c.q); meta.set(c.n, c); });
+      b.forEach(c => { mapB.set(c.n, (mapB.get(c.n) || 0) + c.q); if (!meta.has(c.n)) meta.set(c.n, c); });
+      const outs = [], ins = [];
+      for (const n of new Set([...mapA.keys(), ...mapB.keys()])) {
+        const da = mapA.get(n) || 0, db = mapB.get(n) || 0;
+        if (da > db) outs.push({ qty: da - db, card: meta.get(n) });
+        else if (db > da) ins.push({ qty: db - da, card: meta.get(n) });
+      }
+      outs.sort((x, y) => y.card.u - x.card.u);
+      ins.sort((x, y) => y.card.u - x.card.u);
+      return { outs, ins, usdOut: outs.reduce((s, x) => s + x.qty * x.card.u, 0), usdIn: ins.reduce((s, x) => s + x.qty * x.card.u, 0) };
+    }
+
+    function selectDeck(i) {
+      activeIdx = i;
+      if (compareIdx === activeIdx && DECKS.length > 1) {
+        compareIdx = (i + 1) % DECKS.length;
+        document.getElementById('compare-select').value = String(compareIdx);
+      }
+      resetHandSim();
+      renderAll();
+    }
+
+    function renderManaPips(ci) {
+      const s = String(ci || '').toUpperCase();
+      if (!s || s === 'COLORLESS' || s === 'C' || s === '?') return '<span class="pip pip-C" title="Colorless">C</span>';
+      return ['W','U','B','R','G'].filter(c => s.includes(c)).map(c => `<span class="pip pip-${c}" title="${c}">${c}</span>`).join('');
+    }
+    function renderHeader() {
+      const cur = DECKS[activeIdx];
+      document.getElementById('hdr-commander').textContent = `${cur.commander || cur.label} — ${cur.label}`;
+      const pipsEl = document.getElementById('hdr-pips');
+      if (pipsEl) pipsEl.innerHTML = renderManaPips(cur.ci);
+      const heroBg = document.getElementById('hero-bg');
+      if (heroBg) {
+        const primaryCmd = String(cur.commander || '').split('+')[0].trim();
+        const artUrl = DECK_STORY?.cmd_art || (primaryCmd ? `https://api.scryfall.com/cards/named?format=image&version=art_crop&exact=${encodeURIComponent(primaryCmd)}` : '');
+        if (artUrl) heroBg.style.backgroundImage = `url("${artUrl}")`;
+      }
+      const verdEl = document.getElementById('hdr-verdict');
+      if (verdEl && DECK_STORY?.verdict_headline) {
+        verdEl.textContent = DECK_STORY.verdict_headline;
+        verdEl.style.display = 'block';
+      }
+      const st = document.getElementById('hdr-status-badge');
+      st.textContent = cur.status || 'PASS';
+      st.className = 'badge ' + (cur.status === 'PASS' ? 'b-ok' : 'b-err');
+      document.getElementById('hdr-score-badge').textContent = `Score ${cur.score100}/100`;
+      const fb = document.getElementById('hdr-forge-badge');
+      const fg = cur.v4?.forge_4v4;
+      if (fg && fg.ok) {
+        fb.style.display = 'inline-flex';
+        fb.textContent = `Forge 360° 4v4: ${fg.win_rate_4v4_pct}% (${fg.wins}/${fg.games_completed})`;
+        fb.className = 'badge ' + (num(fg.win_rate_4v4_pct) >= 25 ? 'b-ok' : 'b-warn');
+      } else { fb.style.display = 'none'; }
+      const wm = cur.v4?.weights_method || CALIBRATED_WEIGHTS?.calibration_method || 'default';
+      document.getElementById('hdr-sub').textContent = `Bracket 3 Clash (0 GC · 0 Combos 2c · 0 MLD) · Pesos: ${wm}`;
+
+      [...document.getElementById('deck-pills').children].forEach((b, i) => {
+        b.setAttribute('aria-pressed', String(i === activeIdx));
+      });
+    }
+
+    function deltaBadge(val, suffix = '', invert = false, dec = 1) {
+      if (!Number.isFinite(val) || Math.abs(val) < 0.005) return '<span class="badge b-mut">= 0</span>';
+      const good = invert ? val < 0 : val > 0;
+      const sign = val > 0 ? '+' : '';
+      return `<span class="badge ${good ? 'b-ok' : 'b-err'}">${sign}${val.toFixed(dec)}${escHtml(suffix)}</span>`;
+    }
+
+    function renderCompare() {
+      const el = document.getElementById('body-compare');
+      const cur = DECKS[activeIdx];
+      const cmp = (compareIdx >= 0 && compareIdx !== activeIdx && DECKS[compareIdx]) ? DECKS[compareIdx] : null;
+      const v = cur.v4 || {}, cv = cmp?.v4 || {};
+      const win7 = num(v.p_win_or_lethal_by_t7), winP = num(v.p_win_t7_with_prot);
+      const res = num(v.pressure_4v4?.resilience_pct), cast = num(v.cast_rate_on_curve);
+      const usd = num(cur.budget?.total_usd), salt = num(v.avg_salt_score);
+      const fric = num(v.physical_friction?.friction_score);
+      const fg = v.forge_4v4;
+
+      const kpis = `
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="kpi-lbl">Ritmo de Cierre (T7)</div>
+            <div class="kpi-val">${fmt(win7, 1)}% ${cmp ? deltaBadge(win7 - num(cv.p_win_or_lethal_by_t7), ' pp') : ''}</div>
+            <div class="kpi-sub">${natFreq(win7)} · c/Prot ${fmt(winP, 1)}% · T${fmt(v.mean_lethal_turn_uncensored, 2)}</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">Consistencia en Curva</div>
+            <div class="kpi-val">${fmt(cast, 1)}% ${cmp ? deltaBadge(cast - num(cv.cast_rate_on_curve), ' pp') : ''}</div>
+            <div class="kpi-sub">${natFreq(cast)} · Delay ${fmt(v.avg_cast_delay, 2)}t · ${escHtml(cur.eff_lands)} tierras (${escHtml(cur.tapped_lands)} tap)</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">Supervivencia 1v3</div>
+            <div class="kpi-val">${fmt(res, 1)}% ${cmp ? deltaBadge(res - num(cv.pressure_4v4?.resilience_pct), ' pp') : ''}</div>
+            <div class="kpi-sub">Re-cast Cmd ${fmt(v.pressure_4v4?.cmd_recast_pct, 1)}% · Wipes ${fmt(v.pressure_4v4?.survive_wipe_pct, 1)}%</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">MTG Forge 360° (4v4 CR)</div>
+            <div class="kpi-val">${fg && fg.ok ? `${fmt(fg.win_rate_4v4_pct, 1)}%` : 'N/D'} ${fg && fg.ok ? `<span class="badge ${num(fg.win_rate_4v4_pct)>=25?'b-ok':'b-warn'}">${fg.wins}/${fg.games_completed}</span>` : ''}</div>
+            <div class="kpi-sub">${fg && fg.ok ? `vs 25% mesa · CI95 [${escHtml((fg.win_rate_ci95_pct||[]).join('..'))}%] · ${escHtml(fg.rules_coverage)}` : 'Correr con -ForgeGames 16+ para 360° CR'}</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">Costo Paper &amp; Riesgo</div>
+            <div class="kpi-val">$${fmt(usd, 0)} ${cmp ? deltaBadge(usd - num(cmp.budget?.total_usd), ' USD', true, 0) : ''}</div>
+            <div class="kpi-sub">VaR95 7d: $${fmt(v.portfolio_var_95_usd, 2)} · Buyouts: ${escHtml(v.buyout_count ?? 0)}</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-lbl">Experiencia en Papel</div>
+            <div class="kpi-val">${fmt(fric, 1)}/100 <span class="badge b-mut">Salt ${fmt(salt, 2)}</span></div>
+            <div class="kpi-sub">DFC:${escHtml(v.physical_friction?.dfc_count ?? 0)} · Shuffles:${escHtml(v.physical_friction?.shuffle_count ?? 0)} · Cont:${escHtml(v.physical_friction?.unique_counter_types ?? 0)}</div>
+          </div>
+        </div>`;
+
+      // Side-by-side comparison bars
+      const rowsDef = [
+        { k: 'Score Calibrado', a: num(cur.score100), b: cmp ? num(cmp.score100) : null, max: 100, suf: '/100', inv: false },
+        { k: 'Win / Letal T7 (Goldfish)', a: win7, b: cmp ? num(cv.p_win_or_lethal_by_t7) : null, max: 100, suf: '%', inv: false },
+        { k: 'Win T7 con Protección', a: winP, b: cmp ? num(cv.p_win_t7_with_prot) : null, max: 100, suf: '%', inv: false },
+        { k: 'Resiliencia 4v4 Archenemy', a: res, b: cmp ? num(cv.pressure_4v4?.resilience_pct) : null, max: 100, suf: '%', inv: false },
+        { k: 'Cast en Curva', a: cast, b: cmp ? num(cv.cast_rate_on_curve) : null, max: 100, suf: '%', inv: false },
+        { k: 'P(3+ tierras T3)', a: num(cur.hyper?.p_3plus_t3), b: cmp ? num(cmp.hyper?.p_3plus_t3) : null, max: 100, suf: '%', inv: false },
+        { k: 'Avg MV (más bajo = más rápido)', a: num(cur.avg_mv), b: cmp ? num(cmp.avg_mv) : null, max: 5, suf: ' MV', inv: true, dec: 2 },
+      ];
+      const cmpBars = rowsDef.map(r => {
+        const dec = r.dec ?? 1;
+        const wa = Math.min(100, Math.max(2, (r.a / r.max) * 100));
+        const wb = r.b != null ? Math.min(100, Math.max(2, (r.b / r.max) * 100)) : 0;
+        return `<div class="cmp-row">
+          <div class="cmp-hd">
+            <strong>${escHtml(r.k)}</strong>
+            <span style="display:inline-flex;align-items:center;gap:8px;">
+              <span style="color:var(--c1);font-weight:700;">${r.a.toFixed(dec)}${escHtml(r.suf)}</span>
+              ${r.b != null ? `<span style="color:var(--muted);">vs</span><span style="color:var(--c2);font-weight:700;">${r.b.toFixed(dec)}${escHtml(r.suf)}</span>${deltaBadge(r.a - r.b, r.suf === '/100' ? ' pts' : '', r.inv, dec)}` : ''}
+            </span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${wa}%;background:var(--c1)"></div></div>
+          ${r.b != null ? `<div class="bar-track"><div class="bar-fill" style="width:${wb}%;background:var(--c2);opacity:.78"></div></div>` : ''}
+        </div>`;
+      }).join('');
+
+      // Forge 360° A/B + Seat 1..4 breakdown card
+      let forgePanel = '';
+      if (FORGE_AB && FORGE_AB.ok && FORGE_AB.base && FORGE_AB.trial) {
+        const bF = FORGE_AB.base, tF = FORGE_AB.trial;
+        const seatsHtml = (sb) => ['seat_1','seat_2','seat_3','seat_4'].map((sk, idx) => {
+          const s = (sb || {})[sk] || { wins: 0, losses: 0, win_rate_pct: 0 };
+          return `<div class="seat-box"><div class="card-sub">Asiento ${idx+1}</div><div style="font-size:15px;font-weight:800;">${fmt(s.win_rate_pct, 0)}%</div><div class="card-sub">${s.wins}W-${s.losses}L</div></div>`;
+        }).join('');
+        forgePanel = `
+          <div class="card-hd">
+            <div><div class="card-title">MTG Forge 360° — Comparativo Pareado A/B (100% CR)</div><div class="card-sub">${bF.games_completed + tF.games_completed} partidas 4v4 con rotación exacta de los 4 asientos</div></div>
+            ${deltaBadge(num(FORGE_AB.delta_win_rate_pp), ' pp')}
+          </div>
+          <div class="cmp-row">
+            <div class="cmp-hd"><strong>Base (Unlimited)</strong><span style="color:var(--c1);font-weight:800;">${fmt(bF.win_rate_4v4_pct, 1)}% (${bF.wins}/${bF.games_completed}) · CI95 [${escHtml((bF.win_rate_ci95_pct||[]).join('..'))}%]</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, bF.win_rate_4v4_pct)}%;background:var(--c1)"></div></div>
+            <div class="seat-grid" style="margin-top:6px;">${seatsHtml(bF.seat_breakdown)}</div>
+          </div>
+          <div class="cmp-row">
+            <div class="cmp-hd"><strong>Trial (Budget)</strong><span style="color:var(--c2);font-weight:800;">${fmt(tF.win_rate_4v4_pct, 1)}% (${tF.wins}/${tF.games_completed}) · CI95 [${escHtml((tF.win_rate_ci95_pct||[]).join('..'))}%]</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, tF.win_rate_4v4_pct)}%;background:var(--c2)"></div></div>
+            <div class="seat-grid" style="margin-top:6px;">${seatsHtml(tF.seat_breakdown)}</div>
+          </div>
+          <div class="note-box" style="margin-top:8px;">
+            <strong>Lectura correcta (Motor Dual):</strong> MTG Forge valida fuerza relativa bajo <strong>100% de las Comprehensive Rules</strong> (${num(bF.games_completed) < 16 ? '<span class="badge b-warn">UNDERPOWERED n&lt;16</span> · ' : ''}~${fmt(bF.avg_table_round || (num(bF.avg_game_turn)/4), 1)} rondas de mesa). El reloj real de cierre se mide con Goldfish (<strong>T${fmt(v.mean_lethal_turn_uncensored,2)}</strong>).
+          </div>`;
+      } else if (fg && fg.ok) {
+        const seatsHtml = ['seat_1','seat_2','seat_3','seat_4'].map((sk, idx) => {
+          const s = (fg.seat_breakdown || {})[sk] || { wins: 0, losses: 0, win_rate_pct: 0 };
+          return `<div class="seat-box"><div class="card-sub">Asiento ${idx+1}</div><div style="font-size:15px;font-weight:800;">${fmt(s.win_rate_pct, 0)}%</div><div class="card-sub">${s.wins}W-${s.losses}L</div></div>`;
+        }).join('');
+        forgePanel = `
+          <div class="card-hd">
+            <div><div class="card-title">MTG Forge 360° 4v4 (${escHtml(fg.rules_coverage)})</div><div class="card-sub">${fg.games_completed} partidas contra Gauntlet Bracket 3 (Pod ${escHtml(fg.pod || 'A')})${num(fg.games_completed) < 16 ? ' · ⚠️ UNDERPOWERED (n<16)' : ''}</div></div>
+            <span class="badge ${num(fg.win_rate_4v4_pct)>=25?'b-ok':'b-warn'}">${fmt(fg.win_rate_4v4_pct, 1)}% (${fg.wins}/${fg.games_completed})</span>
+          </div>
+          <div class="seat-grid">${seatsHtml}</div>
+          <div class="note-box" style="margin-top:10px;">
+            <strong>Nota de interpretación:</strong> Forge aplica 100% CR (~${fmt(fg.avg_table_round || (num(fg.avg_game_turn)/4), 1)} rondas de mesa; ${fmt(fg.avg_game_turn,1)} turnos indiv.). Usá Forge para winrate relativo y Goldfish para el turno real de cierre (<strong>T${fmt(v.mean_lethal_turn_uncensored,2)}</strong>).
+          </div>`;
+      } else {
+        forgePanel = `<div class="card-title">MTG Forge 360° 4v4</div><p class="card-sub">Sin corrida Forge adjunta en este track. Corré <code>run_full_build.ps1 -Mode Deep -ForgeGames 16 -CompareForgeAB</code> para poblar el comparativo 4v4 completo.</p>`;
+      }
+
+      const mvps = asArr(v.top_mvp).filter(x => x && x.name).slice(0, 6).map(x => `<a href="${escHtml(resolveCardObj(x.name).url)}" target="_blank" rel="noopener" class="badge b-ok" style="text-decoration:none;cursor:pointer;" data-card-name="${escHtml(x.name)}">${escHtml(x.name)} (+${fmt(x.impact, 2)})</a>`).join(' ');
+      const weak = asArr(v.bottom_weak).filter(x => x && x.name).slice(0, 6).map(x => `<a href="${escHtml(resolveCardObj(x.name).url)}" target="_blank" rel="noopener" class="badge b-warn" style="text-decoration:none;cursor:pointer;" data-card-name="${escHtml(x.name)}">${escHtml(x.name)} (${fmt(x.impact, 2)})</a>`).join(' ');
+
+      const simPure = num(v.mc_simulations, 0);
+      const simPres = num(v.pressure_simulations, 0);
+      const simSubLbl = simPure > 0
+        ? `Métricas empíricas Goldfish (${(simPure/1000).toFixed(0)}k manos) + Presión 4v4 (${(simPres/1000).toFixed(0)}k manos)`
+        : `Métricas empíricas Goldfish + Presión 4v4`;
+
+      let telRibbon = '';
+      if (TELEMETRY && TELEMETRY.host) {
+        const th = TELEMETRY.host || {};
+        const tc = TELEMETRY.compute || {};
+        const totT = Math.max(0.1, num(TELEMETRY.total_elapsed_s, 1));
+        const stRows = asArr(TELEMETRY.stages).map(st => {
+          const pctW = Math.min(100, Math.round((num(st.elapsed_s) / totT) * 100));
+          const bCls = st.status === 'OK' ? 'b-ok' : (st.status === 'FAILED' ? 'b-err' : 'b-mut');
+          return `<tr><td>${escHtml(st.label || st.id)}</td><td><span class="badge ${bCls}">${escHtml(st.status)}</span></td><td class="num">${fmt(st.elapsed_s, 1)} s</td><td style="min-width:110px;"><div class="bar-track"><div class="bar-fill" style="width:${pctW}%;background:var(--accent)"></div></div></td><td class="card-sub">${escHtml(st.note || '')}</td></tr>`;
+        }).join('');
+        const stCls = (TELEMETRY.overall_status==='OK'||TELEMETRY.overall_status==='COMPLETING') ? 'b-ok' : 'b-err';
+        telRibbon = `<details class="card">
+          <summary style="cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              <strong style="font-size:13px;">⚡ Recibo de Cómputo &amp; Hardware</strong>
+              <span class="badge b-acc">${escHtml(th.cpu || 'CPU')} (${th.cores||'?'}C/${th.threads||'?'}T · ${th.ram_gb||'?'}GB)</span>
+              <span class="badge b-ok">${num(tc.total_goldfish_hands).toLocaleString()} manos Goldfish</span>
+              <span class="badge b-ok">${num(tc.forge_total_games)} partidas Forge 360°</span>
+              <span class="badge b-mut">MILP ${num(tc.milp_vars)} vars (${fmt(tc.milp_solve_ms,0)} ms)</span>
+              <span class="badge b-mut">Corpus: ${num(tc.moxfield_decks)} Mox + ${num(tc.archidekt_decks)} Arch (${num(tc.pool_cards)} cartas)</span>
+            </div>
+            <span class="badge ${stCls}">${escHtml(TELEMETRY.overall_status)} · ${fmt(TELEMETRY.total_elapsed_s, 1)} s · ver etapas ▾</span>
+          </summary>
+          <div class="tbl-region" style="margin-top:10px;"><table><thead><tr><th>Etapa</th><th>Estado</th><th class="num">Tiempo</th><th>% Total</th><th>Detalle</th></tr></thead><tbody>${stRows}</tbody></table></div>
+        </details>`;
+      }
+
+      el.innerHTML = `${kpis}
+        <div class="grid-2">
+          <div class="card col-7">
+            <div class="card-hd">
+              <div><div class="card-title">Comparativa Directa: ${escHtml(cur.label)}${cmp ? ` vs ${escHtml(cmp.label)}` : ''}</div><div class="card-sub">${simSubLbl}</div></div>
+            </div>
+            ${cmpBars}
+          </div>
+          <div class="card col-5">${forgePanel}</div>
+        </div>
+        ${(mvps || weak) ? `<div class="card">
+          <div class="card-title" style="margin-bottom:8px;">Diagnóstico Ablation (Pasá el mouse sobre cualquier carta para preview Scryfall)</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            ${mvps ? `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><span class="card-sub" style="min-width:110px;">Top MVPs:</span>${mvps}</div>` : ''}
+            ${weak ? `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><span class="card-sub" style="min-width:110px;">Watchlist proactiva:</span>${weak}</div>` : ''}
+          </div>
+        </div>` : ''}
+        ${telRibbon}`;
+      wireHoverLinks(el);
+    }
+
+    function renderMapAndRadar() {
+      const el = document.getElementById('body-map');
+      const cur = DECKS[activeIdx];
+      const cmp = (compareIdx >= 0 && compareIdx !== activeIdx && DECKS[compareIdx]) ? DECKS[compareIdx] : null;
+
+      // 1. 2-Axis Positioning Map SVG
+      const padL = 44, padR = 16, padT = 22, padB = 34;
+      const w = 420 - padL - padR, h = 275 - padT - padB;
+      const px = x => padL + (num(x) / 100) * w;
+      const py = y => padT + ((100 - num(y)) / 100) * h;
+      const zx1 = px(50), zy1 = py(92), zw = px(90) - zx1, zh = py(16) - zy1;
+      let mapSvg = `<rect x="${padL}" y="${padT}" width="${w}" height="${h}" fill="none" stroke="var(--border)" />`;
+      mapSvg += `<rect x="${zx1}" y="${zy1}" width="${zw}" height="${zh}" fill="var(--accent)" fill-opacity="0.10" stroke="var(--accent)" stroke-opacity="0.45" stroke-dasharray="4 3" rx="4" />`;
+      mapSvg += `<text x="${zx1 + zw - 4}" y="${zy1 + 14}" text-anchor="end" fill="var(--accent)" font-size="11" font-weight="700">Zona Dulce B3 (0 GC)</text>`;
+      mapSvg += `<line x1="${px(50)}" y1="${padT}" x2="${px(50)}" y2="${padT + h}" stroke="var(--border)" stroke-dasharray="3 3" />`;
+      mapSvg += `<line x1="${padL}" y1="${py(50)}" x2="${padL + w}" y2="${py(50)}" stroke="var(--border)" stroke-dasharray="3 3" />`;
+      mapSvg += `<text x="${padL + 6}" y="${padT + 15}" fill="var(--muted)" font-size="11">Control / Attrition</text>`;
+      mapSvg += `<text x="${padL + w - 6}" y="${padT + 30}" text-anchor="end" fill="var(--muted)" font-size="11">Engine / Aristocrats</text>`;
+      mapSvg += `<text x="${padL + 6}" y="${padT + h - 7}" fill="var(--muted)" font-size="11">Battlecruiser / Lento</text>`;
+      mapSvg += `<text x="${padL + w - 6}" y="${padT + h - 7}" text-anchor="end" fill="var(--muted)" font-size="11">Tempo Aéreo / Combate</text>`;
+      mapSvg += `<text x="${padL + w / 2}" y="268" text-anchor="middle" fill="var(--fg)" font-size="11">Ritmo / Presión Temprana →</text>`;
+      mapSvg += `<text x="13" y="${padT + h / 2}" text-anchor="middle" transform="rotate(-90 13 ${padT + h / 2})" fill="var(--fg)" font-size="11">Motor / Combo →</text>`;
+      const pts = spreadLabels(DECKS.map((d, i) => ({ i, d, cx: px(d.x_tempo), cy: py(d.y_axis), ly: py(d.y_axis) + (i % 2 === 0 ? -9 : 15) })), 15, padT + 14, padT + h - 6);
+      pts.forEach(p => {
+        const col = COLORS[p.i % COLORS.length], isA = p.i === activeIdx;
+        const anc = p.d.x_tempo > 68 ? 'end' : 'start';
+        mapSvg += `<g style="cursor:pointer" onclick="selectDeck(${p.i})">${isA ? `<circle cx="${p.cx}" cy="${p.cy}" r="13" fill="${col}" fill-opacity="0.22"/>` : ''}<circle cx="${p.cx}" cy="${p.cy}" r="${isA ? 7.5 : 5.5}" fill="${col}" stroke="var(--surface)" stroke-width="2"/><text x="${p.cx + (anc === 'end' ? -10 : 10)}" y="${p.ly}" text-anchor="${anc}" fill="var(--fg)" font-size="11.5" font-weight="${isA ? 700 : 500}">${escHtml(p.d.label)}</text></g>`;
+      });
+
+      // 2. 6D Radar SVG
+      const axes = [{ k: 'mana', l: 'Maná' }, { k: 'tempo', l: 'Tempo' }, { k: 'synergy', l: 'Sinergia' }, { k: 'quality', l: 'Calidad' }, { k: 'coverage', l: 'Cobertura' }, { k: 'sustain', l: 'Sustain' }];
+      const rcx = 140, rcy = 122, rR = 82;
+      const rpt = (idx, val) => { const a = -Math.PI / 2 + (idx * 2 * Math.PI) / 6; const rr = (num(val) / 100) * rR; return [rcx + Math.cos(a) * rr, rcy + Math.sin(a) * rr]; };
+      let radSvg = '';
+      [25, 50, 75, 100].forEach(lv => {
+        radSvg += `<polygon points="${axes.map((_, i) => rpt(i, lv).join(',')).join(' ')}" fill="none" stroke="var(--border)" stroke-opacity="0.6" />`;
+      });
+      axes.forEach((ax, i) => {
+        const [x2, y2] = rpt(i, 100), [lx, ly] = rpt(i, 122);
+        radSvg += `<line x1="${rcx}" y1="${rcy}" x2="${x2}" y2="${y2}" stroke="var(--border)" stroke-opacity="0.5" />`;
+        radSvg += `<text x="${lx}" y="${ly + 4}" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="600">${ax.l}</text>`;
+      });
+      const drawPoly = (d, col, dash) => {
+        const pStr = axes.map((ax, i) => rpt(i, d.radar?.[ax.k]).join(',')).join(' ');
+        return `<polygon points="${pStr}" fill="${col}" fill-opacity="${dash ? '0.14' : '0.24'}" stroke="${col}" stroke-width="2" ${dash ? 'stroke-dasharray="4 3"' : ''}/>`;
+      };
+      if (cmp) radSvg += drawPoly(cmp, COLORS[compareIdx % COLORS.length], true);
+      radSvg += drawPoly(cur, COLORS[activeIdx % COLORS.length], false);
+
+      // 3. Mana Curve SVG
+      const buckets = ['0','1','2','3','4','5','6','7+'];
+      const valsA = buckets.map(k => num(cur.curve?.[k]));
+      const valsB = cmp ? buckets.map(k => num(cmp.curve?.[k])) : null;
+      const maxC = Math.max(1, ...valsA, ...(valsB || [0]));
+      let curvSvg = '';
+      const cw = 320, ch = 110, step = (cw - 24) / buckets.length;
+      buckets.forEach((b, i) => {
+        const x = 14 + i * step, bw = cmp ? step * 0.36 : step * 0.56;
+        const h1 = (valsA[i] / maxC) * 74;
+        curvSvg += `<rect x="${x}" y="${86 - h1}" width="${bw}" height="${h1}" rx="3" fill="${COLORS[activeIdx % COLORS.length]}" />`;
+        curvSvg += `<text x="${x + bw / 2}" y="${82 - h1}" text-anchor="middle" fill="var(--fg)" font-size="10" font-weight="600">${valsA[i]}</text>`;
+        if (valsB) {
+          const h2 = (valsB[i] / maxC) * 74;
+          curvSvg += `<rect x="${x + bw + 2}" y="${86 - h2}" width="${bw}" height="${h2}" rx="3" fill="${COLORS[compareIdx % COLORS.length]}" opacity="0.65" />`;
+        }
+        curvSvg += `<text x="${x + (cmp ? bw + 1 : bw / 2)}" y="102" text-anchor="middle" fill="var(--muted)" font-size="11">${b}</text>`;
+      });
+
+      const v = cur.v4 || {};
+      el.innerHTML = `
+        <div class="grid-2">
+          <div class="card col-7">
+            <div class="card-hd"><div class="card-title">Mapa de Posicionamiento 4v4 (2 Ejes)</div><div class="card-sub">Clic en un punto para cambiar el mazo activo</div></div>
+            <svg viewBox="0 0 420 275" style="width:100%;height:auto;max-height:290px;" role="img" aria-label="Mapa 4v4">${mapSvg}</svg>
+          </div>
+          <div class="card col-5">
+            <div class="card-hd"><div class="card-title">Radar 6 Dimensiones</div><div class="card-sub">${escHtml(cur.label)}${cmp ? ` vs ${escHtml(cmp.label)} (punteado)` : ''}</div></div>
+            <svg viewBox="0 0 280 245" style="width:100%;height:auto;max-height:255px;" role="img" aria-label="Radar 6D">${radSvg}</svg>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card col-6">
+            <div class="card-hd"><div class="card-title">Curva de Maná (Hechizos por MV)</div><div class="card-sub">Avg MV: ${fmt(cur.avg_mv, 2)} · Keepable: ${fmt(cur.mc?.keep, 1)}% · Cmd On-Curve: ${fmt(cur.mc?.cmd, 1)}%</div></div>
+            <svg viewBox="0 0 340 112" style="width:100%;height:auto;max-height:135px;" role="img" aria-label="Curva de mana">${curvSvg}</svg>
+          </div>
+          <div class="card col-6">
+            <div class="card-hd"><div class="card-title">Grafo de Sinergia, Karsten y Vulnerabilidades 4v4</div><div class="card-sub">Diagnóstico matemático de consistencia y fragilidad</div></div>
+            <div class="kpi-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;">
+              <div class="seat-box"><div class="card-sub">Karsten Δ</div><div style="font-weight:800;">${escHtml(v.karsten_delta ?? '-')}</div></div>
+              <div class="seat-box"><div class="card-sub">PPR Conectado</div><div style="font-weight:800;">${v.ppr_connected_ratio != null ? fmt(v.ppr_connected_ratio * 100, 1) + '%' : '-'}</div></div>
+              <div class="seat-box"><div class="card-sub">Louvain Q / CES</div><div style="font-weight:800;">${fmt(v.louvain_modularity_q, 2)} / ${fmt(v.trigger_fuel_ces, 1)}</div></div>
+              <div class="seat-box"><div class="card-sub">Dep. Comandante</div><div style="font-weight:800;">${fmt(v.vulnerability?.cmd_dep_pct, 1)}%</div></div>
+              <div class="seat-box"><div class="card-sub">Dep. Cementerio</div><div style="font-weight:800;">${fmt(v.vulnerability?.grave_dep_pct, 1)}%</div></div>
+              <div class="seat-box"><div class="card-sub">Fly/Reach · GH · A/E</div><div style="font-weight:800;">${escHtml(cur.safeguards?.flying ?? '-')} · ${escHtml(cur.safeguards?.grave_hate ?? '-')} · ${escHtml(cur.safeguards?.art_ench ?? '-')}</div></div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    // Tab 3: Interactive 100-Card Explorer with semantic sortable table + Scryfall hovercard
+    function renderCardsExplorer() {
+      const el = document.getElementById('body-cards');
+      const cards = getDeckCards(activeIdx);
+      if (!cards.length) {
+        el.innerHTML = `<div class="card"><div class="card-title">Explorador de Cartas (100)</div><p class="card-sub">Pasá <code>-DeckFiles</code> a <code>render_dashboard.ps1</code> (o usá <code>run_full_build.ps1</code>) para hidratar las 100 cartas con preview Scryfall, filtros por rol y ordenamiento por Ablation/USD/MV.</p></div>`;
+        return;
+      }
+      const cur = DECKS[activeIdx];
+      const topMvpSet = new Set(asArr(cur.v4?.top_mvp).filter(x => x && x.name).map(x => String(x.name).toLowerCase()));
+      const weakSet = new Set(asArr(cur.v4?.bottom_weak).filter(x => x && x.name).map(x => String(x.name).toLowerCase()));
+      const filters = [
+        { id: 'all', l: `Todas (${cards.reduce((s, c) => s + c.q, 0)})` },
+        { id: 'mvp', l: 'Top MVPs' },
+        { id: 'weak', l: 'Watchlist' },
+        { id: 'ramp', l: 'Ramp' },
+        { id: 'draw', l: 'Draw' },
+        { id: 'protection', l: 'Protección' },
+        { id: 'interaction', l: 'Interacción' },
+        { id: 'wipe', l: 'Wipes' },
+        { id: 'flying', l: 'Flying/Reach' },
+        { id: 'land', l: 'Tierras' },
+      ];
+      const qLow = cardSearch.trim().toLowerCase();
+      const filtered = cards.filter(c => {
+        if (qLow && !c.n.toLowerCase().includes(qLow) && !(c.tl || '').toLowerCase().includes(qLow) && !(c.r || []).some(r => r.includes(qLow))) return false;
+        if (cardFilter === 'all') return true;
+        if (cardFilter === 'mvp') return topMvpSet.has(c.n.toLowerCase());
+        if (cardFilter === 'weak') return weakSet.has(c.n.toLowerCase());
+        if (cardFilter === 'land') return c.t === 'Land' || c.mdfc;
+        return (c.r || []).includes(cardFilter);
+      });
+
+      const totUsd = filtered.reduce((s, c) => s + c.q * c.u, 0);
+      const totQty = filtered.reduce((s, c) => s + c.q, 0);
+      const filterPills = filters.map(f => `<button type="button" class="pill" data-cf="${f.id}" aria-pressed="${String(cardFilter === f.id)}">${escHtml(f.l)}</button>`).join('');
+
+      const rowsHtml = filtered.map((c, idx) => {
+        const nl = c.n.toLowerCase();
+        const tags = [];
+        if (c.cmd) tags.push('<span class="badge b-acc">CMD</span>');
+        if (c.mdfc) tags.push('<span class="badge b-mut" title="Modal Double-Faced Card jugable como tierra en el dorso">MDFC Land</span>');
+        if (topMvpSet.has(nl)) tags.push('<span class="badge b-ok">MVP</span>');
+        if (weakSet.has(nl)) tags.push('<span class="badge b-warn">Watch</span>');
+        if (c.sp) tags.push('<span class="badge b-acc">Spoiler</span>');
+        const rolesStr = (c.r || []).filter(r => r !== 'land').slice(0, 3).map(r => `<span class="badge b-mut">${escHtml(r)}</span>`).join(' ');
+        const abCls = c.ab > 0.5 ? 'var(--ok)' : (c.ab < -0.1 ? 'var(--err)' : 'var(--muted)');
+        return `<tr data-cidx="${idx}">
+          <td class="num" data-value="${c.q}">${c.q}</td>
+          <td data-value="${escHtml(c.n)}"><a href="${escHtml(c.url)}" target="_blank" rel="noopener" class="card-link" data-hc="${idx}">${escHtml(c.n)}</a> ${tags.join(' ')}</td>
+          <td data-value="${escHtml(c.t)}">${escHtml(c.t)}</td>
+          <td class="num" data-value="${c.mv}">${c.mv}</td>
+          <td class="num" data-value="${c.u}">$${fmt(c.u, 2)}</td>
+          <td class="num" data-value="${c.ab}" style="font-weight:700;color:${abCls}">${c.ab > 0 ? '+' : ''}${fmt(c.ab, 2)}</td>
+          <td class="num" data-value="${c.s}">${fmt(c.s, 2)}</td>
+          <td>${rolesStr || '<span class="card-sub">-</span>'}</td>
+        </tr>`;
+      }).join('');
+
+      el.innerHTML = `<div class="card">
+        <div class="card-hd">
+          <div><div class="card-title">Explorador de Cartas — ${escHtml(cur.label)}</div><div class="card-sub">Pasá el mouse o enfocá cualquier carta para ver su arte Scryfall · Clic en los encabezados para ordenar</div></div>
+          <span class="badge b-acc">${totQty} cartas · $${fmt(totUsd, 2)}</span>
+        </div>
+        <div class="filter-bar">
+          <input type="search" id="card-search-inp" class="inp" value="${escHtml(cardSearch)}" placeholder="Buscar carta, tipo o rol..." aria-label="Buscar carta" />
+          <div class="pill-row" id="card-filter-pills">${filterPills}</div>
+        </div>
+        <div class="tbl-region" role="region" aria-labelledby="cards-cap" tabindex="0">
+          <table id="cards-table">
+            <caption id="cards-cap">Mostrando ${filtered.length} entradas (${totQty} cartas) · Total $${fmt(totUsd, 2)}</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="num" data-type="number"><button type="button" aria-description="Sortable" data-sort-col="0">Qty<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" data-type="text"><button type="button" aria-description="Sortable" data-sort-col="1">Carta (Scryfall)<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" data-type="text"><button type="button" aria-description="Sortable" data-sort-col="2">Tipo<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" class="num" data-type="number"><button type="button" aria-description="Sortable" data-sort-col="3">MV<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" class="num" data-type="number"><button type="button" aria-description="Sortable" data-sort-col="4">USD<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" class="num" data-type="number"><button type="button" aria-description="Sortable" data-sort-col="5">Ablation<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col" class="num" data-type="number"><button type="button" aria-description="Sortable" data-sort-col="6">Salt<span class="sort-ic" aria-hidden="true"></span></button></th>
+                <th scope="col">Roles</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+        <div id="cards-sort-status" class="sr-only" role="status"></div>
+      </div>`;
+
+      // Wire search & role filter (update tbody in-place on typing to preserve focus, cursor & active sort!)
+      const inp = document.getElementById('card-search-inp');
+      const rebuildTbodyOnly = () => {
+        const q2 = cardSearch.trim().toLowerCase();
+        const flt2 = cards.filter(c => {
+          if (q2 && !(c.n.toLowerCase().includes(q2) || (c.tl || '').toLowerCase().includes(q2) || (c.r || []).some(r => r.includes(q2)))) return false;
+          if (cardFilter === 'all') return true;
+          if (cardFilter === 'mvp') return topMvpSet.has(c.n.toLowerCase());
+          if (cardFilter === 'weak') return weakSet.has(c.n.toLowerCase());
+          if (cardFilter === 'land') return c.t === 'Land' || c.mdfc;
+          return (c.r || []).includes(cardFilter);
+        });
+        const tUsd2 = flt2.reduce((s, c) => s + c.q * c.u, 0);
+        const tQty2 = flt2.reduce((s, c) => s + c.q, 0);
+        const capEl = document.getElementById('cards-cap');
+        if (capEl) capEl.textContent = `Mostrando ${flt2.length} entradas (${tQty2} cartas) · Total $${fmt(tUsd2, 2)}`;
+        tbody.innerHTML = flt2.map((c, idx) => {
+          const nl = c.n.toLowerCase();
+          const tags = [];
+          if (c.cmd) tags.push('<span class="badge b-acc">CMD</span>');
+          if (c.mdfc) tags.push('<span class="badge b-mut">MDFC Land</span>');
+          if (topMvpSet.has(nl)) tags.push('<span class="badge b-ok">MVP</span>');
+          if (weakSet.has(nl)) tags.push('<span class="badge b-warn">Watch</span>');
+          if (c.sp) tags.push('<span class="badge b-acc">Spoiler</span>');
+          const rolesStr = (c.r || []).filter(r => r !== 'land').slice(0, 3).map(r => `<span class="badge b-mut">${escHtml(r)}</span>`).join(' ');
+          const abCls = c.ab > 0.5 ? 'var(--ok)' : (c.ab < -0.1 ? 'var(--err)' : 'var(--muted)');
+          return `<tr data-cidx="${idx}">
+            <td class="num" data-value="${c.q}">${c.q}</td>
+            <td data-value="${escHtml(c.n)}"><a href="${escHtml(c.url)}" target="_blank" rel="noopener" class="card-link" data-hc="${idx}">${escHtml(c.n)}</a> ${tags.join(' ')}</td>
+            <td data-value="${escHtml(c.t)}">${escHtml(c.t)}</td>
+            <td class="num" data-value="${c.mv}">${c.mv}</td>
+            <td class="num" data-value="${c.u}">$${fmt(c.u, 2)}</td>
+            <td class="num" data-value="${c.ab}" style="font-weight:700;color:${abCls}">${c.ab > 0 ? '+' : ''}${fmt(c.ab, 2)}</td>
+            <td class="num" data-value="${c.s}">${fmt(c.s, 2)}</td>
+            <td>${rolesStr || '<span class="card-sub">-</span>'}</td>
+          </tr>`;
+        }).join('');
+        tbody.querySelectorAll('a[data-hc]').forEach(a => {
+          const c = flt2[Number(a.dataset.hc)];
+          a.addEventListener('mouseenter', () => showHovercard(c, a));
+          a.addEventListener('mouseleave', hideHovercard);
+          a.addEventListener('focus', () => showHovercard(c, a));
+          a.addEventListener('blur', hideHovercard);
+        });
+      };
+      inp.addEventListener('input', (e) => { cardSearch = e.target.value; rebuildTbodyOnly(); });
+      document.getElementById('card-filter-pills').addEventListener('click', (e) => {
+        const b = e.target.closest('button[data-cf]');
+        if (b) { cardFilter = b.dataset.cf; renderCardsExplorer(); }
+      });
+
+      // Wire semantic sortable table (moves existing <tr> DOM nodes via moveBefore / appendChild!)
+      const tbl = document.getElementById('cards-table');
+      const tbody = tbl.tBodies[0];
+      const statusEl = document.getElementById('cards-sort-status');
+      tbl.tHead.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-sort-col]');
+        if (!btn) return;
+        const th = btn.closest('th');
+        const colIdx = Number(btn.dataset.sortCol);
+        const type = th.dataset.type || 'text';
+        const dir = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
+        for (const h of tbl.tHead.rows[0].cells) h.removeAttribute('aria-sort');
+        th.setAttribute('aria-sort', dir);
+        const factor = dir === 'ascending' ? 1 : -1;
+        const rows = [...tbody.rows];
+        const keyed = rows.map(r => ({ r, v: r.cells[colIdx].dataset.value ?? r.cells[colIdx].textContent.trim() }));
+        keyed.sort((a, b) => factor * (type === 'number' ? (Number(a.v) - Number(b.v)) : COLLATOR.compare(a.v, b.v)));
+        for (const item of keyed) {
+          if (typeof tbody.moveBefore === 'function') tbody.moveBefore(item.r, null);
+          else tbody.appendChild(item.r);
+        }
+        statusEl.textContent = `Ordenado por ${btn.textContent.trim()}, ${dir}, ${keyed.length} filas`;
+      });
+
+      // Wire Scryfall Hovercard on hover & focus (never steals focus!)
+      tbody.querySelectorAll('a[data-hc]').forEach(a => {
+        const c = filtered[Number(a.dataset.hc)];
+        a.addEventListener('mouseenter', () => showHovercard(c, a));
+        a.addEventListener('mouseleave', hideHovercard);
+        a.addEventListener('focus', () => showHovercard(c, a));
+        a.addEventListener('blur', hideHovercard);
+      });
+    }
+
+    // Tab 4: Visual Diff (Active vs Compare decklist + Empirical Swaps with Dirichlet stability bars)
+    function renderDiff() {
+      const el = document.getElementById('body-diff');
+      let html = '';
+
+      const pairedAll = asArr(BUDGET_DIFF?.paired_swaps);
+      const isBudgetCompare = (compareIdx >= 0 && compareIdx !== activeIdx && (Boolean(DECKS[activeIdx]?.is_budget) || Boolean(DECKS[compareIdx]?.is_budget) || /budget/i.test(String(DECKS[activeIdx]?.label || '')) || /budget/i.test(String(DECKS[compareIdx]?.label || '')))) || (DECKS.length === 1);
+      const paired = isBudgetCompare ? pairedAll : [];
+      if (paired.length) {
+        const mkRow = s => {
+          const dU = num(s.delta_usd, 0);
+          const uCls = dU < 0 ? 'b-ok' : (dU > 0 ? 'b-warn' : 'b-mut');
+          return `<tr>
+            <td><span class="badge ${s.match_type==='ROLE_SWAP'?'b-acc':'b-warn'}">${escHtml(s.role || '-')}</span></td>
+            <td><a href="${escHtml(resolveCardObj(s.out).url)}" target="_blank" rel="noopener" class="card-link" data-card-name="${escHtml(s.out)}">${escHtml(s.out)}</a> <span class="card-sub">($${fmt(s.out_usd,2)})</span></td>
+            <td><a href="${escHtml(resolveCardObj(s.in).url)}" target="_blank" rel="noopener" class="card-link" data-card-name="${escHtml(s.in)}">${escHtml(s.in)}</a> <span class="card-sub">($${fmt(s.in_usd,2)})</span></td>
+            <td class="num"><span class="badge ${uCls}">${dU>=0?'+':''}$${fmt(dU,2)}</span></td>
+            <td class="num">${num(s.delta_mv)>=0?'+':''}${fmt(s.delta_mv,0)}</td>
+            <td class="card-sub" style="min-width:220px;">${escHtml(s.justification || '')}</td>
+          </tr>`;
+        };
+        const rSw = paired.filter(s => s.match_type === 'ROLE_SWAP');
+        const sSw = paired.filter(s => s.match_type !== 'ROLE_SWAP');
+        const netSave = num(BUDGET_DIFF.end_total) - num(BUDGET_DIFF.start_total);
+        // v9.5 Progressive Upgrade Shopping Path with Cumulative Spend inside Dashboard!
+        const upgList = paired.filter(s => num(s.delta_usd, 0) < -1.0).map(s => {
+          const cost = Math.max(1.0, Math.abs(num(s.delta_usd, 1)));
+          const mA = String(s.justification || '').match(/ablation OUT ([+-]?\d+(?:\.\d+)?)/);
+          const ablV = mA ? parseFloat(mA[1]) : 0.0;
+          const valD = Math.max(0.0, num(s.out_val, 50) - num(s.in_val, 50));
+          const imp = (ablV * 3.0) + (valD * 0.4);
+          return { ...s, cost, ablStr: mA ? `Ablation ${mA[1]}` : `ΔValor +${fmt(valD,1)}`, ratio: imp / cost, imp };
+        }).sort((a, b) => (b.ratio - a.ratio) || (b.imp - a.imp) || (a.cost - b.cost));
+        let cumUpg = 0;
+        const upgRows = upgList.map((s, idx) => {
+          cumUpg += s.cost;
+          return `<tr>
+            <td class="num"><strong>#${idx + 1}</strong></td>
+            <td><a href="${escHtml(resolveCardObj(s.out).url)}" target="_blank" rel="noopener" class="card-link" data-card-name="${escHtml(s.out)}">${escHtml(s.out)}</a></td>
+            <td class="card-sub">${escHtml(s.in)}</td>
+            <td class="num"><span class="badge b-acc">+$${fmt(s.cost,2)}</span></td>
+            <td class="num"><strong>+$${fmt(cumUpg,2)}</strong></td>
+            <td class="card-sub">${escHtml(s.ablStr)}</td>
+            <td><span class="badge b-mut">${escHtml(s.role || '-')}</span></td>
+          </tr>`;
+        }).join('');
+        html += `<div class="card">
+          <div class="card-hd">
+            <div><div class="card-title">Comparador Justificado Unlimited ($${fmt(BUDGET_DIFF.start_total,2)}) → Budget ($${fmt(BUDGET_DIFF.end_total,2)})</div><div class="card-sub">Emparejamiento óptimo bipartito por rol + razón de cada recorte · Pasá el mouse sobre cualquier carta para ver su arte Scryfall</div></div>
+            ${deltaBadge(netSave, ' USD', true, 2)}
+          </div>
+          ${rSw.length ? `<div class="badge b-acc" style="margin-bottom:8px;">CAMBIOS 1-A-1 POR ROL (${rSw.length})</div>
+          <div class="tbl-region" style="margin-bottom:14px;"><table><thead><tr><th>Rol</th><th>Sale (OUT)</th><th>Entra (IN)</th><th class="num">ΔUSD</th><th class="num">ΔMV</th><th>Justificación</th></tr></thead><tbody>${rSw.map(mkRow).join('')}</tbody></table></div>` : ''}
+          ${sSw.length ? `<div class="badge b-warn" style="margin-bottom:8px;">REBALANCEO ESTRUCTURAL CROSS-ROLE (${sSw.length})</div>
+          <div class="tbl-region" style="margin-bottom:14px;"><table><thead><tr><th>Transición</th><th>Sale (OUT)</th><th>Entra (IN)</th><th class="num">ΔUSD</th><th class="num">ΔMV</th><th>Justificación</th></tr></thead><tbody>${sSw.map(mkRow).join('')}</tbody></table></div>` : ''}
+          ${upgRows ? `<div class="badge b-ok" style="margin-bottom:8px;">RUTA DE MEJORA PROGRESIVA (BUDGET → UNLIMITED · IMPACTO / DÓLAR)</div>
+          <div class="tbl-region"><table><thead><tr><th class="num">#</th><th>Comprar luego (Unlimited)</th><th>Reemplaza en Budget</th><th class="num">Coste</th><th class="num">Acumulado</th><th>Impacto</th><th>Rol</th></tr></thead><tbody>${upgRows}</tbody></table></div>` : ''}
+        </div>`;
+      } else if (compareIdx >= 0 && compareIdx !== activeIdx && DECKS[compareIdx]) {
+        const diff = computeDeckDiff(activeIdx, compareIdx);
+        const cur = DECKS[activeIdx], cmp = DECKS[compareIdx];
+        if (diff) {
+          const outRows = diff.outs.map((x, i) => `<tr><td class="num">${x.qty}</td><td><a href="${escHtml(x.card.url)}" target="_blank" rel="noopener" class="card-link" data-dout="${i}">${escHtml(x.card.n)}</a></td><td class="num">${x.card.mv}</td><td class="num">$${fmt(x.card.u, 2)}</td></tr>`).join('');
+          const inRows = diff.ins.map((x, i) => `<tr><td class="num">${x.qty}</td><td><a href="${escHtml(x.card.url)}" target="_blank" rel="noopener" class="card-link" data-din="${i}">${escHtml(x.card.n)}</a></td><td class="num">${x.card.mv}</td><td class="num">$${fmt(x.card.u, 2)}</td></tr>`).join('');
+          const netUsd = diff.usdIn - diff.usdOut;
+          html += `<div class="card">
+            <div class="card-hd">
+              <div><div class="card-title">Diff Visual de Listas: ${escHtml(cur.label)} → ${escHtml(cmp.label)}</div><div class="card-sub">Salen ${diff.outs.reduce((s,x)=>s+x.qty,0)} cartas ($${fmt(diff.usdOut,2)}) · Entran ${diff.ins.reduce((s,x)=>s+x.qty,0)} cartas ($${fmt(diff.usdIn,2)})</div></div>
+              ${deltaBadge(netUsd, ' USD', true, 2)}
+            </div>
+            <div class="grid-2">
+              <div class="col-6">
+                <div class="badge b-err" style="margin-bottom:8px;">SALEN (OUT · $${fmt(diff.usdOut, 2)})</div>
+                <div class="tbl-region"><table style="min-inline-size:320px;"><thead><tr><th class="num">Qty</th><th>Carta</th><th class="num">MV</th><th class="num">USD</th></tr></thead><tbody id="diff-out-body">${outRows || '<tr><td colspan="4" class="card-sub">Sin cambios</td></tr>'}</tbody></table></div>
+              </div>
+              <div class="col-6">
+                <div class="badge b-ok" style="margin-bottom:8px;">ENTRAN (IN · $${fmt(diff.usdIn, 2)})</div>
+                <div class="tbl-region"><table style="min-inline-size:320px;"><thead><tr><th class="num">Qty</th><th>Carta</th><th class="num">MV</th><th class="num">USD</th></tr></thead><tbody id="diff-in-body">${inRows || '<tr><td colspan="4" class="card-sub">Sin cambios</td></tr>'}</tbody></table></div>
+              </div>
+            </div>
+          </div>`;
+        }
+      }
+
+      const verSwaps = asArr(VERIFIED_SWAPS?.verified_swaps);
+      if (verSwaps.length) {
+        const rows = verSwaps.map(s => {
+          const isUp = s.verdict === 'CONFIRMED_UPGRADE';
+          const isBad = s.verdict === 'REGRESSION' || s.verdict === 'ILLEGAL_2C_COMBO';
+          const bCls = isUp ? 'b-ok' : (isBad ? 'b-err' : 'b-mut');
+          const st = num(s.weight_stability_pct, 0);
+          return `<tr>
+            <td><span class="badge ${bCls}">${escHtml(s.verdict)}</span></td>
+            <td><a href="${escHtml(resolveCardObj(s.out).url)}" target="_blank" rel="noopener" class="card-link" data-card-name="${escHtml(s.out)}">${escHtml(s.out)}</a></td>
+            <td style="font-weight:700;"><a href="${escHtml(resolveCardObj(s.in).url)}" target="_blank" rel="noopener" class="card-link" data-card-name="${escHtml(s.in)}">${escHtml(s.in)}</a></td>
+            <td class="num">${escHtml(s.emp_score)}</td>
+            <td class="num">${escHtml(s.q_by ?? s.q_value ?? '-')}</td>
+            <td style="min-width:120px;">
+              <div style="display:flex;align-items:center;gap:6px;">
+                <div class="bar-track" style="flex:1"><div class="bar-fill" style="width:${Math.min(100,st)}%;background:${st>=85?'var(--ok)':'var(--warn)'}"></div></div>
+                <span style="font-size:11.5px;font-weight:700;">${st}%${s.pareto_dominant ? ' ★' : ''}</span>
+              </div>
+            </td>
+            <td class="num">${escHtml(s.d_win_t7)}%</td>
+          </tr>`;
+        }).join('');
+        html += `<div class="card">
+          <div class="card-hd"><div class="card-title">Auditoría Empírica de Swaps (CRN + BY-FDR + Estabilidad Dirichlet ±20%)</div><div class="card-sub">Solo se promueven cambios estadísticamente robustos (★ = Pareto dominante)</div></div>
+          <div class="tbl-region"><table><thead><tr><th>Veredicto</th><th>Sale (OUT)</th><th>Entra (IN)</th><th class="num">Emp</th><th class="num">q (BY)</th><th>Estab. Pesos</th><th class="num">ΔWinT7</th></tr></thead><tbody>${rows}</tbody></table></div>
+        </div>`;
+      } else if (!html) {
+        html = `<div class="card"><div class="card-title">Diff Visual</div><p class="card-sub">Sin swaps empíricos ni segundo mazo seleccionado para comparar.</p></div>`;
+      }
+
+      el.innerHTML = html;
+      wireHoverLinks(el);
+
+      // Hovercards for Visual Diff links (fallback table when BUDGET_DIFF not used)
+      if (!paired.length && compareIdx >= 0 && compareIdx !== activeIdx && DECKS[compareIdx]) {
+        const diff = computeDeckDiff(activeIdx, compareIdx);
+        if (diff) {
+          el.querySelectorAll('a[data-dout]').forEach(a => {
+            const c = diff.outs[Number(a.dataset.dout)].card;
+            a.addEventListener('mouseenter', () => showHovercard(c, a));
+            a.addEventListener('mouseleave', hideHovercard);
+            a.addEventListener('focus', () => showHovercard(c, a));
+            a.addEventListener('blur', hideHovercard);
+          });
+          el.querySelectorAll('a[data-din]').forEach(a => {
+            const c = diff.ins[Number(a.dataset.din)].card;
+            a.addEventListener('mouseenter', () => showHovercard(c, a));
+            a.addEventListener('mouseleave', hideHovercard);
+            a.addEventListener('focus', () => showHovercard(c, a));
+            a.addEventListener('blur', hideHovercard);
+          });
+        }
+      }
+    }
+
+    // Tab 5: Budget Pareto Frontier
+    function renderBudget() {
+      const el = document.getElementById('body-budget');
+      const withB = DECKS.map((d, i) => ({ d, i })).filter(x => x.d.budget && x.d.budget.total_usd > 0);
+      if (!withB.length) { el.innerHTML = `<div class="card"><div class="card-title">Presupuesto</div><p class="card-sub">Sin datos de precio en los mazos cargados.</p></div>`; return; }
+
+      const padL = 48, padR = 20, padT = 20, padB = 34;
+      const w = 420 - padL - padR, h = 265 - padT - padB;
+      const maxUsd = Math.max(520, ...withB.map(x => x.d.budget.total_usd * 1.1));
+      const minSc = Math.max(0, Math.min(...withB.map(x => x.d.score100)) - 10);
+      const maxSc = Math.min(100, Math.max(...withB.map(x => x.d.score100)) + 5);
+      const px = u => padL + (u / maxUsd) * w;
+      const py = s => padT + ((maxSc - s) / Math.max(1, maxSc - minSc)) * h;
+
+      let svg = `<rect x="${padL}" y="${padT}" width="${w}" height="${h}" fill="none" stroke="var(--border)" />`;
+      if (maxUsd >= 500) {
+        svg += `<line x1="${px(500)}" y1="${padT}" x2="${px(500)}" y2="${padT + h}" stroke="var(--warn)" stroke-dasharray="4 3" />`;
+        svg += `<text x="${px(500) - 4}" y="${padT + 12}" text-anchor="end" fill="var(--warn)" font-size="10.5" font-weight="700">Tope $500</text>`;
+      }
+      const pts = spreadLabels(withB.map(x => ({ ...x, cx: px(x.d.budget.total_usd), cy: py(x.d.score100), ly: py(x.d.score100) - 10 })), 15, padT + 14, padT + h - 6);
+      // Pareto-efficient frontier (no other deck is both cheaper/equal AND strictly higher score)
+      const paretoIdx = new Set(pts.filter(p => !pts.some(o => o.i !== p.i && o.d.budget.total_usd <= p.d.budget.total_usd && o.d.score100 > p.d.score100)).map(p => p.i));
+      const pLinePts = pts.filter(p => paretoIdx.has(p.i)).sort((a, b) => a.d.budget.total_usd - b.d.budget.total_usd);
+      if (pLinePts.length >= 2) {
+        svg += `<polyline fill="none" stroke="var(--ok)" stroke-width="1.8" stroke-dasharray="4 2" points="${pLinePts.map(p => `${p.cx},${p.cy}`).join(' ')}" />`;
+      }
+      pts.forEach(p => {
+        const col = COLORS[p.i % COLORS.length], isA = p.i === activeIdx, isP = paretoIdx.has(p.i);
+        const anc = p.cx > padL + w * 0.62 ? 'end' : 'start';
+        svg += `<g style="cursor:pointer" onclick="selectDeck(${p.i})"><circle cx="${p.cx}" cy="${p.cy}" r="${isA ? 8 : 6}" fill="${col}" stroke="var(--surface)" stroke-width="2"/><text x="${p.cx + (anc === 'end' ? -10 : 10)}" y="${p.ly}" text-anchor="${anc}" fill="var(--fg)" font-size="11.5" font-weight="${isA ? 700 : 500}">${isP ? '★ ' : ''}${escHtml(p.d.label)} ($${fmt(p.d.budget.total_usd,0)})</text></g>`;
+      });
+      svg += `<text x="${padL + w / 2}" y="258" text-anchor="middle" fill="var(--fg)" font-size="11">Precio total (edición legal más barata, USD) →</text>`;
+      svg += `<text x="14" y="${padT + h / 2}" text-anchor="middle" transform="rotate(-90 14 ${padT + h / 2})" fill="var(--fg)" font-size="11">Score /100 →</text>`;
+
+      const cur = DECKS[activeIdx], b = cur.budget;
+      const cmp = (compareIdx >= 0 && compareIdx !== activeIdx && DECKS[compareIdx]?.budget) ? DECKS[compareIdx] : null;
+      const roles = Object.keys(b?.spend || {});
+      const maxR = Math.max(1, ...roles.map(r => Math.max(num(b.spend[r]), num(cmp?.budget?.spend?.[r]))));
+      const spendRows = roles.map(r => {
+        const v1 = num(b.spend[r]), v2 = cmp ? num(cmp.budget.spend[r]) : null;
+        return `<div class="cmp-row">
+          <div class="cmp-hd"><span>${escHtml(r)}</span><span class="card-sub">$${Math.round(v1)}${v2 != null ? ` vs $${Math.round(v2)}` : ''}</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(v1 / maxR) * 100}%;background:${COLORS[activeIdx % COLORS.length]}"></div></div>
+          ${v2 != null ? `<div class="bar-track"><div class="bar-fill" style="width:${(v2 / maxR) * 100}%;background:${COLORS[compareIdx % COLORS.length]};opacity:.7"></div></div>` : ''}
+        </div>`;
+      }).join('');
+
+      el.innerHTML = `<div class="grid-2">
+        <div class="card col-7">
+          <div class="card-hd"><div class="card-title">Frontera de Pareto (Score vs USD)</div><div class="card-sub">Valor por dólar en impresión paper legal más barata</div></div>
+          <svg viewBox="0 0 420 265" style="width:100%;height:auto;max-height:290px;" role="img" aria-label="Pareto presupuesto">${svg}</svg>
+        </div>
+        <div class="card col-5">
+          <div class="card-hd"><div class="card-title">Distribución de Gasto — ${escHtml(cur.label)}</div><span class="badge b-acc">$${fmt(b?.total_usd, 2)}</span></div>
+          <div class="seat-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px;">
+            <div class="seat-box"><div class="card-sub">Score/$100</div><div style="font-weight:800;">${escHtml(b?.score_per_100usd ?? '-')}</div></div>
+            <div class="seat-box"><div class="card-sub">Top-10 %</div><div style="font-weight:800;">${escHtml(b?.top10_pct ?? '-')}%</div></div>
+            <div class="seat-box"><div class="card-sub">VaR95 7d</div><div style="font-weight:800;">$${fmt(cur.v4?.portfolio_var_95_usd, 2)}</div></div>
+          </div>
+          ${spendRows}
+        </div>
+      </div>`;
+    }
+
+    // Tab 6: Live Interactive London Mulligan Hand Simulator
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+    function expandLibrary(idx) {
+      const cards = getDeckCards(idx);
+      const cmds = [];
+      const lib = [];
+      cards.forEach(c => {
+        if (c.cmd) { cmds.push(c); if (c.q > 1) for (let k = 1; k < c.q; k++) lib.push(c); }
+        else for (let k = 0; k < c.q; k++) lib.push(c);
+      });
+      return { cmd: cmds[0] || null, cmds, lib };
+    }
+    function resetHandSim(mullCount = 0) {
+      const { cmd, lib } = expandLibrary(activeIdx);
+      const sh = shuffle(lib);
+      handState = { cmd, library: sh.slice(7), hand: sh.slice(0, 7), bottomed: new Set(), mulligans: mullCount, draws: 0 };
+    }
+    function renderHandSim() {
+      const el = document.getElementById('body-hand');
+      const cards = getDeckCards(activeIdx);
+      if (!cards.length) {
+        el.innerHTML = `<div class="card"><div class="card-title">Simulador de Mano Inicial (Mulligan Londres)</div><p class="card-sub">Necesitás hidratar la lista de 100 cartas (<code>-DeckFiles</code> o <code>run_full_build.ps1</code>) para repartir manos en vivo.</p></div>`;
+        return;
+      }
+      if (!handState.hand.length) resetHandSim(0);
+      const kept = handState.hand.filter((_, i) => !handState.bottomed.has(i));
+      const lands = kept.filter(c => c.t === 'Land').length;
+      const early = kept.filter(c => c.t !== 'Land' && c.mv <= 3).length;
+      const ramp = kept.filter(c => (c.r || []).includes('ramp')).length;
+      const mustBottom = Math.max(0, handState.mulligans - 1); // 1st mulligan is FREE in Commander!
+      const verdict = (lands >= 2 && lands <= 4 && (early >= 2 || ramp >= 1)) ? '<span class="badge b-ok">MANO KEEPABLE</span>'
+        : (lands < 2 ? '<span class="badge b-err">RIESGO MANA SCREW (&lt;2 tierras)</span>'
+        : (lands >= 5 ? '<span class="badge b-warn">RIESGO MANA FLOOD (5+ tierras)</span>' : '<span class="badge b-warn">LENTA (poca curva T1–T3)</span>'));
+
+      const handHtml = handState.hand.map((c, i) => {
+        const isBot = handState.bottomed.has(i);
+        return `<div class="mcard ${isBot ? 'bottomed' : ''}" data-hidx="${i}" title="Clic para mandar al fondo (Mulligan Londres)">
+          <img src="${escHtml(c.img)}" alt="${escHtml(c.n)}" loading="lazy" onerror="this.style.display='none'" />
+          <div class="mcard-ft">
+            <div style="font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(c.n)}</div>
+            <div style="display:flex;justify-content:space-between;color:var(--muted);">
+              <span>${escHtml(c.t)} · MV ${c.mv}</span>
+              <span>${isBot ? '↓ Fondo' : '$' + fmt(c.u, 0)}</span>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+
+      el.innerHTML = `<div class="card">
+        <div class="card-hd">
+          <div>
+            <div class="card-title">Simulador de Mano Inicial — ${escHtml(DECKS[activeIdx].label)}</div>
+            <div class="card-sub">Comandante en Command Zone: <strong>${escHtml(handState.cmd?.n || DECKS[activeIdx].commander)}</strong> · Mulligans: ${handState.mulligans} ${handState.mulligans === 1 ? '(1ro gratis en Commander!)' : (mustBottom > 0 ? `(clic en ${mustBottom} carta(s) para mandar al fondo)` : '')} · Robos extra: +${handState.draws}</div>
+          </div>
+          <div class="controls">
+            <button type="button" class="btn btn-pri" id="btn-deal">Nueva Mano (7)</button>
+            <button type="button" class="btn" id="btn-mull">Mulligan Londres</button>
+            <button type="button" class="btn" id="btn-draw">Robar Turno (+1)</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;">
+          ${verdict}
+          <span class="badge b-mut">En mano: ${kept.length}</span>
+          <span class="badge b-mut">Tierras: ${lands}</span>
+          <span class="badge b-mut">Jugables MV≤3: ${early}</span>
+          <span class="badge b-mut">Ramp: ${ramp}</span>
+          <span class="badge b-mut">Biblioteca restante: ${handState.library.length}</span>
+        </div>
+        <div class="hand-grid" id="hand-cards-grid">${handHtml}</div>
+      </div>`;
+
+      document.getElementById('btn-deal').onclick = () => { resetHandSim(0); renderHandSim(); };
+      document.getElementById('btn-mull').onclick = () => { resetHandSim(handState.mulligans + 1); renderHandSim(); };
+      document.getElementById('btn-draw').onclick = () => {
+        if (handState.library.length > 0) { handState.hand.push(handState.library.shift()); handState.draws++; renderHandSim(); }
+      };
+      document.getElementById('hand-cards-grid').addEventListener('click', (e) => {
+        const cardEl = e.target.closest('.mcard[data-hidx]');
+        if (!cardEl) return;
+        const idx = Number(cardEl.dataset.hidx);
+        if (handState.bottomed.has(idx)) handState.bottomed.delete(idx);
+        else handState.bottomed.add(idx);
+        renderHandSim();
+      });
+    }
+
+    // Tab 7: Playgroup Real Match Log & Empirical Bayes / Ridge Weights
+    function renderMatches() {
+      const el = document.getElementById('body-matches');
+      const list = Array.isArray(MATCH_LOG) ? MATCH_LOG : [];
+      let histHtml = '';
+      if (!list.length) {
+        histHtml = `<div class="card-title" style="margin-bottom:6px;">Historial Real de tu Mesa (4v4)</div>
+          <p class="card-sub">Todavía no registraste partidas reales. Usá <code>query_pool.ps1 -Action log-match -MatchResult Win|Loss -TurnEnded 8 -Opponents "..." -Reason "..."</code> para activar el aprendizaje Bayesiano continuo adaptado a tu grupo de juego.</p>`;
+      } else {
+        const wins = list.filter(m => String(m.result || '').toLowerCase() === 'win').length;
+        const wr = ((wins / list.length) * 100).toFixed(1);
+        const rows = list.slice().reverse().map(m => `<tr>
+          <td>${escHtml(m.date)}</td>
+          <td><span class="badge ${String(m.result).toLowerCase() === 'win' ? 'b-ok' : 'b-err'}">${escHtml(m.result)}</span></td>
+          <td class="num">T${escHtml(m.turn_ended)}</td>
+          <td>${escHtml(m.opponents)}</td>
+          <td>${escHtml(m.notes)}</td>
+        </tr>`).join('');
+        histHtml = `<div class="card-hd"><div class="card-title">Historial Real de tu Mesa (${list.length} partidas)</div><span class="badge ${Number(wr)>=25?'b-ok':'b-warn'}">Winrate: ${wr}% (${wins}/${list.length} vs 25% mesa)</span></div>
+          <div class="tbl-region"><table><thead><tr><th>Fecha</th><th>Resultado</th><th class="num">Turno</th><th>Rivales</th><th>Notas / Causa</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      }
+
+      let wHtml = `<div class="card-title" style="margin-bottom:6px;">Pesos Calibrados (Ridge 360° + Empirical Bayes)</div>`;
+      if (CALIBRATED_WEIGHTS && CALIBRATED_WEIGHTS.posterior_pillar_weights) {
+        const pw = CALIBRATED_WEIGHTS.posterior_pillar_weights;
+        const bars = Object.keys(pw).map(k => `<div class="cmp-row" style="padding:5px 0;">
+          <div class="cmp-hd"><span style="text-transform:capitalize;font-weight:600;">${escHtml(k)}</span><strong>${fmt(pw[k], 2)}%</strong></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, num(pw[k]) * 3.8)}%;background:var(--accent)"></div></div>
+        </div>`).join('');
+        wHtml += `<div class="card-sub" style="margin-bottom:10px;">Método: <code>${escHtml(CALIBRATED_WEIGHTS.calibration_method)}</code> · Muestras Forge: <strong>${escHtml(CALIBRATED_WEIGHTS.n_forge_samples ?? 0)}</strong> (${escHtml(CALIBRATED_WEIGHTS.total_forge_games ?? 0)} partidas) · R²: <strong>${escHtml(CALIBRATED_WEIGHTS.ridge_r2 ?? '-')}</strong> · Mesa real: <strong>${escHtml(CALIBRATED_WEIGHTS.n_playgroup_games ?? 0)}</strong></div>${bars}`;
+      } else {
+        wHtml += `<p class="card-sub">Usando prior estándar 20/20/20/15/15/10.</p>`;
+      }
+
+      el.innerHTML = `<div class="grid-2"><div class="card col-7">${histHtml}</div><div class="card col-5">${wHtml}</div></div>`;
+    }
+
+    function renderAll() {
+      if (!DECKS.length) return;
+      renderHeader();
+      renderCompare();
+      renderMapAndRadar();
+      renderCardsExplorer();
+      renderDiff();
+      renderBudget();
+      renderHandSim();
+      renderMatches();
+    }
+
+    function init() {
+      updateThemeBtn();
+      if (STALE_WARNING) {
+        const sb = document.getElementById('stale-banner');
+        if (sb) sb.style.display = 'block';
+      }
+      if (window.location.pathname.includes('/decks/')) {
+        const hn = document.getElementById('hub-nav');
+        if (hn) hn.classList.add('visible');
+        let hubIndexCache = null;
+        const swDlg = document.getElementById('deck-switcher');
+        const swQ = document.getElementById('sw-q');
+        const swList = document.getElementById('sw-list');
+        function renderSw(q) {
+          const term = (q || '').trim().toLowerCase();
+          const items = (hubIndexCache || []).filter(d => !term || d.commander.toLowerCase().includes(term) || String(d.ci || '').toLowerCase().includes(term));
+          swList.innerHTML = items.length ? items.slice(0, 60).map(d => `<a class="sw-item" href="../${encodeURIComponent(d.slug)}/index.html"><span><strong>${escHtml(d.commander)}</strong> <span class="card-sub">(${escHtml(d.ci)})</span></span><span class="badge b-acc">${d.score}/100 · $${fmt(d.usd_unl, 0)}</span></a>`).join('') : '<div class="card-sub" style="padding:12px;">Sin coincidencias</div>';
+        }
+        async function openSwitcher() {
+          if (!hubIndexCache) {
+            try { const r = await fetch('../../decks_index.json'); hubIndexCache = r.ok ? await r.json() : []; } catch { hubIndexCache = []; }
+          }
+          renderSw('');
+          swDlg.showModal();
+          swQ.value = '';
+          swQ.focus();
+        }
+        document.getElementById('btn-switcher')?.addEventListener('click', openSwitcher);
+        document.getElementById('sw-close')?.addEventListener('click', () => swDlg.close());
+        swDlg?.addEventListener('click', (e) => { if (e.target === swDlg) swDlg.close(); });
+        swQ?.addEventListener('input', () => renderSw(swQ.value));
+        document.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSwitcher(); }
+        });
+      }
+      document.getElementById('btn-theme').onclick = toggleTheme;
+      document.getElementById('btn-print').onclick = () => { document.getElementById('export-menu')?.hidePopover?.(); window.print(); };
+      document.getElementById('btn-copy-mox').onclick = () => {
+        const txt = buildMoxfieldText(activeIdx);
+        if (!txt) { toast('Sin lista 100 cartas cargada en este archivo'); return; }
+        copyText(txt, `Lista de ${DECKS[activeIdx].label} copiada para Moxfield`);
+      };
+      document.getElementById('btn-copy-mox-full')?.addEventListener('click', () => {
+        document.getElementById('export-menu')?.hidePopover?.();
+        const isBud = !!DECKS[activeIdx]?.is_budget;
+        const txt = (isBud ? DECK_STORY?.moxfield?.budget_full : DECK_STORY?.moxfield?.unlimited_full) || buildMoxfieldText(activeIdx);
+        if (!txt) { toast('Sin lista cargada'); return; }
+        copyText(txt, `Lista con #Tags + Sideboard + Considering copiada (${DECKS[activeIdx].label})`);
+      });
+      document.getElementById('btn-copy-primer')?.addEventListener('click', () => {
+        document.getElementById('export-menu')?.hidePopover?.();
+        const pm = DECK_STORY?.moxfield?.primer_md;
+        if (!pm) { toast('Primer no disponible en esta pasada'); return; }
+        copyText(pm, 'Primer Moxfield (Markdown) copiado al portapapeles');
+      });
+      document.getElementById('btn-copy-print').onclick = () => {
+        document.getElementById('export-menu')?.hidePopover?.();
+        const txt = buildMoxfieldText(activeIdx);
+        if (!txt) { toast('Sin lista 100 cartas cargada'); return; }
+        copyText(txt, `Lista de ${DECKS[activeIdx].label} copiada para MTGPrint (pegala en mtgprint.net)`);
+      };
+      document.getElementById('btn-dl-txt').onclick = () => {
+        const txt = buildMoxfieldText(activeIdx);
+        if (!txt) { toast('Sin lista 100 cartas cargada'); return; }
+        const blob = new Blob([txt], { type: 'text/plain;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        const dlSlug = DECKS[activeIdx].file_slug || (DECKS[activeIdx].label || 'deck').replace(/[^a-zA-Z0-9_\-]/g,'_');
+        a.download = `${dlSlug}.txt`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      };
+      document.getElementById('btn-copy-diff').onclick = () => {
+        if (compareIdx < 0 || compareIdx === activeIdx) { toast('Seleccioná un segundo mazo en "vs:" para copiar el Diff'); return; }
+        const d = computeDeckDiff(activeIdx, compareIdx);
+        if (!d) { toast('Faltan listas hidratadas para generar el Diff'); return; }
+        const lines = [`=== DIFF ${DECKS[activeIdx].label} -> ${DECKS[compareIdx].label} ===`, '--- OUT ---', ...d.outs.map(x => `- ${x.qty} ${x.card.n} ($${fmt(x.card.u,2)})`), '--- IN ---', ...d.ins.map(x => `+ ${x.qty} ${x.card.n} ($${fmt(x.card.u,2)})`)];
+        copyText(lines.join('\n'), 'Diff Out -> In copiado al portapapeles');
+      };
+
+      const pillsEl = document.getElementById('deck-pills');
+      const cmpSel = document.getElementById('compare-select');
+      cmpSel.innerHTML = '<option value="-1">(Ninguno)</option>';
+      DECKS.forEach((d, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pill';
+        btn.innerHTML = `<span class="dot" style="background:${COLORS[i % COLORS.length]}"></span><span>${escHtml(d.label)}</span>`;
+        btn.onclick = () => selectDeck(i);
+        pillsEl.appendChild(btn);
+
+        const opt = document.createElement('option');
+        opt.value = String(i);
+        opt.textContent = String(d.label || '');
+        cmpSel.appendChild(opt);
+      });
+      cmpSel.value = String(compareIdx);
+      cmpSel.onchange = (e) => { compareIdx = parseInt(e.target.value, 10); renderAll(); };
+
+      // Tab clicks, keyboard arrows, and hidden="until-found" beforematch sync
+      const tablist = document.getElementById('main-tablist');
+      TAB_IDS.forEach((k, idx) => {
+        const btn = document.getElementById('tab-' + k);
+        const pnl = document.getElementById('view-' + k);
+        btn.onclick = () => switchTab(k);
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight') { e.preventDefault(); const nk = TAB_IDS[(idx + 1) % TAB_IDS.length]; switchTab(nk); document.getElementById('tab-' + nk).focus(); }
+          else if (e.key === 'ArrowLeft') { e.preventDefault(); const pk = TAB_IDS[(idx - 1 + TAB_IDS.length) % TAB_IDS.length]; switchTab(pk); document.getElementById('tab-' + pk).focus(); }
+          else if (e.key === 'Home') { e.preventDefault(); switchTab(TAB_IDS[0]); document.getElementById('tab-' + TAB_IDS[0]).focus(); }
+          else if (e.key === 'End') { e.preventDefault(); switchTab(TAB_IDS[TAB_IDS.length - 1]); document.getElementById('tab-' + TAB_IDS[TAB_IDS.length - 1]).focus(); }
+        });
+        pnl.addEventListener('beforematch', () => switchTab(k));
+      });
+
+      resetHandSim(0);
+      renderAll();
+      if (window.location.hash && window.location.hash.startsWith('#tab-')) {
+        const hTab = window.location.hash.slice(5);
+        if (TAB_IDS.includes(hTab)) switchTab(hTab);
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

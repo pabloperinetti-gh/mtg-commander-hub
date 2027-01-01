@@ -1,0 +1,133 @@
+1 Mazirek, Kraul Death Priest #Commander
+1 Abrupt Decay #Removal
+1 Accursed Marauder #Synergy
+1 Assassin's Trophy #Removal
+1 Awakening Zone #Ramp
+1 Bayou #Lands
+1 Birds of Paradise #Ramp
+1 Bitterblossom #Synergy
+1 Blood Artist #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Braids, Arisen Nightmare #Draw
+1 Cankerbloom #Removal
+1 Carrion Feeder #Synergy
+1 Chatterfang, Squirrel General #Synergy
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Culling the Weak #Ramp
+1 Dark Ritual #Ramp
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Brew #Recursion
+1 Deadly Dispute #Ramp #Draw
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Diabolic Intent #Tutor
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Duskshell Crawler #Synergy
+1 Elves of Deep Shadow #Ramp
+1 Elvish Mystic #Ramp
+1 Evolution Witness #Recursion
+1 Fabled Passage #Lands #UtilityLand
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Finale of Devastation #Finisher
+4 Forest #Lands
+1 Fumulus, the Infestation #Synergy
+1 Golgari Charm #Wipe
+1 Greater Good #Draw
+1 Haywire Mite #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Hollowmurk Siege #Draw
+1 Icetill Explorer #Synergy
+1 Insidious Fungus #Removal #Ramp
+1 Inspiring Call #Protection #Draw
+1 Iridescent Hornbeetle #Synergy
+1 Kami of Whispered Hopes #Synergy
+1 Kodama of the West Tree #Ramp
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marsh Flats #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Nature's Lore #Ramp
+1 Nature's Rhythm #Tutor
+1 Nested Shambler #Synergy
+1 Nurturing Peatland #Lands #UtilityLand
+1 Overgrown Tomb #Lands
+1 Pawn of Ulamog #Ramp
+1 Phyrexian Tower #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Prismatic Vista #Lands #UtilityLand
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Sakura-Tribe Elder #Ramp
+1 Scute Swarm #Synergy
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Skullclamp #Draw
+1 Smothering Abomination #Draw
+1 Sol Ring #Ramp
+4 Swamp #Lands
+1 Sylvan Library #Synergy
+1 Tireless Provisioner #Ramp
+1 Toxic Deluge #Synergy
+1 Triumph of the Hordes #Synergy
+1 Twilight Mire #Lands
+1 Umbral Collar Zealot #Synergy
+1 Undergrowth Stadium #Lands
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Village Rites #Draw
+1 Viscera Seer #Synergy
+1 Wastewood Verge #Lands
+1 Wight of the Reliquary #Ramp
+1 Windswept Heath #Lands #UtilityLand
+1 Witherbloom Charm #Removal #Draw
+1 Wooded Foothills #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Yavimaya, Cradle of Growth #Lands
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Vernal Fen #BudgetSwap #Lands
+1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
+1 Viridescent Bog #BudgetSwap #Lands
+1 Seedship Agrarian #BudgetSwap #Synergy
+1 Mole Man, Moloid Master #BudgetSwap #Synergy
+1 Tato Farmer #BudgetSwap #Synergy
+1 Flare of Malice #BudgetSwap #Synergy
+1 Tainted Wood #BudgetSwap #Lands
+1 Sheoldred's Edict #BudgetSwap #Synergy
+1 Caustic Caterpillar #BudgetSwap #Removal
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Woe Strider #MetaTech #Recursion
+1 Agatha's Soul Cauldron #MetaTech #Synergy
+
+CONSIDERING:
+1 Rankle, Master of Pranks #VerifiedAlt #Synergy
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Scurry Oak #RunnerUp #Synergy
+1 Basking Broodscale #RunnerUp #Ramp
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Pitiless Plunderer #RunnerUp #Ramp
+1 Grave Pact #RunnerUp #Synergy
+1 Herd Baloth #RunnerUp #Synergy
+1 The Ozolith #RunnerUp #Synergy
+1 Warren Soultrader #RunnerUp #Ramp
+1 Vona's Hunger #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Hardened Scales #RunnerUp #Synergy
+1 Arcane Signet #RunnerUp #Ramp
+1 Dictate of Erebos #RunnerUp #Synergy
+1 Crop Rotation #RunnerUp #Ramp
+1 Animation Module #FromPrevious #Synergy
+1 Avenger of Zendikar #FromPrevious #Synergy
+1 Black Market Connections #FromPrevious #Ramp #Draw
+1 Blooming Marsh #FromPrevious #Lands
+1 Corrupted Conviction #FromPrevious #Draw
+1 Craterhoof Behemoth #FromPrevious #Finisher

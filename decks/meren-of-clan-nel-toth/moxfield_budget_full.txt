@@ -1,0 +1,135 @@
+1 Meren of Clan Nel Toth #Commander
+1 Abrupt Decay #Removal
+1 Accursed Marauder #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 Animate Dead #Synergy
+1 Assassin's Trophy #Removal
+1 Birds of Paradise #Ramp
+1 Birthing Pod #Tutor
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Braids, Arisen Nightmare #Draw
+1 Buried Alive #Tutor
+1 Cankerbloom #Removal
+1 Castle Locthwain #Lands #UtilityLand
+1 Cauldron of Essence #Recursion #Finisher
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Dark Ritual #Ramp
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Dauthi Voidwalker #Synergy
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Diabolic Intent #Tutor
+1 Dina's Guidance #Tutor
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Eldritch Evolution #Tutor
+1 Elves of Deep Shadow #Ramp
+1 Elvish Mystic #Ramp
+1 Endurance #Synergy
+1 Eternal Witness #Recursion
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Force of Vigor #Synergy
+4 Forest #Lands
+1 Golgari Charm #Wipe
+1 Grave Researcher // Reanimate #Synergy
+1 Gray Merchant of Asphodel #Finisher
+1 Greater Good #Draw
+1 Grim Haruspex #Draw
+1 Haywire Mite #Synergy
+1 Hermit of the Natterknolls // Lone Wolf of the Natterknolls #Draw
+1 Heroic Intervention #Protection
+1 Insidious Fungus #Removal #Ramp
+1 Ixalli's Lorekeeper #Ramp
+1 Journey to Eternity // Atzal, Cave of Eternity #Ramp #Recursion
+1 Kishla Village #Lands
+1 Kokusho, the Evening Star #Finisher
+1 Lazotep Quarry #Lands #UtilityLand
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Massacre Wurm #Synergy
+1 Nature's Lore #Ramp
+1 Nurturing Peatland #Lands #UtilityLand
+1 Overgrown Tomb #Lands
+1 Phyrexian Tower #Lands
+1 Plaguecrafter #Synergy
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Sakura-Tribe Elder #Ramp
+1 Satyr Wayfinder #Synergy
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Shriekmaw #Synergy
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Spore Frog #Protection
+1 Stitcher's Supplier #Synergy
+6 Swamp #Lands
+1 Syr Konrad, the Grim #Synergy
+1 Tainted Wood #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Teval's Judgment #Ramp #Draw
+1 Titan's Presence #Removal
+1 Twilight Diviner #Synergy
+1 Twilight Mire #Lands
+1 Umbral Collar Zealot #Synergy
+1 Underground Mortuary #Lands
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Victimize #Synergy
+1 Viridescent Bog #Lands
+1 Viscera Seer #Synergy
+1 Wastewood Verge #Lands
+1 Wight of the Reliquary #Ramp
+1 Windswept Heath #Lands #UtilityLand
+1 Witherbloom Charm #Removal #Draw
+1 Woodland Cemetery #Lands
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Bayou #UpgradeTarget #Lands
+1 Urborg, Tomb of Yawgmoth #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Marsh Flats #UpgradeTarget #Lands #UtilityLand
+1 Sylvan Library #UpgradeTarget #Synergy
+1 Delighted Halfling #UpgradeTarget #Ramp
+1 Black Market Connections #UpgradeTarget #Ramp #Draw
+1 Toxic Deluge #UpgradeTarget #Synergy
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 The Meathook Massacre #UpgradeTarget #Finisher
+1 Reanimate #UpgradeTarget #Synergy
+1 Three Visits #UpgradeTarget #Ramp
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Woe Strider #MetaTech #Recursion
+1 The One Ring #MetaTech #Protection #Draw
+1 Necropotence #MetaTech #Synergy
+
+CONSIDERING:
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Entomb #RunnerUp #Tutor
+1 Protean Hulk #RunnerUp #Synergy
+1 Mikaeus, the Unhallowed #RunnerUp #Synergy
+1 Warren Soultrader #RunnerUp #Ramp
+1 High Market #RunnerUp #Lands
+1 Blood Artist #RunnerUp #Synergy
+1 Carrion Feeder #RunnerUp #Synergy
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Demonic Tutor #RunnerUp #Tutor
+1 Survival of the Fittest #RunnerUp #Tutor
+1 Yavimaya, Cradle of Growth #RunnerUp #Lands
+1 Grave Pact #RunnerUp #Synergy
+1 Sheoldred, Whispering One #RunnerUp #Recursion
+1 Living Death #RunnerUp #Synergy
+1 Aatchik, Emerald Radian #FromPrevious #Finisher
+1 Arcane Signet #FromPrevious #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Birthing Ritual #FromPrevious #Synergy
+1 Blasphemous Edict #FromPrevious #Synergy
+1 Blooming Marsh #FromPrevious #Lands
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand

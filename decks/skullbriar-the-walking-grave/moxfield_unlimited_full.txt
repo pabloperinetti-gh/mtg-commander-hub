@@ -1,0 +1,133 @@
+1 Skullbriar, the Walking Grave #Commander
+1 Lotus Petal #Ramp
+1 Sol Ring #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Deathrite Shaman #Removal #Ramp
+1 Elves of Deep Shadow #Ramp
+1 Llanowar Elves #Ramp
+1 Elvish Mystic #Ramp
+1 Arcane Signet #Ramp
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Kodama of the West Tree #Ramp
+1 Hardened Scales #Synergy
+1 The Ozolith #Synergy
+1 Berserk #Synergy
+1 Ozolith, the Shattered Spire #Synergy
+1 Winding Constrictor #Synergy
+1 Innkeeper's Talent #Synergy
+1 Bristly Bill, Spine Sower #Synergy
+1 Scythecat Cub #Synergy
+1 Level Up #Draw
+1 Sphere Grid #Synergy
+1 Branching Evolution #Synergy
+1 High Score #Draw
+1 Kami of Whispered Hopes #Synergy
+1 Dr. Joseph M'Benga #Synergy
+1 Finale of Devastation #Finisher
+1 Overwhelming Stampede #Synergy
+1 Rancor #Synergy
+1 Shadowspear #Synergy
+1 Unexpected Fangs #Synergy
+1 Hornbash Mentor #Synergy
+1 Qarsi Revenant #Synergy
+1 Daring Fiendbonder #Synergy
+1 Slippery Bogbonder #Synergy
+1 Scavenged Brawler #Finisher
+1 Titanoth Rex #Finisher
+1 Void Beckoner #Synergy
+1 Vraska Joins Up #Draw
+1 Hollowmurk Siege #Draw
+1 Sylvan Library #Synergy
+1 Terrasymbiosis #Synergy
+1 Greater Good #Draw
+1 Return of the Wildspeaker #Draw #Finisher
+1 Legolas's Quick Reflexes #Finisher
+1 Tamiyo's Safekeeping #Protection
+1 Tyvar's Stand #Protection
+1 Veil of Summer #Protection #Draw
+1 Heroic Intervention #Protection
+1 Collective Resistance #Protection #Removal
+1 Origin of Metalbending #Protection #Removal
+1 Nature's Claim #Removal
+1 Assassin's Trophy #Removal
+1 Diabolic Intent #Tutor
+1 Golgari Charm #Wipe
+1 Heritage Reclamation #Removal #Draw
+1 Dina's Guidance #Tutor
+1 Toxic Deluge #Synergy
+1 Damnation #Wipe
+1 Deadly Rollick #Removal
+1 Jarad's Orders #Tutor
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Bayou #Lands
+1 Overgrown Tomb #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Bloodstained Mire #Lands #UtilityLand
+1 Marsh Flats #Lands #UtilityLand
+1 Command Tower #Lands
+1 Undergrowth Stadium #Lands
+1 Woodland Cemetery #Lands
+1 Deathcap Glade #Lands
+1 Llanowar Wastes #Lands
+1 Wastewood Verge #Lands
+1 Twilight Mire #Lands
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Nurturing Peatland #Lands #UtilityLand
+1 Blooming Marsh #Lands
+1 Mana Confluence #Lands
+1 City of Brass #Lands
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Yavimaya, Cradle of Growth #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Shizo, Death's Storehouse #Lands
+5 Forest #Lands
+4 Swamp #Lands
+
+SIDEBOARD:
+1 Tainted Wood #BudgetSwap #Lands
+1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
+1 Viridescent Bog #BudgetSwap #Lands
+1 Q Continuum #BudgetSwap #Lands
+1 Vernal Fen #BudgetSwap #Lands
+1 Force of Vigor #BudgetSwap #Synergy
+1 Seedling Charm #BudgetSwap #Synergy
+1 Abrupt Decay #BudgetSwap #Removal
+1 Tear Asunder #BudgetSwap #Removal
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Sword of Truth and Justice #MetaTech #Protection
+1 Commander's Plate #MetaTech #Protection
+1 Sword of Feast and Famine #MetaTech #Protection
+
+CONSIDERING:
+1 Gift of the Viper #RunnerUp #Synergy
+1 Corpsejack Menace #RunnerUp #Synergy
+1 Invigorating Surge #RunnerUp #Synergy
+1 Forgotten Ancient #RunnerUp #Synergy
+1 Rogue's Passage #RunnerUp #Lands
+1 Tyrite Sanctum #RunnerUp #Lands
+1 Solidarity of Heroes #RunnerUp #Synergy
+1 Power Fist #RunnerUp #Synergy
+1 Hydra's Growth #RunnerUp #Synergy
+1 Snakeskin Veil #RunnerUp #Protection
+1 Duskfang Mentor #RunnerUp #Synergy
+1 Fangs of Kalonia #RunnerUp #Synergy
+1 Reanimate #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Reyhan, Last of the Abzan #RunnerUp #Synergy
+1 Hunter's Insight #RunnerUp #Synergy
+1 Abrupt Decay #FromPrevious #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Black Market Connections #FromPrevious #Ramp #Draw
+1 Crawlspace #FromPrevious #Synergy
+1 Elephant Grass #FromPrevious #Synergy
+1 Emrakul, the Promised End #FromPrevious #Protection #Finisher

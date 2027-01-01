@@ -1,0 +1,131 @@
+1 Ygra, Eater of All #Commander
+1 Academy Manufactor #Ramp
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Bane of Progress #Wipe
+1 Bayou #Lands
+1 Bilbo, Fellow Conspirator #Ramp
+1 Birds of Paradise #Ramp
+1 Blood Artist #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Blooming Marsh #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Braids, Arisen Nightmare #Draw
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 City of Brass #Lands
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Creeping Corrosion #Wipe
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Diabolic Intent #Tutor
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Disciple of the Vault #Synergy
+1 Elves of Deep Shadow #Ramp
+1 Elvish Mystic #Ramp
+1 Fade from History #Wipe
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Ferocity of the Hunt #Synergy
+5 Forest #Lands
+1 Garruk's Uprising #Draw
+1 Gilded Goose #Ramp
+1 Golgari Charm #Wipe
+1 Greta, Sweettooth Scourge #Draw
+1 Gyome, Master Chef #Protection
+1 Hela's Arcanum #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Insidious Fungus #Removal #Ramp
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Mana Confluence #Lands
+1 Manglehorn #Removal
+1 Marionette Apprentice #Finisher
+1 Marsh Flats #Lands #UtilityLand
+1 Mirkwood Bats #Finisher
+1 Misty Rainforest #Lands #UtilityLand
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Night of the Sweets' Revenge #Ramp #Finisher
+1 Ninja Pizza #Ramp
+1 Nurturing Peatland #Lands #UtilityLand
+1 Origin of Metalbending #Protection #Removal
+1 Overgrown Tomb #Lands
+1 Overwhelming Stampede #Synergy
+1 Party Dude #Draw
+1 Pawpatch Formation #Removal #Draw
+1 Pest Infestation #Synergy
+1 Phyrexian Tower #Lands
+1 Return of the Wildspeaker #Draw #Finisher
+1 Return to Nature #Removal
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Savvy Hunter #Draw
+1 Season of Gathering #Wipe #Draw
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Sol Ring #Ramp
+4 Swamp #Lands
+1 Sylvan Library #Synergy
+1 Syr Ginger, the Meal Ender #Synergy
+1 Tamiyo's Safekeeping #Protection
+1 The Cabbage Merchant #Ramp
+1 The Shire #Lands #UtilityLand
+1 Thornvault Forager #Ramp
+1 Three Visits #Ramp
+1 Tireless Provisioner #Ramp
+1 Trail of Crumbs #Draw
+1 Twilight Mire #Lands
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Viridian Revel #Draw
+1 Wastewood Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Witherbloom Charm #Removal #Draw
+1 Woodland Cemetery #Lands
+1 Yavimaya, Cradle of Growth #Lands
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Gingerbread Cabin #BudgetSwap #Lands
+1 Tainted Wood #BudgetSwap #Lands
+1 Viridescent Bog #BudgetSwap #Lands
+1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
+1 Force of Vigor #BudgetSwap #Synergy
+1 Call of the Ring #BudgetSwap #Draw
+1 Titan's Presence #BudgetSwap #Removal
+1 Camellia, the Seedmiser #MetaTech #Synergy
+1 Hazel's Brewmaster #MetaTech #Synergy
+1 Tower of the Magistrate #MetaTech #Lands
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Ravenous Squirrel #VerifiedAlt #Draw
+1 Shard of the Void Dragon #VerifiedAlt #Finisher
+1 Experimental Confectioner #RunnerUp #Synergy
+1 Cauldron Familiar #RunnerUp #Recursion #Finisher
+1 Peregrin Took #RunnerUp #Draw
+1 Chatterfang, Squirrel General #RunnerUp #Synergy
+1 Nuka-Cola Vending Machine #RunnerUp #Ramp
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Warren Soultrader #RunnerUp #Ramp
+1 Pitiless Plunderer #RunnerUp #Ramp
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Urborg, Tomb of Yawgmoth #RunnerUp #Lands
+1 Demonic Tutor #RunnerUp #Tutor
+1 Dark Ritual #RunnerUp #Ramp
+1 Viscera Seer #RunnerUp #Synergy
+1 Toxic Deluge #RunnerUp #Synergy
+1 Abrupt Decay #FromPrevious #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Arachnogenesis #FromPrevious #Protection
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Black Market Connections #FromPrevious #Ramp #Draw
+1 Camellia, the Seedmiser #FromPrevious #Synergy

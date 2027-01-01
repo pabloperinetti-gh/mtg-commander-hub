@@ -1,0 +1,133 @@
+1 Shelob, Child of Ungoliant #Commander
+1 Arachnogenesis #Protection
+1 Arasta of the Endless Web #Synergy
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Attercop #Synergy
+1 Bayou #Lands
+1 Birds of Paradise #Ramp
+1 Bite Down #Finisher
+1 Black Market Connections #Ramp #Draw
+1 Blooming Marsh #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bushwhack #Ramp
+1 Cavern of Souls #Lands
+1 Chainweb Aracnir #Recursion #Finisher
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Dark Ritual #Ramp
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Delighted Halfling #Ramp
+1 Elvish Mystic #Ramp
+1 Farseek #Ramp
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Finale of Devastation #Finisher
+8 Forest #Lands
+1 Fynn, the Fangbearer #Synergy
+1 Garruk's Uprising #Draw
+1 Golgari Charm #Wipe
+1 Guardian Project #Draw
+1 Gwenom, Remorseless #Synergy
+1 Hard-Hitting Question #Finisher
+1 Hela's Arcanum #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Ishkanah, Grafwidow #Synergy
+1 Jaheira, Friend of the Forest #Ramp
+1 Khalni Ambush // Khalni Territory #MDFC #Ramp
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Lolth, Spider Queen #Draw
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marsh Flats #Lands #UtilityLand
+1 Masked Vandal #Removal
+1 Nature's Lore #Ramp
+1 Night of the Sweets' Revenge #Ramp #Finisher
+1 Overgrown Tomb #Lands
+1 Pathway Arrows #Removal
+1 Peregrin Took #Draw
+1 Radioactive Spider #Synergy
+1 Ram Through #Finisher
+1 Realmwalker #Synergy
+1 Return of the Wildspeaker #Draw #Finisher
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Roaming Throne #Synergy
+1 Rotwidow Pack #Finisher
+1 Shelob, Dread Weaver #Draw
+1 Skyfisher Spider #Removal
+1 Sol Ring #Ramp
+1 Spider-Ham, Peter Porker #Synergy
+1 Spider-Man, Miles Morales #Finisher
+1 Spinner of Souls #Synergy
+1 Sporeweb Weaver #Synergy
+1 Supper for Spiders #Synergy
+2 Swamp #Lands
+1 Swarmyard #Lands
+1 Swarmyard Massacre #Synergy
+1 Swiftfoot Boots #Synergy
+1 Sylvan Library #Synergy
+1 Tail Swipe #Synergy
+1 The Great Henge #Ramp #Draw
+1 The Shire #Lands #UtilityLand
+1 Three Tree City #Lands #UtilityLand
+1 Three Visits #Ramp
+1 Triumph of the Hordes #Synergy
+1 Twitching Doll #Ramp
+1 Ulvenwald Tracker #Synergy
+1 Underground Mortuary #Lands
+1 Undergrowth Stadium #Lands
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Urza's Incubator #Ramp
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Viridian Longbow #Removal
+1 Wastewood Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Twilight Mire #BudgetSwap #Lands
+1 Doom Weaver #BudgetSwap #Draw
+1 Viridescent Bog #BudgetSwap #Lands
+1 Gingerbread Cabin #BudgetSwap #Lands
+1 Twin-Silk Spider #BudgetSwap #Synergy
+1 Return to Nature #BudgetSwap #Removal
+1 Deadly Recluse #BudgetSwap #Synergy
+1 Tainted Wood #BudgetSwap #Lands
+1 Titan's Presence #BudgetSwap #Removal
+1 Obelisk Spider #BudgetSwap #Finisher
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Nyx Weaver #MetaTech #Recursion
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Plaza of Heroes #VerifiedAlt #Lands
+1 Twilight Mire #VerifiedAlt #Lands
+1 Castle Garenbrig #VerifiedAlt #Lands
+1 Talon Gates of Madara #VerifiedAlt #Lands
+1 Curse of Clinging Webs #RunnerUp #Synergy
+1 Silklash Spider #RunnerUp #Synergy
+1 Drider #RunnerUp #Synergy
+1 Thornbite Staff #RunnerUp #Removal
+1 Penumbra Spider #RunnerUp #Synergy
+1 Spider Spawning #RunnerUp #Recursion
+1 Sweet-Gum Recluse #RunnerUp #Synergy
+1 Cultivate #RunnerUp #Ramp
+1 Watcher in the Web #RunnerUp #Synergy
+1 Parallel Lives #RunnerUp #Synergy
+1 Cosmic Hunger #RunnerUp #Finisher
+1 Brood Weaver #RunnerUp #Synergy
+1 Abrupt Decay #FromPrevious #Removal
+1 Academy Manufactor #FromPrevious #Ramp
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Animate Dead #FromPrevious #Synergy
+1 Asceticism #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand

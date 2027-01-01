@@ -1,0 +1,116 @@
+1 Myrel, Shield of Argive #Commander
+1 Abandoned Air Temple #Lands #UtilityLand
+1 Aerial Extortionist #Draw
+1 Akroma's Will #Protection #Finisher
+1 Arcane Signet #Ramp
+1 Archaeomancer's Map #Ramp #Tutor
+1 Ballyrush Banneret #Ramp
+1 Bastion Protector #Finisher
+1 Boromir, Warden of the Tower #Protection
+1 Bounty Agent #Synergy
+1 Brimaz, King of Oreskos #Synergy
+1 Caretaker's Talent #Draw
+1 Castle Ardenvale #Lands
+1 Cathar Commando #Removal
+1 Cathars' Crusade #Synergy
+1 Clever Concealment #Protection
+1 Cosmic Cube #Synergy
+1 Cosmogrand Zenith #Synergy
+1 Daru Warchief #Ramp
+1 Dawn's Truce #Protection
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Dispatch #Synergy
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elspeth, Storm Slayer #Removal
+1 Emeria's Call // Emeria, Shattered Skyclave #MDFC #Protection
+1 Enduring Innocence #Draw
+1 Esper Sentinel #Draw
+1 Exalted Sunborn #Synergy
+1 Field Marshal #Synergy
+1 Flare of Fortitude #Protection
+1 Flawless Maneuver #Protection
+1 Flowering of the White Tree #Finisher
+1 Galadriel's Dismissal #Synergy
+1 Generous Gift #Removal
+1 Goldnight Commander #Synergy
+1 Haliya, Guided by Light #Draw
+1 Hour of Reckoning #Synergy
+1 Idol of Oblivion #Draw
+1 Keeper of the Accord #Ramp
+1 Kinscaer Sentry #Synergy
+1 Kjeldoran Outpost #Lands
+1 Martial Coup #Synergy
+1 Mentor of the Meek #Draw
+1 Minas Tirith #Lands #UtilityLand
+1 Mind Stone #Ramp #Draw
+1 Moonshaker Cavalry #Finisher
+1 Mother of Runes #Protection
+1 Odric, Master Tactician #Synergy
+1 Patchwork Banner #Ramp
+1 Path to Exile #Removal
+1 Pearl Medallion #Ramp
+27 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Preeminent Captain #Synergy
+1 Ranger-Captain of Eos #Tutor #HateTech
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Rebuff the Wicked #Protection
+1 Reconnaissance #Synergy
+1 Recruiter of the Guard #Tutor
+1 Renewed Solidarity #Synergy
+1 Reprieve #Draw
+1 Resolute Reinforcements #Synergy
+1 Rest in Peace #HateTech
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Swiftfoot Boots #Synergy
+1 Swords to Plowshares #Removal
+1 Thalia, Heretic Cathar #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Three Tree City #Lands #UtilityLand
+1 Tocasia's Welcome #Draw
+1 Valiant Veteran #Synergy
+1 War Room #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Anointed Procession #UpgradeTarget #Synergy
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 The Mind Stone #UpgradeTarget #Ramp
+1 Cavern of Souls #UpgradeTarget #Lands
+1 Urza's Saga #UpgradeTarget #Lands #UtilityLand
+1 Trouble in Pairs #UpgradeTarget #Draw
+1 Winds of Abandon #UpgradeTarget #Removal
+1 Roaming Throne #UpgradeTarget #Synergy
+1 Mondrak, Glory Dominus #UpgradeTarget #Synergy
+1 Ojer Taq, Deepest Foundation // Temple of Civilization #UpgradeTarget #Ramp
+1 Dolmen Gate #UpgradeTarget #Protection
+1 Land Tax #UpgradeTarget #Ramp
+1 Teferi's Protection #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Commander's Plate #MetaTech #Protection
+1 Farewell #MetaTech #Wipe #HateTech
+
+CONSIDERING:
+1 Inventors' Fair #VerifiedAlt #Lands #UtilityLand
+1 Strip Mine #VerifiedAlt #Lands #UtilityLand
+1 Rogue's Passage #VerifiedAlt #Lands
+1 Fountainport #VerifiedAlt #Lands #UtilityLand
+1 Aerial Extortionist #VerifiedAlt #Draw
+1 Lightning Greaves #RunnerUp #Synergy
+1 Smothering Tithe #RunnerUp #Ramp
+1 Emeria, the Sky Ruin #RunnerUp #Lands
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Coat of Arms #RunnerUp #Synergy
+1 Captain of the Watch #RunnerUp #Synergy
+1 Ancient Tomb #RunnerUp #Lands
+1 Catapult Master #RunnerUp #Removal
+1 Call the Coppercoats #RunnerUp #Synergy
+1 Firemane Commando #RunnerUp #Draw
+1 Halo Fountain #RunnerUp #Draw #Finisher
+1 Adeline, Resplendent Cathar #FromPrevious #Synergy
+1 Austere Command #FromPrevious #Wipe
+1 Authority of the Consuls #FromPrevious #Synergy
+1 Bennie Bracks, Zoologist #FromPrevious #Draw
+1 Daxos, Blessed by the Sun #FromPrevious #Synergy
+1 Desert of the True #FromPrevious #Lands

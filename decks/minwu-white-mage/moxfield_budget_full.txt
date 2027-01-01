@@ -1,0 +1,115 @@
+1 Minwu, White Mage #Commander
+1 Abandoned Air Temple #Lands #UtilityLand
+1 Adventurer's Inn #Lands
+1 Aerith Gainsborough #Synergy
+1 Aetherflux Reservoir #Removal
+1 Akroma's Will #Protection #Finisher
+1 Arcane Signet #Ramp
+1 Archaeomancer's Map #Ramp #Tutor
+1 Archangel of Thune #Synergy
+1 Archivist of Oghma #Draw
+1 Auriok Champion #Protection
+1 Authority of the Consuls #Synergy
+1 Castle Ardenvale #Lands
+1 Cavern of Souls #Lands
+1 Cleric Class #Recursion
+1 Clever Concealment #Protection
+1 Dawnbringer Cleric #Removal
+1 Dawn's Truce #Protection
+1 Devout Chaplain #Removal
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elenda's Hierophant #Synergy
+1 Emeria's Call // Emeria, Shattered Skyclave #MDFC #Protection
+1 Enduring Innocence #Draw
+1 Enlightened Confidant #Synergy
+1 Envoy of the Ancestors #Synergy
+1 Erode #Removal
+1 Esper Sentinel #Draw
+1 Essence Channeler #Synergy
+1 Exemplar of Light #Draw
+1 Flare of Fortitude #Protection
+1 Flawless Maneuver #Protection
+1 Frontline Medic #Protection
+1 Fumigate #Wipe
+1 Generous Gift #Removal
+1 Giver of Runes #Protection
+1 Guide of Souls #Synergy
+1 Haliya, Guided by Light #Draw
+1 Heliod, Sun-Crowned #Synergy
+1 Hinterland Sanctifier #Synergy
+1 Impassioned Orator #Synergy
+1 Liliana the Faultless #Protection
+1 Lunarch Veteran // Luminous Phantom #Synergy
+1 Mangara, the Diplomat #Draw
+1 Metastatic Evangel #Synergy
+1 Minas Tirith #Lands #UtilityLand
+1 Mind Stone #Ramp #Draw
+1 Mother of Runes #Protection
+1 Nomad Stadium #Lands
+1 Patchwork Banner #Ramp
+1 Path to Exile #Removal
+1 Pearl Medallion #Ramp
+24 Plains #Lands
+1 Priest of the Crossing #Synergy
+1 Radiant Fountain #Lands
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Remorseful Cleric #HateTech
+1 Reprieve #Draw
+1 Restoration Magic #Protection
+1 Righteous Valkyrie #Finisher
+1 Roaming Throne #Synergy
+1 Selfless Spirit #Protection
+1 Skyclave Cleric // Skyclave Basilica #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Soul Warden #Synergy
+1 Soul's Attendant #Synergy
+1 Speaker of the Heavens #Synergy
+1 Split Up #Synergy
+1 Suture Priest #Synergy
+1 Swords to Plowshares #Removal
+1 The Wind Crystal #Ramp
+1 Thraben Charm #Removal #Finisher
+1 Three Tree City #Lands #UtilityLand
+1 Voice of the Blessed #Synergy
+1 War Room #Lands #UtilityLand
+1 Weathered Wayfarer #Ramp
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Your Temple Is Under Attack #Protection #Draw
+
+SIDEBOARD:
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 Galadriel's Dismissal #UpgradeTarget #Synergy
+1 Trouble in Pairs #UpgradeTarget #Draw
+1 Grand Abolisher #UpgradeTarget #HateTech
+1 The Mind Stone #UpgradeTarget #Ramp
+1 Gleaming Splendor #UpgradeTarget #Ramp #Draw
+1 Land Tax #UpgradeTarget #Ramp
+1 Teferi's Protection #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Beloved Chaplain #MetaTech #Protection
+1 Devoted Caretaker #MetaTech #Protection
+
+CONSIDERING:
+1 Sejiri Shelter // Sejiri Glacier #VerifiedAlt #MDFC #Protection
+1 Emergency Eject #VerifiedAlt #Removal
+1 Fateful Absence #VerifiedAlt #Removal #Draw
+1 Unflinching Hortimancer #VerifiedAlt #Synergy
+1 Emeria, the Sky Ruin #RunnerUp #Lands
+1 Damning Verdict #RunnerUp #Wipe
+1 Well of Lost Dreams #RunnerUp #Draw
+1 Angel of Destiny #RunnerUp #Finisher
+1 Smothering Tithe #RunnerUp #Ramp
+1 Abzan Battle Priest #RunnerUp #Synergy
+1 Test of Endurance #RunnerUp #Finisher
+1 Ajani's Welcome #RunnerUp #Synergy
+1 Mikaeus, the Lunarch #RunnerUp #Synergy
+1 The Gaffer #RunnerUp #Draw
+1 Battletide Alchemist #RunnerUp #Synergy
+1 Pristine Talisman #RunnerUp #Ramp
+1 Adept Watershaper #FromPrevious #Synergy
+1 Alhammarret's Archive #FromPrevious #Draw
+1 Alseid of Life's Bounty #FromPrevious #Protection
+1 Blind Obedience #FromPrevious #Synergy
+1 Brave the Elements #FromPrevious #Protection
+1 Containment Priest #FromPrevious #Synergy
+1 Cosmos Elixir #FromPrevious #Draw

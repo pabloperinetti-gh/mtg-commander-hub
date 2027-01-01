@@ -1,0 +1,134 @@
+1 Dina, Essence Brewer #Commander
+1 Abrupt Decay #Removal
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Birds of Paradise #Ramp
+1 Blood Artist #Synergy
+1 Blooming Marsh #Lands
+1 Blossoming Bogbeast #Synergy
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Cauldron of Essence #Recursion #Finisher
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Daemogoth Titan #Synergy
+1 Darkbore Pathway // Slitherbore Pathway #Lands
+1 Deadly Rollick #Removal
+1 Deathcap Glade #Lands
+1 Deathrite Shaman #Removal #Ramp
+1 Defiling Daemogoth #Finisher
+1 Delighted Halfling #Ramp
+1 Dina, Soul Steeper #Finisher
+1 Dina's Guidance #Tutor
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Enduring Tenacity #Synergy
+1 Exotic Orchard #Lands
+1 Fell Beast of Mordor #Synergy
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Flare of Malice #Synergy
+5 Forest #Lands
+1 Golgari Charm #Wipe
+1 Greater Good #Draw
+1 Haywire Mite #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 High Market #Lands
+1 Immoral Bargain #Synergy
+1 Jarad, Golgari Lich Lord #Recursion
+1 Jenova, Ancient Calamity #Draw
+1 Kami of Whispered Hopes #Synergy
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Meren of Clan Nel Toth #Synergy
+1 Misty Rainforest #Lands #UtilityLand
+1 Mortality Spear #Removal
+1 Moseo, Vein's New Dean #Recursion
+1 Nakia, Wakandan Operative #Draw
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Necroblossom Snarl #Lands
+1 Nurturing Peatland #Lands #UtilityLand
+1 Ophiomancer #Synergy
+1 Overgrown Tomb #Lands
+1 Pest Infestation #Synergy
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Professor Hojo #Draw
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Sakura-Tribe Elder #Ramp
+1 Selvala, Heart of the Wilds #Draw
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Skullclamp #Draw
+1 Slumbering Trudge #HateTech
+1 Smothering Abomination #Draw
+1 Sol Ring #Ramp
+1 Spymaster's Vault #Lands #UtilityLand
+1 Stensian Sanguinist // Exsanguinate #Finisher
+4 Swamp #Lands
+1 Tainted Wood #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Tamiyo's Safekeeping #Protection
+1 Terrasymbiosis #Synergy
+1 The Meathook Massacre #Finisher
+1 Three Visits #Ramp
+1 Titan's Presence #Removal
+1 Twilight Mire #Lands
+1 Umbral Collar Zealot #Synergy
+1 Underground Mortuary #Lands
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vernal Fen #Lands
+1 Victimize #Synergy
+1 Viridescent Bog #Lands
+1 Vito, Thorn of the Dusk Rose #Synergy
+1 Warden of the Grove #Synergy
+1 Wastewood Verge #Lands
+1 Wight of the Reliquary #Ramp
+1 Witherbloom Charm #Removal #Draw
+1 Woe Strider #Recursion
+1 Wooded Foothills #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Yahenni, Undying Partisan #Protection
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Bayou #UpgradeTarget #Lands
+1 Urborg, Tomb of Yawgmoth #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 The Ozolith #UpgradeTarget #Synergy
+1 Bitterblossom #UpgradeTarget #Synergy
+1 Ashnod's Altar #UpgradeTarget #Ramp
+1 Diabolic Intent #UpgradeTarget #Tutor
+1 Reanimate #UpgradeTarget #Synergy
+1 Branching Evolution #UpgradeTarget #Synergy
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Yawgmoth, Thran Physician #MetaTech #Protection #Draw
+1 Feral Appetite #MetaTech #Synergy
+1 Vicious Rivalry #MetaTech #Wipe
+
+CONSIDERING:
+1 Susur Secundi, Void Altar #VerifiedAlt #Lands
+1 Phyrexian Tower #VerifiedAlt #Lands
+1 Toxic Deluge #RunnerUp #Synergy
+1 Turbulent Fen #RunnerUp #Lands
+1 Pest Rescuer #RunnerUp #Synergy
+1 Morbid Opportunist #RunnerUp #Draw
+1 Jumbo Cactuar #RunnerUp #Finisher
+1 Beledros Witherbloom #RunnerUp #Finisher
+1 Wall of Blood #RunnerUp #Synergy
+1 Viscera Seer #RunnerUp #Synergy
+1 Zulaport Cutthroat #RunnerUp #Finisher
+1 Pitiless Plunderer #RunnerUp #Ramp
+1 Tendershoot Dryad #RunnerUp #Synergy
+1 Study Hall #RunnerUp #Lands
+1 Ribtruss Roaster #RunnerUp #Synergy
+1 Bloodghast #RunnerUp #Recursion
+1 Abrupt Decay #FromPrevious #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Allosaurus Shepherd #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Big Mother Mouser #FromPrevious #Synergy
+1 Cabal Coffers #FromPrevious #Lands
+1 Commander's Plate #FromPrevious #Protection
+1 Daemogoth Woe-Eater #FromPrevious #Draw
