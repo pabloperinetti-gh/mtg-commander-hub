@@ -1,0 +1,114 @@
+1 Kona, Rescue Beastie #Commander
+1 Apex Altisaur #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Badgermole Cub #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Castle Garenbrig #Lands
+1 Craterhoof Behemoth #Finisher
+1 Defend the Rider #Protection
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Earthcraft #Synergy
+1 Elvish Mystic #Ramp
+1 Endurance #Synergy
+1 Enduring Vitality #Ramp
+1 Eternal Witness #Recursion
+1 Evendo, Waking Haven #Lands #UtilityLand
+1 Exploration Broodship #Recursion
+1 Extinguisher Battleship #Synergy
+1 Fanatic of Rhonas #Ramp
+1 Fierce Empath #Tutor
+1 Finale of Devastation #Finisher
+1 Force of Vigor #Synergy
+25 Forest #Lands
+1 Fyndhorn Elves #Ramp
+1 Garruk's Uprising #Draw
+1 Gene Pollinator #Ramp
+1 Ghalta, Stampede Tyrant #Finisher
+1 Green Sun's Zenith #Synergy
+1 Guardian Project #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Holdout Settlement #Lands #UtilityLand
+1 Jaspera Sentinel #Ramp
+1 Kodama of the East Tree #Synergy
+1 Kogla, the Titan Ape #Protection #Removal
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Nature's Claim #Removal
+1 Nykthos, Shrine to Nyx #Lands
+1 Nyxbloom Ancient #Finisher
+1 Old Gnawbone #Ramp #Finisher
+1 Portal to Phyrexia #Synergy
+1 Relic of Legends #Ramp
+1 Reliquary Tower #Lands
+1 Return of the Wildspeaker #Draw #Finisher
+1 Rishkar's Expertise #Draw
+1 Saruli Caretaker #Ramp
+1 Season of Gathering #Wipe #Draw
+1 Selvala, Heart of the Wilds #Draw
+1 Shifting Woodland #Lands
+1 Sledge-Class Seedship #Synergy
+1 Smuggler's Copter #Draw
+1 Smuggler's Surprise #Protection
+1 Sol Ring #Ramp
+1 Springleaf Drum #Ramp
+1 Summon: Bahamut #Draw #Finisher
+1 Survivors' Encampment #Lands #UtilityLand
+1 Sylvan Library #Synergy
+1 Tamiyo's Safekeeping #Protection
+1 The Great Henge #Ramp #Draw
+1 The Shire #Lands #UtilityLand
+1 The Ten Rings #Draw
+1 Turntimber Symbiosis // Turntimber, Serpentine Wood #MDFC #Ramp
+1 Tyvar, the Pummeler #Protection #Finisher
+1 Unlicensed Hearse #Synergy
+1 Vaultborn Tyrant #Draw #Finisher
+1 Veil of Summer #Protection #Draw
+1 Wild Growth #Synergy
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+1 Zopandrel, Hunger Dominus #Finisher
+
+SIDEBOARD:
+1 Reckoner Bankbuster #BudgetSwap #Ramp #Draw
+1 Primordial Sage #BudgetSwap #Draw
+1 Hydra Omnivore #BudgetSwap #Synergy
+1 Loam Dryad #BudgetSwap #Ramp
+1 Collective Resistance #BudgetSwap #Protection #Removal
+1 Return to Nature #BudgetSwap #Removal
+1 Leyline Immersion #BudgetSwap #Synergy
+1 Void Winnower #MetaTech #HateTech
+1 Akroma's Memorial #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Dodgy Jalopy #MetaTech #Synergy
+
+CONSIDERING:
+1 Citanul Stalwart #VerifiedAlt #Ramp
+1 Arbor Elf #VerifiedAlt #Synergy
+1 Armored Scrapgorger #VerifiedAlt #Ramp
+1 Terastodon #RunnerUp #Synergy
+1 Archetype of Endurance #RunnerUp #Protection
+1 Vorinclex, Voice of Hunger #RunnerUp #Ramp #Finisher
+1 Lurking Predators #RunnerUp #Synergy
+1 Blightsteel Colossus #RunnerUp #Finisher
+1 Worldspine Wurm #RunnerUp #Finisher
+1 Last March of the Ents #RunnerUp #Draw
+1 It That Betrays #RunnerUp #Synergy
+1 Eladamri, Korvecdal #RunnerUp #Synergy
+1 Regal Force #RunnerUp #Draw
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Stonehoof Chieftain #RunnerUp #Finisher
+1 Worldly Tutor #RunnerUp #Tutor
+1 Akroma's Memorial #FromPrevious #Protection
+1 Ancient Adamantoise #FromPrevious #Ramp
+1 Beast Whisperer #FromPrevious #Draw
+1 Bonders' Enclave #FromPrevious #Lands #UtilityLand
+1 Cityscape Leveler #FromPrevious #Recursion #Finisher
+1 Commander's Plate #FromPrevious #Protection
+1 Constant Mists #FromPrevious #Protection

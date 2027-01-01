@@ -1,0 +1,110 @@
+1 Radagast of Rhosgobel #Commander
+1 Arbor Elf #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Bane of Progress #Wipe
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Beastcaller Savant #Ramp
+1 Birds of Paradise #Ramp
+1 Blessed Respite #Protection
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Castle Garenbrig #Lands
+1 Collective Resistance #Protection #Removal
+1 Craterhoof Behemoth #Finisher
+1 Defiler of Vigor #Synergy
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Dryad Arbor #Lands
+1 Elder Gargaroth #Draw
+1 Elemental Bond #Draw
+1 Elvish Mystic #Ramp
+1 Emerald Medallion #Ramp
+1 Endurance #Synergy
+1 Eternal Witness #Recursion
+1 Eye of Ugin #Lands #UtilityLand
+1 Fanatic of Rhonas #Ramp
+1 Fierce Empath #Tutor
+1 Force of Vigor #Synergy
+28 Forest #Lands
+1 Formidable Speaker #Tutor
+1 Frenzied Baloth #Synergy
+1 Fyndhorn Elves #Ramp
+1 Garruk's Uprising #Draw
+1 Goreclaw, Terror of Qal Sisma #Ramp
+1 Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun #Ramp #Draw
+1 Guardian Project #Draw
+1 Gwenna, Eyes of Gaea #Synergy
+1 Haywire Mite #Synergy
+1 Herd Heirloom #Ramp #Draw
+1 Heroic Intervention #Protection
+1 Karametra's Acolyte #Synergy
+1 Khalni Ambush // Khalni Territory #MDFC #Ramp
+1 Kogla, the Titan Ape #Protection #Removal
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Visionary #Ramp #Draw
+1 Manglehorn #Removal
+1 Nylea, Keen-Eyed #Ramp
+1 Ornithopter of Paradise #Ramp
+1 Outcaster Trailblazer #Ramp #Draw
+1 Paradise Druid #Ramp
+1 Reclamation Sage #Removal
+1 Return of the Wildspeaker #Draw #Finisher
+1 Scavenging Ooze #Synergy
+1 Selvala, Heart of the Wilds #Draw
+1 Shifting Woodland #Lands
+1 Silverback Elder #Removal
+1 Smuggler's Surprise #Protection
+1 Sol Ring #Ramp
+1 Soul of the Harvest #Draw #Finisher
+1 Surrak and Goreclaw #Finisher
+1 Tamiyo's Safekeeping #Protection
+1 Temur Sabertooth #Protection
+1 The Great Henge #Ramp #Draw
+1 Toski, Bearer of Secrets #Draw
+1 Tribute to the World Tree #Draw
+1 Veil of Summer #Protection #Draw
+1 Vigor #Finisher
+1 Warg Tactics #Removal
+1 Wilderness Reclamation #Synergy
+1 Wood Elves #Ramp
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 Badgermole Cub #UpgradeTarget #Synergy
+1 Nature's Lore #UpgradeTarget #Ramp
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 Green Sun's Zenith #UpgradeTarget #Synergy
+1 Eladamri, Korvecdal #UpgradeTarget #Synergy
+1 Ohran Frostfang #UpgradeTarget #Draw
+1 The One Ring #MetaTech #Protection #Draw
+1 Scavenger Grounds #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Collective Resistance #VerifiedAlt #Protection #Removal
+1 Origin of Metalbending #VerifiedAlt #Protection #Removal
+1 Glorious Decay #VerifiedAlt #Removal #Draw
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Kozilek's Command #VerifiedAlt #Removal #Ramp
+1 Seedborn Muse #RunnerUp #Synergy
+1 Apex Devastator #RunnerUp #Synergy
+1 Ghalta, Stampede Tyrant #RunnerUp #Finisher
+1 Mosswort Bridge #RunnerUp #Lands #UtilityLand
+1 Ghalta, Primal Hunger #RunnerUp #Finisher
+1 Glademuse #RunnerUp #Synergy
+1 Vaultborn Tyrant #RunnerUp #Draw #Finisher
+1 Evendo, Waking Haven #RunnerUp #Lands #UtilityLand
+1 Primordial Sage #RunnerUp #Draw
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Kodama of the East Tree #RunnerUp #Synergy
+1 All Is Dust #FromPrevious #Synergy
+1 Arch of Orazca #FromPrevious #Lands #UtilityLand
+1 Blast Zone #FromPrevious #Lands
+1 Bonders' Enclave #FromPrevious #Lands #UtilityLand
+1 Cityscape Leveler #FromPrevious #Recursion #Finisher
+1 Conduit of Ruin #FromPrevious #Synergy
+1 Duplicant #FromPrevious #Synergy
+1 Emergence Zone #FromPrevious #Lands

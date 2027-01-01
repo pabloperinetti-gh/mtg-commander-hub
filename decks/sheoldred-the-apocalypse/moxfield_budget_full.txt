@@ -1,0 +1,112 @@
+1 Sheoldred, the Apocalypse #Commander
+1 Aetherflux Reservoir #Removal
+1 Alhammarret's Archive #Draw
+1 Arcane Signet #Ramp
+1 Baleful Mastery #Removal
+1 Black Market Connections #Ramp #Draw
+1 Bloodchief Ascension #Synergy
+1 Bloodgift Demon #Synergy
+1 Bloodthirsty Aerialist #Synergy
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Bubbling Muck #Synergy
+1 Cabal Ritual #Ramp
+1 Castle Locthwain #Lands #UtilityLand
+1 Crypt Ghast #Synergy
+1 Damnable Pact #Synergy
+1 Damnation #Wipe
+1 Dark Deal #Synergy
+1 Dark Ritual #Ramp
+1 Dauthi Voidwalker #Synergy
+1 Deadly Rollick #Removal
+1 Enduring Tenacity #Synergy
+1 Erebos, God of the Dead #Draw #HateTech
+1 Exsanguinate #Finisher
+1 Feed the Swarm #Removal
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Force of Despair #Wipe
+1 Geier Reach Sanitarium #Lands
+1 Gixian Puppeteer #Recursion #Finisher
+1 Gray Merchant of Asphodel #Finisher
+1 Greed #Draw
+1 Howling Mine #Synergy
+1 Imp's Mischief #Protection
+1 Insatiable Avarice #Tutor
+1 Introduction to Annihilation #Removal
+1 Jet Medallion #Ramp
+1 Kaya's Ghostform #Synergy
+1 K'rrik, Son of Yawgmoth #Synergy
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marauding Blight-Priest #Finisher
+1 Master of the Feast #Synergy
+1 Mikokoro, Center of the Sea #Lands
+1 Mind Stone #Ramp #Draw
+1 Mithril Coat #Synergy
+1 Night's Whisper #Draw
+1 Plaza of Heroes #Lands
+1 Rankle, Master of Pranks #Synergy
+1 Raven Eagle #Finisher
+1 Reanimate #Synergy
+1 Sanguine Bond #Synergy
+1 Scheming Silvertongue // Sign in Blood #Synergy
+1 Scrawling Crawler #Synergy
+1 Season of Loss #Draw #Finisher
+1 Seizan, Perverter of Truth #Synergy
+1 Sheoldred's Edict #Synergy
+1 Shizo, Death's Storehouse #Lands
+1 Sign in Blood #Synergy
+1 Snuff Out #Synergy
+1 Sol Ring #Ramp
+1 Starscape Cleric #Finisher
+29 Swamp #Lands
+1 Swiftfoot Boots #Synergy
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Test of Loyalty #Draw #Recursion
+1 Titan's Presence #Removal
+1 Toxic Deluge #Synergy
+1 Underworld Dreams #Synergy
+1 Vilis, Broker of Blood #Removal #Finisher
+1 Vito, Thorn of the Dusk Rose #Synergy
+1 Witch of the Moors #Recursion
+1 Withering Boon #Protection
+1 Withering Torment #Removal
+1 You Are Already Dead #Removal #Draw
+
+SIDEBOARD:
+1 Lake of the Dead #UpgradeTarget #Lands
+1 The Soul Stone #UpgradeTarget #Ramp #Recursion
+1 Urborg, Tomb of Yawgmoth #UpgradeTarget #Lands
+1 Sensei's Divining Top #UpgradeTarget #Draw
+1 Teferi's Puzzle Box #UpgradeTarget #Synergy
+1 Doctor Doom, Unrivaled #UpgradeTarget #Draw #Finisher
+1 Bloodletter of Aclazotz #UpgradeTarget #Synergy
+1 Torment of Hailfire #UpgradeTarget #Finisher
+1 Grim Tutor #UpgradeTarget #Tutor
+1 The One Ring #MetaTech #Protection #Draw
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Necropotence #MetaTech #Synergy
+1 Lich's Mastery #MetaTech #Synergy
+
+CONSIDERING:
+1 You Are Already Dead #VerifiedAlt #Removal #Draw
+1 Fake Your Own Death #VerifiedAlt #Ramp
+1 Slice from the Shadows #VerifiedAlt #Removal
+1 Kozilek's Command #VerifiedAlt #Removal #Ramp
+1 Hela's Arcanum #VerifiedAlt #Synergy
+1 Peer into the Abyss #RunnerUp #Synergy
+1 Orcish Bowmasters #RunnerUp #Removal
+1 Cabal Coffers #RunnerUp #Lands
+1 Demonic Tutor #RunnerUp #Tutor
+1 Bolas's Citadel #RunnerUp #Finisher
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Exquisite Blood #RunnerUp #Synergy
+1 Lightning Greaves #RunnerUp #Synergy
+1 Ancient Tomb #RunnerUp #Lands
+1 Nykthos, Shrine to Nyx #RunnerUp #Lands
+1 Reliquary Tower #RunnerUp #Lands
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Animate Dead #FromPrevious #Synergy
+1 Anvil of Bogardan #FromPrevious #Synergy
+1 Beseech the Mirror #FromPrevious #Tutor
+1 Bitter Triumph #FromPrevious #Removal
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Cabal Stronghold #FromPrevious #Lands

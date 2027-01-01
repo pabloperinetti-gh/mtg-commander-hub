@@ -1,0 +1,112 @@
+1 Anti-Venom, Horrifying Healer #Commander
+1 Abandoned Air Temple #Lands #UtilityLand
+1 Akroma's Will #Protection #Finisher
+1 Ancient Den #Lands
+1 Angel of the Ruins #Finisher
+1 Arcane Signet #Ramp
+1 Archaeomancer's Map #Ramp #Tutor
+1 Basilisk Collar #Synergy
+1 Bastion Protector #Finisher
+1 Boromir, Warden of the Tower #Protection
+1 Buster Sword #Draw
+1 Celestial Armor #Protection
+1 Champion's Helm #Synergy
+1 Cloud, Midgar Mercenary #Tutor
+1 Codsworth, Handy Helper #Ramp
+1 Commander's Plate #Protection
+1 Dawnbringer Cleric #Removal
+1 Dawn's Truce #Protection
+1 Discerning Financier #Ramp #Draw
+1 Doc Ock's Tentacles #Synergy
+1 Dragonfire Blade #Synergy
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Ensign Harry Kim, Operations #Draw
+1 Esper Sentinel #Draw
+1 Final Showdown #Wipe #Protection
+1 Flawless Maneuver #Protection
+1 Folk Hero #Draw
+1 Generous Gift #Removal
+1 Genji Glove #Finisher
+1 Hammer of Nazahn #Synergy
+1 Heroic Sacrifice #Draw
+1 Hopeful Initiate #Removal
+1 Idyllic Grange #Lands #UtilityLand
+1 Inquisitor's Flail #Synergy
+1 Knight of the White Orchid #Ramp
+1 Kozilek's Command #Removal #Ramp
+1 Lion Sash #Synergy
+1 Loran of the Third Path #Draw
+1 Loyal Warhound #Ramp
+1 Minas Tirith #Lands #UtilityLand
+1 Monumental Henge #Lands
+1 Mother of Runes #Protection
+1 Nemesis Mask #Synergy
+1 Open the Armory #Tutor
+1 Palace Jailer #Removal #Draw
+1 Path to Exile #Removal
+1 Phyrexian Vindicator #Synergy
+28 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Puresteel Paladin #Draw
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Rebuff the Wicked #Protection
+1 Reprieve #Draw
+1 Restoration Magic #Protection
+1 Saving Grace #Synergy
+1 Sejiri Shelter // Sejiri Glacier #MDFC #Protection
+1 Selfless Spirit #Protection
+1 Shadowspear #Synergy
+1 Sigarda's Aid #Synergy
+1 Snow-Covered Plains #Lands
+1 Sol Ring #Ramp
+1 Spectacular Spider-Man #Protection
+1 Spirit en-Kor #Synergy
+1 Sram, Senior Edificer #Draw
+1 Steelshaper's Gift #Tutor
+1 Stoneforge Mystic #Tutor
+1 Swiftfoot Boots #Synergy
+1 Sword of the Animist #Ramp
+1 Swords to Plowshares #Removal
+1 Thraben Charm #Removal #Finisher
+1 Trouble in Pairs #Draw
+1 Walking Ballista #Removal
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 Galadriel's Dismissal #UpgradeTarget #Synergy
+1 Pearl Medallion #UpgradeTarget #Ramp
+1 The Ozolith #UpgradeTarget #Synergy
+1 The Mind Stone #UpgradeTarget #Ramp
+1 Avacyn, Angel of Hope #UpgradeTarget #Finisher
+1 Serra Ascendant #UpgradeTarget #Synergy
+1 Land Tax #UpgradeTarget #Ramp
+1 Grand Abolisher #MetaTech #HateTech
+1 Teferi's Protection #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Giver of Runes #MetaTech #Protection
+
+CONSIDERING:
+1 Erode #VerifiedAlt #Removal
+1 Winds of Abandon #VerifiedAlt #Removal
+1 Entrapment Maneuver #VerifiedAlt #Synergy
+1 Pariah #RunnerUp #Synergy
+1 Pariah's Shield #RunnerUp #Synergy
+1 With Great Power . . . #RunnerUp #Synergy
+1 Guilty Conscience #RunnerUp #Synergy
+1 Gideon's Sacrifice #RunnerUp #Synergy
+1 Wave of Reckoning #RunnerUp #Wipe
+1 Dawnsire, Sunstar Dreadnought #RunnerUp #Synergy
+1 Entangler #RunnerUp #Synergy
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Smothering Tithe #RunnerUp #Ramp
+1 Emeria, the Sky Ruin #RunnerUp #Lands
+1 Super State #RunnerUp #Synergy
+1 Brave the Sands #RunnerUp #Synergy
+1 Angel's Trumpet #FromPrevious #Synergy
+1 Archivist of Oghma #FromPrevious #Draw
+1 Arena #FromPrevious #Lands #UtilityLand
+1 Batterskull #FromPrevious #Synergy
+1 Clever Concealment #FromPrevious #Protection
+1 Comeuppance #FromPrevious #Protection
+1 Currency Converter #FromPrevious #Ramp #Draw

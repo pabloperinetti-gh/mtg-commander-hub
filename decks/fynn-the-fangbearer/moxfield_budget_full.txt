@@ -1,0 +1,101 @@
+1 Fynn, the Fangbearer #Commander
+1 Ambush Viper #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Bloated Contaminator #Synergy
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bow of Nylea #Removal
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Cankerbloom #Removal
+1 Carnivorous Canopy #Removal
+1 Castle Garenbrig #Lands
+1 Contagion Engine #Synergy
+1 Contaminant Grafter #Ramp #Draw
+1 Deadly Recluse #Synergy
+1 Delighted Halfling #Ramp
+1 Dragon Sniper #Synergy
+1 Emerald Medallion #Ramp
+1 Evolution Sage #Synergy
+1 Fang of Shigeki #Synergy
+1 Finale of Devastation #Finisher
+29 Forest #Lands
+1 Frog Butler #Ramp
+1 Glistening Sphere #Ramp #HateTech
+1 Gnarlwood Dryad #Synergy
+1 Green Sun's Zenith #Synergy
+1 Guardian Project #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Infectious Bite #Finisher
+1 Keen Sense #Draw
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Mirkwood Spider #Synergy
+1 Moss Viper #Synergy
+1 Narnam Renegade #Synergy
+1 Nature's Claim #Removal
+1 Nightshade Dryad #Ramp
+1 Noxious Newt #Ramp
+1 Oakhame Adversary #Draw
+1 Ohran Frostfang #Draw
+1 Pendelhaven #Lands
+1 Questing Beast #Synergy
+1 Radioactive Spider #Synergy
+1 Ram Through #Finisher
+1 Return to Nature #Removal
+1 Saryth, the Viper's Fang #Synergy
+1 Shifting Woodland #Lands
+1 Sixth Sense #Draw
+1 Skullclamp #Draw
+1 Smell Fear #Synergy
+1 Sol Ring #Ramp
+1 Staff of Compleation #Removal #Ramp
+1 Sylvan Library #Synergy
+1 Tamiyo's Safekeeping #Protection
+1 Thirsting Roots #Ramp
+1 Thornweald Archer #Synergy
+1 Three Visits #Ramp
+1 Toski, Bearer of Secrets #Draw
+1 Triumph of the Hordes #Synergy
+1 Unnatural Restoration #Recursion
+1 Veil of Summer #Protection #Draw
+1 Venerated Rotpriest #Synergy
+1 Verdant Catacombs #Lands #UtilityLand
+1 Virulent Emissary #Synergy
+1 Vorinclex, Monstrous Raider #Finisher
+1 Wasteland Viper #Synergy
+1 Wild Growth #Synergy
+1 Windswept Heath #Lands #UtilityLand
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Sword of Truth and Justice #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Karn's Bastion #RunnerUp #Lands
+1 Hornet Queen #RunnerUp #Finisher
+1 Tajuru Blightblade #RunnerUp #Synergy
+1 Sedge Scorpion #RunnerUp #Synergy
+1 Access Tunnel #RunnerUp #Lands
+1 Rogue's Passage #RunnerUp #Lands
+1 Ankle Biter #RunnerUp #Synergy
+1 Inkmoth Nexus #RunnerUp #Lands
+1 Dolmen Gate #RunnerUp #Protection
+1 Ichorspit Basilisk #RunnerUp #Synergy
+1 Tyrranax Rex #RunnerUp #Finisher
+1 Lightning Greaves #RunnerUp #Synergy
+1 Worldly Tutor #RunnerUp #Tutor
+1 Bloodroot Apothecary #RunnerUp #Ramp
+1 Natural Order #RunnerUp #Synergy
+1 Hornet Nest #RunnerUp #Synergy
+1 Arachnogenesis #FromPrevious #Protection
+1 Arcane Signet #FromPrevious #Ramp
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Bane of Progress #FromPrevious #Wipe
+1 Chord of Calling #FromPrevious #Tutor
+1 Constant Mists #FromPrevious #Protection
+1 Craterhoof Behemoth #FromPrevious #Finisher

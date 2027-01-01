@@ -1,0 +1,111 @@
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Commander
+1 Accursed Marauder #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 Arcane Signet #Ramp
+1 Ayara, First of Locthwain #Draw #Finisher
+1 Bastion of Remembrance #Finisher
+1 Bitterbloom Bearer #Synergy
+1 Bitterblossom #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Blood Artist #Synergy
+1 Bloodghast #Recursion
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Bontu's Monument #Ramp #Finisher
+1 Braids, Arisen Nightmare #Draw
+1 Carrion Feeder #Synergy
+1 Castle Locthwain #Lands #UtilityLand
+1 Culling the Weak #Ramp
+1 Dark Dabbling #Draw
+1 Dark Ritual #Ramp
+1 Dash Hopes #Protection
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Diabolic Intent #Tutor
+1 Eradicator Valkyrie #Synergy
+1 Fake Your Own Death #Ramp
+1 Feed the Swarm #Removal
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Flare of Malice #Synergy
+1 Fumulus, the Infestation #Synergy
+1 Gate to Phyrexia #Removal
+1 Grave Pact #Synergy
+1 Gravecrawler #Recursion
+1 Gray Merchant of Asphodel #Finisher
+1 Infestation Sage #Synergy
+1 Innocent Blood #Synergy
+1 Jadar, Ghoulcaller of Nephalia #Synergy
+1 Jet Medallion #Ramp
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marionette Apprentice #Finisher
+1 Moseo, Vein's New Dean #Recursion
+1 Not Dead After All #Synergy
+1 Nykthos, Shrine to Nyx #Lands
+1 Ophiomancer #Synergy
+1 Pawn of Ulamog #Ramp
+1 Phyrexian Tower #Lands
+1 Pitiless Plunderer #Ramp
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Season of Loss #Draw #Finisher
+1 Serrated Scorpion #Synergy
+1 Shambling Ghast #Ramp
+1 Sheoldred's Edict #Synergy
+1 Shizo, Death's Storehouse #Lands
+1 Shredder's Technique #Removal
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Spymaster's Vault #Lands #UtilityLand
+26 Swamp #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Tecton, Malignant Ruin #Draw
+1 The Masamune #Synergy
+1 The Meathook Massacre #Finisher
+1 The Soul Stone #Ramp #Recursion
+1 Toxic Deluge #Synergy
+1 Umbral Collar Zealot #Synergy
+1 Unearth #Recursion
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Vampiric Rites #Draw
+1 Vein Ripper #Finisher
+1 Village Rites #Draw
+1 Viscera Seer #Synergy
+1 Wail of the Nim #Synergy
+1 Withering Torment #Removal
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 You Are Already Dead #Removal #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Titan's Presence #BudgetSwap #Removal
+1 Erebos, Bleak-Hearted #BudgetSwap #Removal #Draw
+1 Skirsdag High Priest #BudgetSwap #Synergy
+1 Fathom Fleet Captain #BudgetSwap #Synergy
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Necropotence #MetaTech #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+1 Drivnod, Carnage Dominus #MetaTech #Synergy
+
+CONSIDERING:
+1 Susur Secundi, Void Altar #VerifiedAlt #Lands
+1 Lake of the Dead #VerifiedAlt #Lands
+1 War Room #VerifiedAlt #Lands #UtilityLand
+1 Westvale Abbey // Ormendahl, Profane Prince #VerifiedAlt #Lands
+1 High Market #VerifiedAlt #Lands
+1 Warren Soultrader #RunnerUp #Ramp
+1 Forsaken Miner #RunnerUp #Recursion
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Reanimate #RunnerUp #Synergy
+1 Cabal Coffers #RunnerUp #Lands
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Bolas's Citadel #RunnerUp #Finisher
+1 Fleshbag Marauder #RunnerUp #Synergy
+1 Reassembling Skeleton #RunnerUp #Recursion
+1 Plaguecrafter #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Animate Dead #FromPrevious #Synergy
+1 Archfiend of Despair #FromPrevious #HateTech #Finisher
+1 Beseech the Mirror #FromPrevious #Tutor
+1 Blast Zone #FromPrevious #Lands
+1 Bloodletter of Aclazotz #FromPrevious #Synergy
+1 Bloodthirsty Conqueror #FromPrevious #Synergy
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Buried Alive #FromPrevious #Tutor

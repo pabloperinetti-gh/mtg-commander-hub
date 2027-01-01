@@ -1,0 +1,103 @@
+1 Ghalta, Primal Hunger #Commander
+1 Agonasaur Rex #Synergy
+1 Arbor Elf #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Berserk #Synergy
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Castle Garenbrig #Lands
+1 Collective Resistance #Protection #Removal
+1 Craterhoof Behemoth #Finisher
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Elder Gargaroth #Draw
+1 Elemental Bond #Draw
+1 Elvish Mystic #Ramp
+1 Emerald Medallion #Ramp
+1 Fanatic of Rhonas #Ramp
+1 Finale of Devastation #Finisher
+1 Force of Vigor #Synergy
+33 Forest #Lands
+1 Frenzied Baloth #Synergy
+1 Fyndhorn Elves #Ramp
+1 Garruk, Primal Hunter #Draw
+1 Garruk's Uprising #Draw
+1 Ghalta, Stampede Tyrant #Finisher
+1 Goreclaw, Terror of Qal Sisma #Ramp
+1 Greater Good #Draw
+1 Herd Heirloom #Ramp #Draw
+1 Heroic Intervention #Protection
+1 Hulking Raptor #Ramp
+1 Ilysian Caryatid #Ramp
+1 Kenrith's Transformation #Draw
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Tribe #Ramp
+1 Monstrous Onslaught #Synergy
+1 Nature's Claim #Removal
+1 Origin of Metalbending #Protection #Removal
+1 Outcaster Trailblazer #Ramp #Draw
+1 Overwhelming Stampede #Synergy
+1 Railway Brawler #Synergy
+1 Ram Through #Finisher
+1 Return of the Wildspeaker #Draw #Finisher
+1 Return to Nature #Removal
+1 Rhonas the Indomitable #Synergy
+1 Rishkar's Expertise #Draw
+1 Runadi, Behemoth Caller #Ramp
+1 Scavenging Ooze #Synergy
+1 Scrapshooter #Removal
+1 Selvala, Heart of the Wilds #Draw
+1 Slumbering Trudge #HateTech
+1 Smuggler's Surprise #Protection
+1 Sol Ring #Ramp
+1 Surrak, Elusive Hunter #Draw
+1 Surrak, the Hunt Caller #Synergy
+1 Sylvan Library #Synergy
+1 Tamiyo's Safekeeping #Protection
+1 The Great Henge #Ramp #Draw
+1 Topiary Stomper #Ramp
+1 Veil of Summer #Protection #Draw
+1 Wayward Swordtooth #Synergy
+1 Whiptongue Hydra #Wipe #Finisher
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Nykthos, Shrine to Nyx #UpgradeTarget #Lands
+1 Evendo, Waking Haven #UpgradeTarget #Lands #UtilityLand
+1 Badgermole Cub #UpgradeTarget #Synergy
+1 Green Sun's Zenith #UpgradeTarget #Synergy
+1 Scavenger Grounds #MetaTech #Lands #UtilityLand
+1 Bane of Progress #MetaTech #Wipe
+1 Deathgorge Scavenger #MetaTech #Synergy
+1 Shifting Ceratops #MetaTech #Protection
+
+CONSIDERING:
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Fight for the Throne #VerifiedAlt #Draw
+1 Force of Vigor #VerifiedAlt #Synergy
+1 Kozilek's Command #VerifiedAlt #Removal #Ramp
+1 Majestic Genesis #RunnerUp #Synergy
+1 Surrak and Goreclaw #RunnerUp #Finisher
+1 Tangleweave Armor #RunnerUp #Synergy
+1 Unnatural Growth #RunnerUp #Synergy
+1 The Skullspore Nexus #RunnerUp #Synergy
+1 Mosswort Bridge #RunnerUp #Lands #UtilityLand
+1 Last March of the Ents #RunnerUp #Draw
+1 Zopandrel, Hunger Dominus #RunnerUp #Finisher
+1 Cactus Preserve #RunnerUp #Lands
+1 Gwenna, Eyes of Gaea #RunnerUp #Synergy
+1 Gigantosaurus #RunnerUp #Synergy
+1 Defiler of Vigor #RunnerUp #Synergy
+1 Apex Altisaur #FromPrevious #Synergy
+1 Ashaya, Soul of the Wild #FromPrevious #Synergy
+1 Bonders' Enclave #FromPrevious #Lands #UtilityLand
+1 Chord of Calling #FromPrevious #Tutor
+1 Gaea's Gift #FromPrevious #Synergy
+1 Goldvein Hydra #FromPrevious #Ramp
+1 Grothama, All-Devouring #FromPrevious #Synergy

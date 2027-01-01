@@ -1,0 +1,110 @@
+1 Omnath, Locus of Mana #Commander
+1 Allosaurus Shepherd #Synergy
+1 Arbor Elf #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Badgermole Cub #Synergy
+1 Bear Umbra #Synergy
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Castle Garenbrig #Lands
+1 Chord of Calling #Tutor
+1 Circle of Dreams Druid #Ramp
+1 Commander's Plate #Protection
+1 Craterhoof Behemoth #Finisher
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Doubling Cube #Synergy
+1 Dryad Arbor #Lands
+1 Elvish Mystic #Ramp
+1 Emergence Zone #Lands
+1 Endurance #Synergy
+1 Evendo, Waking Haven #Lands #UtilityLand
+1 Extinguisher Battleship #Synergy
+1 Fanatic of Rhonas #Ramp
+1 Finale of Devastation #Finisher
+1 Force of Vigor #Synergy
+26 Forest #Lands
+1 Freyalise, Llanowar's Fury #Removal #Ramp
+1 Fyndhorn Elves #Ramp
+1 Gaea's Gift #Synergy
+1 Garruk's Uprising #Draw
+1 Genesis Wave #Synergy
+1 Green Sun's Zenith #Synergy
+1 Herd Heirloom #Ramp #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Hurricane #Synergy
+1 Karametra's Acolyte #Synergy
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Tribe #Ramp
+1 Mana Reflection #Synergy
+1 Nature's Claim #Removal
+1 Nykthos, Shrine to Nyx #Lands
+1 Nyxbloom Ancient #Finisher
+1 Pathbreaker Ibex #Finisher
+1 Priest of Titania #Ramp
+1 Ram Through #Finisher
+1 Return of the Wildspeaker #Draw #Finisher
+1 Rishkar's Expertise #Draw
+1 Rogue's Passage #Lands
+1 Season of Gathering #Wipe #Draw
+1 Selvala, Heart of the Wilds #Draw
+1 Shifting Woodland #Lands
+1 Smuggler's Surprise #Protection
+1 Sol Ring #Ramp
+1 Squall Line #Synergy
+1 Stone of Erech #Draw #HateTech
+1 Swiftfoot Boots #Synergy
+1 Sylvan Library #Synergy
+1 The Great Henge #Ramp #Draw
+1 Turntimber Symbiosis // Turntimber, Serpentine Wood #MDFC #Ramp
+1 Tyvar, the Pummeler #Protection #Finisher
+1 Utopia Sprawl #Synergy
+1 Veil of Summer #Protection #Draw
+1 Welcome to . . . // Jurassic Park #Ramp #Recursion
+1 Wild Growth #Synergy
+1 Winding Canyons #Lands
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+1 Yeva, Nature's Herald #Synergy
+1 Zopandrel, Hunger Dominus #Finisher
+
+SIDEBOARD:
+1 Paradise Druid #BudgetSwap #Ramp
+1 Llanowar Visionary #BudgetSwap #Ramp #Draw
+1 Reclamation Sage #BudgetSwap #Removal
+1 Collective Resistance #BudgetSwap #Protection #Removal
+1 Return to Nature #BudgetSwap #Removal
+1 Sword of Feast and Famine #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Akroma's Memorial #MetaTech #Protection
+
+CONSIDERING:
+1 Soul-Guide Lantern #VerifiedAlt #Draw
+1 The Echoverse Fulcrum #VerifiedAlt #Wipe #Draw
+1 Seedborn Muse #RunnerUp #Synergy
+1 Wilderness Reclamation #RunnerUp #Synergy
+1 Vorinclex, Voice of Hunger #RunnerUp #Ramp #Finisher
+1 Nissa, Who Shakes the World #RunnerUp #Synergy
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Worldly Tutor #RunnerUp #Tutor
+1 Lightning Greaves #RunnerUp #Synergy
+1 Zendikar Resurgent #RunnerUp #Ramp #Draw
+1 Last March of the Ents #RunnerUp #Draw
+1 Ashaya, Soul of the Wild #RunnerUp #Synergy
+1 Bighorner Rancher #RunnerUp #Synergy
+1 Eternal Witness #RunnerUp #Recursion
+1 Nature's Lore #RunnerUp #Ramp
+1 Reliquary Tower #RunnerUp #Lands
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Bonders' Enclave #FromPrevious #Lands #UtilityLand
+1 Boseiju, Who Shelters All #FromPrevious #Lands
+1 Constant Mists #FromPrevious #Protection
+1 Extraplanar Lens #FromPrevious #Synergy
+1 Ezuri's Predation #FromPrevious #Synergy
+1 Garruk, Primal Hunter #FromPrevious #Draw

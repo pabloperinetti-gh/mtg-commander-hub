@@ -1,0 +1,116 @@
+1 The Unbeatable Squirrel Girl #Commander
+1 Archdruid's Charm #Removal #Finisher
+1 Badgermole Cub #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #MDFC #Ramp
+1 Banner of Kinship #Synergy
+1 Beast Within #Removal
+1 Beastmaster Ascension #Finisher
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Castle Garenbrig #Lands
+1 Cavern of Souls #Lands
+1 Chatterstorm #Synergy
+1 Chitterspitter #Synergy
+1 Chomping Changeling #Synergy
+1 Chord of Calling #Tutor
+1 Circle of Dreams Druid #Ramp
+1 Collective Resistance #Protection #Removal
+1 Concordant Crossroads #Synergy
+1 Craterhoof Behemoth #Finisher
+1 Cryptolith Rite #Ramp
+1 Deep Forest Hermit #Synergy
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Doubling Season #Synergy
+1 Eldrazi Monument #Synergy
+1 Elvish Mystic #Ramp
+1 Endurance #Synergy
+1 Enduring Vitality #Ramp
+1 Evendo, Waking Haven #Lands #UtilityLand
+1 Fanatic of Rhonas #Ramp
+1 Finale of Devastation #Finisher
+1 Force of Vigor #Synergy
+21 Forest #Lands
+1 Formidable Speaker #Tutor
+1 Fyndhorn Elves #Ramp
+1 Green Sun's Zenith #Synergy
+1 Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun #Ramp #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Honored Dreyleader #Synergy
+1 Idol of Oblivion #Draw
+1 Jaheira, Friend of the Forest #Ramp
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Lotus Vale #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Nature's Rhythm #Tutor
+1 Nykthos, Shrine to Nyx #Lands
+1 Oakhollow Village #Lands
+1 Ohran Frostfang #Draw
+1 Parallel Lives #Synergy
+1 Return of the Wildspeaker #Draw #Finisher
+1 Scurry of Squirrels #Synergy
+1 Season of Gathering #Wipe #Draw
+1 Second Harvest #Synergy
+1 Shamanic Revelation #Draw
+1 Shang-Chi, Master of Kung Fu #Synergy
+1 Shifting Woodland #Lands
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Spider-Ham, Peter Porker #Synergy
+1 Springleaf Parade #Ramp
+1 Squirrel Mob #Synergy
+1 Squirrel Sovereign #Synergy
+1 Swarmyard #Lands
+1 Sylvan Library #Synergy
+1 Thornvault Forager #Ramp
+1 Thousand-Year Elixir #Synergy
+1 Three Tree City #Lands #UtilityLand
+1 Tippy-Toe, Terrific Partner #Draw
+1 Toski, Bearer of Secrets #Draw
+1 Turntimber Symbiosis // Turntimber, Serpentine Wood #MDFC #Ramp
+1 Veil of Summer #Protection #Draw
+1 Verdant Command #Protection
+1 Walking Ballista #Removal
+1 Wild Growth #Synergy
+1 Wrap in Vigor #Synergy
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Gingerbread Cabin #BudgetSwap #Lands
+1 Sowing Mycospawn #BudgetSwap #Ramp
+1 Return to Nature #BudgetSwap #Removal
+1 Vexing Bauble #BudgetSwap #Draw
+1 Pawpatch Formation #BudgetSwap #Removal #Draw
+1 The One Ring #MetaTech #Protection #Draw
+1 Bushy Bodyguard #MetaTech #Synergy
+1 Treetop Sentries #MetaTech #Draw
+1 Akroma's Memorial #MetaTech #Protection
+
+CONSIDERING:
+1 Lazotep Quarry #VerifiedAlt #Lands #UtilityLand
+1 Village Elder #VerifiedAlt #Synergy
+1 Fountainport #VerifiedAlt #Lands #UtilityLand
+1 Masked Vandal #VerifiedAlt #Removal
+1 Steel Hellkite #VerifiedAlt #Finisher
+1 Earthcraft #RunnerUp #Synergy
+1 Supportive Parents #RunnerUp #Ramp
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Worldly Tutor #RunnerUp #Tutor
+1 Seedborn Muse #RunnerUp #Synergy
+1 Squirrel Nest #RunnerUp #Synergy
+1 Lightning Greaves #RunnerUp #Synergy
+1 Ivy Lane Denizen #RunnerUp #Synergy
+1 Scurry Oak #RunnerUp #Synergy
+1 Crop Rotation #RunnerUp #Ramp
+1 Altar of the Brood #FromPrevious #Synergy
+1 Arbor Elf #FromPrevious #Synergy
+1 Beast Whisperer #FromPrevious #Draw
+1 Call Damage Control #FromPrevious #Recursion
+1 Cultivate #FromPrevious #Ramp
+1 Deranged Hermit #FromPrevious #Synergy
+1 Deserted Temple #FromPrevious #Lands
