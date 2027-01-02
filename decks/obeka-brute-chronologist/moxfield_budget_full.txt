@@ -1,0 +1,141 @@
+1 Obeka, Brute Chronologist #Commander
+1 An Offer You Can't Refuse #Protection
+1 Apprentice Necromancer #Recursion
+1 Araumi of the Dead Tide #Recursion
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Archon of Cruelty #Draw #Finisher
+1 Blazemire Verge #Lands
+1 Blood Crypt #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Cascade Bluffs #Lands
+1 Castle Locthwain #Lands #UtilityLand
+1 Chaos Warp #Synergy
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Darkwater Catacombs #Lands
+1 Dimir Signet #Ramp
+1 Electroduplicate #Recursion
+1 Emperor of Bones #Synergy
+1 Exotic Orchard #Lands
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki #Ramp
+1 Faithless Looting #Draw #Recursion
+1 Feldon of the Third Path #Synergy
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Ferrous Lake #Lands
+1 Final Fortune #Finisher
+1 Flame of Anor #Removal
+1 Flameshadow Conjuring #Synergy
+1 Force of Negation #Protection
+1 Full Throttle #Synergy
+1 Glimmervoid #Lands
+1 Gloomlake Verge #Lands
+1 Glorious End #Synergy
+1 Goldlust Triad #Ramp
+1 Graven Cairns #Lands
+1 Gray and Adira, Forever Joined #Synergy
+1 Gray Merchant of Asphodel #Finisher
+1 Ideas Unbound #Draw
+1 Impact Tremors #Synergy
+1 Island #Lands
+1 Izzet Charm #Protection #Removal
+1 Izzet Signet #Ramp
+1 Jaxis, the Troublemaker #Draw
+1 Kefka, Court Mage // Kefka, Ruler of Ruin #Draw
+1 Kokusho, the Evening Star #Finisher
+1 Lavaspur Boots #Synergy
+1 Luxury Suite #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 March of Swirling Mist #Protection
+1 Molten Gatekeeper #Recursion
+1 Morphic Pool #Lands
+1 Mount Doom #Lands
+2 Mountain #Lands
+1 Mulldrifter #Draw
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Polluted Delta #Lands #UtilityLand
+1 Purphoros, God of the Forge #Synergy
+1 Rakdos Charm #Wipe #HateTech
+1 Rakdos Signet #Ramp
+1 Reanimate #Synergy
+1 Red Elemental Blast #Protection
+1 Redoubled Stormsinger #Synergy
+1 Reflecting Pool #Lands
+1 Riverpyre Verge #Lands
+1 Saheeli, the Sun's Brilliance #Synergy
+1 Scourge of the Throne #Finisher
+1 Shadowblood Ridge #Lands
+1 Shimmer Dragon #Draw #Finisher
+1 Shivan Reef #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Slip Out the Back #Synergy
+1 Sol Ring #Ramp
+1 Soul-Guide Lantern #Draw
+1 Starting Town #Lands
+1 Starwinder #Synergy
+1 Steam Vents #Lands
+1 Sulfur Falls #Lands
+1 Sulfurous Springs #Lands
+1 Sundial of the Infinite #Synergy
+1 Sunken Hollow #Lands
+2 Swamp #Lands
+1 Swan Song #Protection
+1 Swiftfoot Boots #Synergy
+1 Talisman of Creativity #Ramp
+1 Talisman of Dominance #Ramp
+1 Talisman of Indulgence #Ramp
+1 Tannuk, Steadfast Second #Synergy
+1 The Master, Multiplied #Synergy
+1 Training Center #Lands
+1 Underground River #Lands
+1 Untimely Malfunction #Protection #Removal
+1 Vandalblast #Removal
+1 Watery Grave #Lands
+1 Weftstalker Ardent #Synergy
+1 Will Riker, First in the Field #Synergy
+1 Withering Torment #Removal
+
+SIDEBOARD:
+1 Underground Sea #UpgradeTarget #Lands
+1 Volcanic Island #UpgradeTarget #Lands
+1 Badlands #UpgradeTarget #Lands
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Hexing Squelcher #UpgradeTarget #Synergy
+1 Minamo, School at Water's Edge #UpgradeTarget #Lands
+1 Quantum Riddler #UpgradeTarget #Draw
+1 Lotus Petal #UpgradeTarget #Ramp
+1 Karlach, Fury of Avernus #UpgradeTarget #Synergy
+1 Sneak Attack #UpgradeTarget #Synergy
+1 Mimic Vat #MetaTech #Synergy
+1 Underworld Breach #MetaTech #Recursion
+1 Amphin Mutineer #MetaTech #Recursion
+1 Foggy Swamp Visions #MetaTech #Synergy
+
+CONSIDERING:
+1 Pact of Negation #VerifiedAlt #Protection
+1 Overload #VerifiedAlt #Removal
+1 Last Chance #RunnerUp #Finisher
+1 Warrior's Oath #RunnerUp #Finisher
+1 Kiki-Jiki, Mirror Breaker #RunnerUp #Synergy
+1 Lightning Greaves #RunnerUp #Synergy
+1 Isochron Scepter #RunnerUp #Synergy
+1 Hellkite Courser #RunnerUp #Finisher
+1 Xander's Lounge #RunnerUp #Lands
+1 Deflecting Swat #RunnerUp #Synergy
+1 Come Back Wrong #RunnerUp #Removal
+1 Psychic Vortex #RunnerUp #Draw
+1 Rhystic Study #RunnerUp #Draw
+1 Fierce Guardianship #RunnerUp #Protection
+1 Demonic Tutor #RunnerUp #Tutor
+1 Ilharg, the Raze-Boar #RunnerUp #Synergy
+1 Alchemist's Gambit #FromPrevious #Finisher
+1 Archfiend of Despair #FromPrevious #HateTech #Finisher
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Baleful Strix #FromPrevious #Draw
+1 Black Market Connections #FromPrevious #Ramp #Draw
+1 Blasphemous Act #FromPrevious #Synergy
+1 Blightstep Pathway // Searstep Pathway #FromPrevious #Lands
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand

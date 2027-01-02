@@ -1,0 +1,130 @@
+1 Betor, Kin to All #Commander
+1 Akroma's Will #Protection #Finisher
+1 Ancient Lumberknot #Synergy
+1 Anguished Unmaking #Removal
+1 Arbor Adherent #Ramp
+1 Arboreal Grazer #Ramp
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Assault Formation #Synergy
+1 Axebane Guardian #Synergy
+1 Bayou #Lands
+1 Bedrock Tortoise #Synergy
+1 Birds of Paradise #Ramp
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Carven Caryatid #Draw
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Crashing Drawbridge #Synergy
+1 Crystal Barricade #Synergy
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Despark #Removal
+1 Doran, Besieged by Time #Synergy
+1 Doran, the Siege Tower #Synergy
+1 Esper Sentinel #Draw
+1 Exotic Orchard #Lands
+1 Expel the Interlopers #Wipe
+1 Faeburrow Elder #Ramp
+1 Fanatic of Rhonas #Ramp
+1 Farseek #Ramp
+1 Fecund Greenshell #Draw #Finisher
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Felothar the Steadfast #Draw
+1 Firemane Commando #Draw
+1 Flawless Maneuver #Protection
+1 Flumph #Draw
+4 Forest #Lands
+1 Godless Shrine #Lands
+1 Great Forest Druid #Ramp
+1 Guardian Project #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Huatli, the Sun's Heart #Synergy
+1 Hushwood Verge #Lands
+1 Ikra Shidiqi, the Usurper #Synergy
+1 Indomitable Ancients #Synergy
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Nature's Lore #Ramp
+1 Ohran Frostfang #Draw
+1 Overgrown Battlement #Ramp
+1 Overgrown Farmland #Lands
+1 Overgrown Tomb #Lands
+1 Path to Exile #Removal
+4 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Rammas Echor, Ancient Shield #Draw
+1 Rampart Architect #Ramp
+1 Retaliate #Wipe
+1 Savannah #Lands
+1 Scrubland #Lands
+1 Sol Ring #Ramp
+1 Stoneskin #Synergy
+2 Swamp #Lands
+1 Swords to Plowshares #Removal
+1 Sylvan Caryatid #Ramp
+1 Temple Garden #Lands
+1 The Walls of Ba Sing Se #Finisher
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Tree of Perdition #Synergy
+1 Tree of Redemption #Synergy
+1 Undergrowth Stadium #Lands
+1 Vault of Champions #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vigorbloom Charm #Protection #Draw
+1 Walking Bulwark #Synergy
+1 Wall of Blossoms #Draw
+1 Wall of Omens #Draw
+1 Wall of Roots #Ramp
+1 Wastewood Verge #Lands
+1 Weathered Sentinels #Protection
+1 Welcoming Vampire #Draw
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Desolate Mire #BudgetSwap #Lands
+1 Viridescent Bog #BudgetSwap #Lands
+1 Twilight Mire #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Beast Within #BudgetSwap #Removal
+1 Dragonlord Dromoka #MetaTech #HateTech #Finisher
+1 Teferi's Protection #MetaTech #Protection
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Archfiend of Despair #MetaTech #HateTech #Finisher
+
+CONSIDERING:
+1 Bugenhagen, Wise Elder #VerifiedAlt #Ramp #Draw
+1 Veil of Summer #VerifiedAlt #Protection #Draw
+1 Dawn's Truce #VerifiedAlt #Protection
+1 Gluntch, the Bestower #VerifiedAlt #Ramp #Draw
+1 Gideon's Triumph #VerifiedAlt #Synergy
+1 Bloodletter of Aclazotz #RunnerUp #Synergy
+1 Last March of the Ents #RunnerUp #Draw
+1 Indatha Triome #RunnerUp #Lands
+1 Ghalta the Immovable #RunnerUp #Synergy
+1 Jaws of Defeat #RunnerUp #Synergy
+1 Zopandrel, Hunger Dominus #RunnerUp #Finisher
+1 Canopy Gargantuan #RunnerUp #Finisher
+1 Tower Defense #RunnerUp #Synergy
+1 Wound Reflection #RunnerUp #Finisher
+1 Baldin, Century Herdmaster #RunnerUp #Finisher
+1 Unnatural Growth #RunnerUp #Synergy
+1 Abzan Beastmaster #FromPrevious #Draw
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Avacyn's Pilgrim #FromPrevious #Ramp
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Blind Obedience #FromPrevious #Synergy

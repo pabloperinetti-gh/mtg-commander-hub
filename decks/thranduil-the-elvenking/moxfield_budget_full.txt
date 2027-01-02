@@ -1,0 +1,139 @@
+1 Thranduil, the Elvenking #Commander
+1 Abrupt Decay #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 An Offer You Can't Refuse #Protection
+1 Arbor Elf #Synergy
+1 Arcane Denial #Protection #Draw
+1 Artificial Anomaly #Lands
+1 Assassin's Trophy #Removal
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Beast Whisperer #Draw
+1 Birds of Paradise #Ramp
+1 Bloom Tender #Ramp
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Breeding Pool #Lands
+1 Buried Alive #Tutor
+1 Cavern of Souls #Lands
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Dawnhand Dissident #Synergy
+1 Deadly Rollick #Removal
+1 Deathrite Shaman #Removal #Ramp
+1 Deepwood Denizen #Draw
+1 Devoted Druid #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Elrond, Moon-Reader #Draw
+1 Elves of Deep Shadow #Ramp
+1 Elvish Archdruid #Ramp
+1 Elvish Mystic #Ramp
+1 Elvish Warmaster #Synergy
+1 Endurance #Synergy
+1 Exotic Orchard #Lands
+1 Ezuri, Renegade Leader #Finisher
+1 Fauna Shaman #Tutor
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Flooded Grove #Lands
+3 Forest #Lands
+1 Formidable Speaker #Tutor
+1 Fyndhorn Elves #Ramp
+1 Giant's Boulder #Removal #Ramp
+1 Glissa Sunslayer #Removal #Draw
+1 Golgari Charm #Wipe
+1 Harmonized Crescendo #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 High Perfect Morcant #Synergy
+1 Hinterland Harbor #Lands
+1 Immaculate Magistrate #Synergy
+1 Incubation Druid #Ramp
+1 Iron-Shield Elf #Protection
+1 Island #Lands
+1 Kishla Village #Lands
+1 Leaf-Crowned Visionary #Draw
+1 Legolas Greenleaf #Draw
+1 Legolas's Quick Reflexes #Finisher
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Lluwen, Imperfect Naturalist #Synergy
+1 Maralen, Fae Ascendant #Synergy
+1 March of Swirling Mist #Protection
+1 Marwyn, the Nurturer #Synergy
+1 Marwyn, the Preserver #Recursion
+1 Morphic Pool #Lands
+1 Mystic Remora #Draw
+1 Nurturing Peatland #Lands #UtilityLand
+1 Overflowing Basin #Lands
+1 Overgrown Tomb #Lands
+1 Paradise Druid #Ramp
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Titania #Ramp
+1 Quirion Ranger #Synergy
+1 Reclamation Sage #Removal
+1 Reflecting Pool #Lands
+1 Rejuvenating Springs #Lands
+1 Selfless Safewright #Protection
+1 Selvala, Heart of the Wilds #Draw
+1 Silvan Reveler #Draw #Recursion
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Stubborn Denial #Protection
+1 Swamp #Lands
+1 Swan Song #Protection
+1 The Grey Havens #Lands
+1 Thranduil, Sindarin Liege // Silvan Rally #Synergy
+1 Twilight Mire #Lands
+1 Tyvar, Jubilant Brawler #Recursion
+1 Underground River #Lands
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Viridescent Bog #Lands
+1 Waterlogged Grove #Lands #UtilityLand
+1 Watery Grave #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Witherbloom Charm #Removal #Draw
+1 Woodland Weavemaster #Synergy
+1 Yavimaya Coast #Lands
+1 Zameck Guildmage #Draw
+
+SIDEBOARD:
+1 Underground Sea #UpgradeTarget #Lands
+1 Tropical Island #UpgradeTarget #Lands
+1 Bayou #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Allosaurus Shepherd #UpgradeTarget #Synergy
+1 Badgermole Cub #UpgradeTarget #Synergy
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Otawara, Soaring City #UpgradeTarget #Lands #UtilityLand
+1 Sylvan Library #UpgradeTarget #Synergy
+1 Delighted Halfling #UpgradeTarget #Ramp
+1 Yavimaya, Cradle of Growth #UpgradeTarget #Lands
+1 Trystan, Callous Cultivator // Trystan, Penitent Culler #MetaTech #Finisher
+1 The One Ring #MetaTech #Protection #Draw
+1 Force of Negation #MetaTech #Protection
+1 Thranduil's Decree #MetaTech #Protection
+
+CONSIDERING:
+1 Collective Resistance #VerifiedAlt #Protection #Removal
+1 Origin of Metalbending #VerifiedAlt #Protection #Removal
+1 Return to Nature #VerifiedAlt #Removal
+1 Entomb #RunnerUp #Tutor
+1 Staff of Domination #RunnerUp #Draw
+1 Thousand-Year Elixir #RunnerUp #Synergy
+1 Tyvar, the Pummeler #RunnerUp #Protection #Finisher
+1 Lathril, Blade of the Elves #RunnerUp #Finisher
+1 Circle of Dreams Druid #RunnerUp #Ramp
+1 Prime Speaker Vannifar #RunnerUp #Tutor
+1 Rhystic Study #RunnerUp #Draw
+1 Wirewood Lodge #RunnerUp #Lands
+1 Dark Ritual #RunnerUp #Ramp
+1 Demonic Tutor #RunnerUp #Tutor
+1 Abomination of Llanowar #RunnerUp #Synergy
+1 Arcane Signet #RunnerUp #Ramp
+1 Agatha's Soul Cauldron #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Brawn #FromPrevious #Synergy
+1 Chord of Calling #FromPrevious #Tutor

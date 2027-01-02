@@ -1,0 +1,142 @@
+1 Obeka, Splitter of Seconds #Commander
+1 Sol Ring #Ramp
+1 Arcane Signet #Ramp
+1 Talisman of Dominance #Ramp
+1 Talisman of Creativity #Ramp
+1 Talisman of Indulgence #Ramp
+1 The Soul Stone #Ramp #Recursion
+1 Smaug the Magnificent #Ramp #Finisher
+1 Ragavan, Nimble Pilferer #Ramp
+1 Generous Plunderer #Ramp
+1 Faerie Mastermind #Draw
+1 Creeping Bloodsucker #Synergy
+1 Professional Face-Breaker #Ramp #Draw
+1 Grim Hireling #Removal #Ramp
+1 Twilight Prophet #Finisher
+1 Ravenloft Adventurer #Synergy
+1 Bonehoard Dracosaur #Ramp #Draw
+1 Goldspan Dragon #Ramp
+1 Skyline Despot #Draw #Finisher
+1 Sphinx of the Second Sun #Finisher
+1 Court of Ambition #Draw #Finisher
+1 Court of Embereth #Draw
+1 Court of Locthwain #Draw
+1 Court of Vantress #Draw
+1 Court of Cunning #Draw
+1 As Foretold #Synergy
+1 Super Intelligence #Synergy
+1 Bitterblossom #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Thopter Spy Network #Draw
+1 Frostcliff Siege #Draw #Finisher
+1 Dragonfire Blade #Synergy
+1 Brotherhood Regalia #Synergy
+1 Winged Boots #Synergy
+1 Swiftfoot Boots #Synergy
+1 Mithril Coat #Synergy
+1 Ring of Valkas #Synergy
+1 Ring of Evos Isle #Protection
+1 Ring of Xathrid #Synergy
+1 Fireshrieker #Finisher
+1 Genji Glove #Finisher
+1 Buster Sword #Draw
+1 Mjölnir, Hammer of Thor #Synergy
+1 The Reaver Cleaver #Ramp
+1 Profane Tutor #Tutor
+1 Deflecting Swat #Synergy
+1 Deadly Rollick #Removal
+1 Swan Song #Protection
+1 An Offer You Can't Refuse #Protection
+1 Stubborn Denial #Protection
+1 Arcane Denial #Protection #Draw
+1 Drown in the Loch #Protection #Removal
+1 Slip Out the Back #Synergy
+1 March of Swirling Mist #Protection
+1 Change of Plans #Protection #Draw
+1 Withering Torment #Removal
+1 Rakdos Charm #Wipe #HateTech
+1 Untimely Malfunction #Protection #Removal
+1 Resculpt #Removal
+1 Vandalblast #Removal
+1 Toxic Deluge #Synergy
+1 Fire Covenant #Synergy
+1 Underground Sea #Lands
+1 Volcanic Island #Lands
+1 Badlands #Lands
+1 Watery Grave #Lands
+1 Steam Vents #Lands
+1 Blood Crypt #Lands
+1 Morphic Pool #Lands
+1 Training Center #Lands
+1 Luxury Suite #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Bloodstained Mire #Lands #UtilityLand
+1 Scalding Tarn #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Marsh Flats #Lands #UtilityLand
+1 Command Tower #Lands
+1 Exotic Orchard #Lands
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Starting Town #Lands
+1 Reflecting Pool #Lands
+1 Underground River #Lands
+1 Sulfurous Springs #Lands
+1 Shivan Reef #Lands
+1 Mount Doom #Lands
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Shizo, Death's Storehouse #Lands
+1 Ni'Var Science Academy #Lands
+1 Rogue's Passage #Lands
+1 Island #Lands
+1 Swamp #Lands
+1 Mountain #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sea Gate Restoration // Sea Gate, Reborn #MDFC #Ramp
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass #MDFC #Ramp
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+
+SIDEBOARD:
+1 Sulfur Falls #BudgetSwap #Lands
+1 Drowned Catacomb #BudgetSwap #Lands
+1 Dragonskull Summit #BudgetSwap #Lands
+1 Sol Talisman #BudgetSwap #Ramp
+1 Grenzo, Havoc Raiser #BudgetSwap #Synergy
+1 Cascade Bluffs #BudgetSwap #Lands
+1 Smoldering Marsh #BudgetSwap #Lands
+1 Ferrous Lake #BudgetSwap #Lands
+1 Sarevok's Tome #BudgetSwap #Ramp
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Sunken Ruins #BudgetSwap #Lands
+1 Shipwreck Marsh #BudgetSwap #Lands
+1 Sword of Feast and Famine #MetaTech #Protection
+1 Quakebringer #MetaTech #HateTech
+1 Conqueror's Flail #MetaTech #HateTech
+
+CONSIDERING:
+1 Circular Logic #VerifiedAlt #Protection
+1 Overload #VerifiedAlt #Removal
+1 Countervailing Winds #VerifiedAlt #Protection
+1 Prismari Command #VerifiedAlt #Removal
+1 Court of Ire #RunnerUp #Removal #Draw
+1 Replicating Ring #RunnerUp #Ramp
+1 Mechanized Production #RunnerUp #Finisher
+1 Plargg and Nassari #RunnerUp #Synergy
+1 Xander's Lounge #RunnerUp #Lands
+1 Dragonmaster Outcast #RunnerUp #Synergy
+1 Extravagant Replication #RunnerUp #Synergy
+1 Aqueous Form #RunnerUp #Synergy
+1 Phyrexian Arena #RunnerUp #Draw
+1 Thassa, God of the Sea #RunnerUp #Synergy
+1 Silent Arbiter #RunnerUp #Synergy
+1 Paradox Haze #RunnerUp #Synergy
+1 Access Tunnel #FromPrevious #Lands
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Ancestral Vision #FromPrevious #Synergy
+1 Arena of Glory #FromPrevious #Lands
+1 Bedevil #FromPrevious #Removal
+1 Bitterbloom Bearer #FromPrevious #Synergy
+1 Blackblade Reforged #FromPrevious #Synergy

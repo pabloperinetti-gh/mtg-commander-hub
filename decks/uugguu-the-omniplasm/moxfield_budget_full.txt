@@ -1,0 +1,139 @@
+1 Uugguu, the Omniplasm #Commander
+1 Acidic Slime #Removal
+1 An Offer You Can't Refuse #Protection
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Artistic Refusal #Protection #Draw
+1 Assassin's Trophy #Removal
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Beastmaster Ascension #Finisher
+1 Biogenic Ooze #Synergy
+1 Biowaste Blob #Synergy
+1 Birds of Paradise #Ramp
+1 Blood Artist #Synergy
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Breeding Pool #Lands
+1 Cauldron of Essence #Recursion #Finisher
+1 Chomping Changeling #Synergy
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Culling Ritual #Ramp
+1 Darkwater Catacombs #Lands
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Deathrite Shaman #Removal #Ramp
+1 Eldritch Evolution #Tutor
+1 Elves of Deep Shadow #Ramp
+1 Elvish Mystic #Ramp
+1 Exotic Orchard #Lands
+1 Fake Your Own Death #Ramp
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Flooded Grove #Lands
+2 Forest #Lands
+1 Fyndhorn Elves #Ramp
+1 Glasspool Mimic // Glasspool Shore #MDFC #Ramp
+1 Green Slime #Protection
+1 Guardian Project #Draw
+1 Harmonized Crescendo #Draw
+1 Heroic Intervention #Protection
+2 Island #Lands
+1 Kinetic Ooze #Draw
+1 Lazotep Quarry #Lands #UtilityLand
+1 Llanowar Elves #Ramp
+1 Llanowar Wastes #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 March of Swirling Mist #Protection
+1 March of the World Ooze #Synergy
+1 Masked Vandal #Removal
+1 Mirror Image #Synergy
+1 Mockingbird #Synergy
+1 Mutable Explorer #Synergy
+1 Mystic Remora #Draw
+1 Naga Fleshcrafter #Synergy
+1 Nature's Lore #Ramp
+1 Neoform #Tutor
+1 Nurturing Peatland #Lands #UtilityLand
+1 Omni-Changeling #Synergy
+1 Overflowing Basin #Lands
+1 Overgrown Tomb #Lands
+1 Overwhelming Stampede #Synergy
+1 Phantasmal Image #Synergy
+1 Phyrexian Metamorph #Synergy
+1 Phyrexian Tower #Lands
+1 Plumb the Forbidden #Draw
+1 Polluted Delta #Lands #UtilityLand
+1 Prime Speaker Vannifar #Tutor
+1 Reflecting Pool #Lands
+1 Rejuvenating Springs #Lands
+1 Return of the Wildspeaker #Draw #Finisher
+1 Saw in Half #Removal
+1 Scavenging Ooze #Synergy
+1 Selfless Safewright #Protection
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Springleaf Parade #Ramp
+1 Sunken Ruins #Lands
+3 Swamp #Lands
+1 Swan Song #Protection
+1 Three Visits #Ramp
+1 Transcendent Message #Draw
+1 Triumph of the Hordes #Synergy
+1 Twilight Mire #Lands
+1 Underground River #Lands
+1 Undergrowth Stadium #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Victimize #Synergy
+1 Village Rites #Draw
+1 Viridescent Bog #Lands
+1 Viscera Seer #Synergy
+1 Warren Soultrader #Ramp
+1 Waterlogged Grove #Lands #UtilityLand
+1 Watery Grave #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Yavimaya Coast #Lands
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Underground Sea #UpgradeTarget #Lands
+1 Tropical Island #UpgradeTarget #Lands
+1 Bayou #UpgradeTarget #Lands
+1 Roaming Throne #UpgradeTarget #Synergy
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Cavern of Souls #UpgradeTarget #Lands
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Otawara, Soaring City #UpgradeTarget #Lands #UtilityLand
+1 Sylvan Library #UpgradeTarget #Synergy
+1 Morphic Pool #UpgradeTarget #Lands
+1 Yavimaya, Cradle of Growth #UpgradeTarget #Lands
+1 Uchuulon #MetaTech #Synergy
+1 The Mimeoplasm #MetaTech #Synergy
+1 Mimeoplasm, Revered One #MetaTech #Synergy
+1 Slime Against Humanity #MetaTech #Synergy
+
+CONSIDERING:
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Flesh Duplicate #RunnerUp #Synergy
+1 Clever Impersonator #RunnerUp #Synergy
+1 Three Tree City #RunnerUp #Lands #UtilityLand
+1 Reanimate #RunnerUp #Synergy
+1 Ashnod's Altar #RunnerUp #Ramp
+1 Stunt Double #RunnerUp #Synergy
+1 Acidic Slime #RunnerUp #Removal
+1 Parallel Lives #RunnerUp #Synergy
+1 Gelatinous Cube #RunnerUp #Synergy
+1 Mitotic Slime #RunnerUp #Synergy
+1 Doubling Season #RunnerUp #Synergy
+1 Clone #RunnerUp #Synergy
+1 Green Slime #RunnerUp #Protection
+1 Aeve, Progenitor Ooze #RunnerUp #Synergy
+1 Adrix and Nev, Twincasters #RunnerUp #Synergy
+1 Abrupt Decay #FromPrevious #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Altar of Dementia #FromPrevious #Synergy
+1 Animate Dead #FromPrevious #Synergy
+1 Arcane Adaptation #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Birthing Pod #FromPrevious #Tutor

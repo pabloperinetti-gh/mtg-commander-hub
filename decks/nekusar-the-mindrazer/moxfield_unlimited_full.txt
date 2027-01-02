@@ -1,0 +1,141 @@
+1 Nekusar, the Mindrazer #Commander
+1 Aetherflux Reservoir #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 An Offer You Can't Refuse #Protection
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Artist's Talent #Ramp #Draw
+1 Badlands #Lands
+1 Black Waltz No. 3 #Synergy
+1 Blazemire Verge #Lands
+1 Blood Crypt #Lands
+1 Bloodchief Ascension #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Change of Plans #Protection #Draw
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Dark Deal #Synergy
+1 Dark Ritual #Ramp
+1 Dimir Signet #Ramp
+1 Exotic Orchard #Lands
+1 Exsanguinate #Finisher
+1 Faerie Mastermind #Draw
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Fiery Inscription #Synergy
+1 Flame of Anor #Removal
+1 Force of Negation #Protection
+1 Gloomlake Verge #Lands
+1 Graven Cairns #Lands
+1 Harmonic Prodigy #Synergy
+1 Hexing Squelcher #Synergy
+2 Island #Lands
+1 Izzet Signet #Ramp
+1 Jace's Archivist #Synergy
+1 Kess, Dissident Mage #Recursion
+1 Kozilek's Command #Removal #Ramp
+1 Kuja, Genome Sorcerer // Trance Kuja, Fate Defied #Synergy
+1 Liliana's Caress #Synergy
+1 Lotus Petal #Ramp
+1 Luxury Suite #Lands
+1 Magus of the Wheel #Synergy
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Mana Confluence #Lands
+1 March of Swirling Mist #Protection
+1 Molten Psyche #Synergy
+1 Morphic Pool #Lands
+1 Mount Doom #Lands
+1 Mountain #Lands
+1 Negate #Protection
+1 Nin, the Pain Artist #Synergy
+1 Niv-Mizzet, the Firemind #Removal #Draw
+1 Not Dead After All #Synergy
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Polluted Delta #Lands #UtilityLand
+1 Rakdos Charm #Wipe #HateTech
+1 Rakdos Signet #Ramp
+1 Razorkin Needlehead #Synergy
+1 Reflecting Pool #Lands
+1 Riverpyre Verge #Lands
+1 Scalding Tarn #Lands #UtilityLand
+1 Sea Gate Restoration // Sea Gate, Reborn #MDFC #Ramp
+1 Shark Typhoon #Synergy
+1 Sheoldred, the Apocalypse #Draw
+1 Shivan Reef #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Slip Out the Back #Synergy
+1 Sol Ring #Ramp
+1 Sorcerer Class #Ramp #Draw
+1 Soul-Guide Lantern #Draw
+1 Spiteful Visions #Synergy
+1 Starting Town #Lands
+1 Steam Vents #Lands
+1 Sulfurous Springs #Lands
+1 Sunken Ruins #Lands
+2 Swamp #Lands
+1 Swan Song #Protection
+1 Talisman of Creativity #Ramp
+1 Talisman of Dominance #Ramp
+1 Talisman of Indulgence #Ramp
+1 Teferi's Puzzle Box #Synergy
+1 Torment of Hailfire #Finisher
+1 Toxic Deluge #Synergy
+1 Training Center #Lands
+1 Underground River #Lands
+1 Underground Sea #Lands
+1 Underworld Dreams #Synergy
+1 Untimely Malfunction #Protection #Removal
+1 Vandalblast #Removal
+1 Vivi Ornitier #Synergy
+1 Volcanic Island #Lands
+1 Warlock Class #Draw #Finisher
+1 Waste Not #Ramp #Draw
+1 Watery Grave #Lands
+1 Wheel of Fortune #Synergy
+1 Wheel of Misfortune #Finisher
+1 Windfall #Synergy
+1 Winds of Change #Synergy
+1 Withering Torment #Removal
+
+SIDEBOARD:
+1 Cascading Cataracts #BudgetSwap #Lands
+1 Glimmervoid #BudgetSwap #Lands
+1 Drowned Catacomb #BudgetSwap #Lands
+1 Irencrag Pyromancer #BudgetSwap #Removal
+1 Whispering Madness #BudgetSwap #Synergy
+1 Baral, Chief of Compliance #BudgetSwap #Ramp #Draw
+1 Shadowblood Ridge #BudgetSwap #Lands
+1 Smoldering Marsh #BudgetSwap #Lands
+1 Malevolent Hermit // Benevolent Geist #BudgetSwap #Protection
+1 Ferrous Lake #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Time Spiral #MetaTech #Synergy
+1 Underworld Breach #MetaTech #Recursion
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Valgavoth, Harrower of Souls #VerifiedAlt #Draw
+1 Rankle, Master of Pranks #VerifiedAlt #Synergy
+1 Kefka, Court Mage // Kefka, Ruler of Ruin #VerifiedAlt #Draw
+1 Dragon Mage #VerifiedAlt #Finisher
+1 Scrawling Crawler #RunnerUp #Synergy
+1 Orcish Bowmasters #RunnerUp #Removal
+1 Echo of Eons #RunnerUp #Recursion
+1 Wheel and Deal #RunnerUp #Draw
+1 Kederekt Parasite #RunnerUp #Synergy
+1 Fate Unraveler #RunnerUp #Synergy
+1 Reforge the Soul #RunnerUp #Synergy
+1 Howling Mine #RunnerUp #Synergy
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Ghyrson Starn, Kelermorph #RunnerUp #Synergy
+1 Timetwister #RunnerUp #Synergy
+1 Peer into the Abyss #RunnerUp #Synergy
+1 Baleful Strix #FromPrevious #Draw
+1 Blasphemous Act #FromPrevious #Synergy
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Cephalid Coliseum #FromPrevious #Lands
+1 Collective Restraint #FromPrevious #Synergy
+1 Damnation #FromPrevious #Wipe
+1 Deflecting Swat #FromPrevious #Synergy
+1 Disrupt Decorum #FromPrevious #Synergy

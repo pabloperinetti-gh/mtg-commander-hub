@@ -1,0 +1,135 @@
+1 Anikthea, Hand of Erebos #Commander
+1 Akroma's Will #Protection #Finisher
+1 Anguished Unmaking #Removal
+1 Anointed Procession #Synergy
+1 Argothian Enchantress #Draw
+1 Assassin's Trophy #Removal
+1 Bayou #Lands
+1 Birds of Paradise #Ramp
+1 Bleachbone Verge #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boon of the Spirit Realm #Synergy
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Caretaker's Talent #Draw
+1 Cemetery Tampering #Synergy
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Composer of Spring #Ramp
+1 Dawn's Truce #Protection
+1 Deadly Rollick #Removal
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Destiny Spinner #Finisher
+1 Doomwake Giant #Synergy
+1 Doubling Season #Synergy
+1 Eidolon of Blossoms #Draw
+1 Elemental Bond #Draw
+1 Elspeth, Storm Slayer #Removal
+1 Enchantress's Presence #Draw
+1 Enduring Vitality #Ramp
+1 Exotic Orchard #Lands
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Avacyn's Pilgrim #Ramp
+1 Flawless Maneuver #Protection
+4 Forest #Lands
+1 Godless Shrine #Lands
+1 Grim Guardian #Finisher
+1 Hallowed Haunting #Synergy
+1 Herald of the Pantheon #Ramp
+1 Heroic Intervention #Protection
+1 Hushwood Verge #Lands
+1 Indatha Triome #Lands
+1 Jukai Naturalist #Ramp
+1 Malevolent Rumble #Ramp
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Mirari's Wake #Ramp
+1 Misty Rainforest #Lands #UtilityLand
+1 Nature's Lore #Ramp
+1 Nesting Dovehawk #Synergy
+1 Nyx Weaver #Recursion
+1 Overgrown Tomb #Lands
+1 Overlord of the Balemurk #Recursion
+1 Overlord of the Hauntwoods #Synergy
+1 Parallel Lives #Synergy
+1 Path to Exile #Removal
+3 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Renewed Solidarity #Synergy
+1 Replenish #Recursion
+1 Ripples of Undeath #Synergy
+1 Sanctum Weaver #Synergy
+1 Savannah #Lands
+1 Scrubland #Lands
+1 Setessan Champion #Draw
+1 Sigil of the Empty Throne #Synergy
+1 Sol Ring #Ramp
+1 Song of the Worldsoul #Synergy
+1 Sterling Grove #Tutor
+1 Summon: Bahamut #Draw #Finisher
+1 Summon: Titan #Recursion
+1 Sundering Growth #Removal
+3 Swamp #Lands
+1 Swords to Plowshares #Removal
+1 Sylvan Library #Synergy
+1 Sythis, Harvest's Hand #Draw
+1 Temple Garden #Lands
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Undergrowth Stadium #Lands
+1 Unmarked Grave #Synergy
+1 Elves of Deep Shadow #Ramp
+1 Vault of Champions #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Wastewood Verge #Lands
+1 Weaver of Harmony #Synergy
+1 Wild Growth #Synergy
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+1 Yuna, Hope of Spira #Recursion
+
+SIDEBOARD:
+1 Tainted Field #BudgetSwap #Lands
+1 Viridescent Bog #BudgetSwap #Lands
+1 Twilight Mire #BudgetSwap #Lands
+1 Tainted Wood #BudgetSwap #Lands
+1 The Binding of the Titans #BudgetSwap #Recursion
+1 Reki, the History of Kamigawa #BudgetSwap #Draw
+1 Federation Outpost #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Cast Out #BudgetSwap #Removal
+1 Utopia Sprawl #BudgetSwap #Synergy
+1 Q Continuum #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Teferi's Protection #MetaTech #Protection
+1 Agent of Erebos #MetaTech #HateTech
+
+CONSIDERING:
+1 Return to Nature #VerifiedAlt #Removal
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Erebos, Bleak-Hearted #VerifiedAlt #Removal #Draw
+1 Hall of Heliod's Generosity #RunnerUp #Lands
+1 Calix, Guided by Fate #RunnerUp #Synergy
+1 Nyxbloom Ancient #RunnerUp #Finisher
+1 Serra's Sanctum #RunnerUp #Lands
+1 Grasp of Fate #RunnerUp #Synergy
+1 Sphere of Safety #RunnerUp #Synergy
+1 Entomb #RunnerUp #Tutor
+1 Starfield of Nyx #RunnerUp #Recursion
+1 Smothering Tithe #RunnerUp #Ramp
+1 Lush Portico #RunnerUp #Lands
+1 Aura Shards #RunnerUp #Removal
+1 Underground Mortuary #RunnerUp #Lands
+1 Extinguish All Hope #RunnerUp #Synergy
+1 Arcane Signet #FromPrevious #Ramp
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Aura of Silence #FromPrevious #Removal
+1 Blind Obedience #FromPrevious #Synergy
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Bloom Tender #FromPrevious #Ramp
+1 Buried Alive #FromPrevious #Tutor
+1 Carpet of Flowers #FromPrevious #Synergy

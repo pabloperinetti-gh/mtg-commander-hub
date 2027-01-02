@@ -1,0 +1,133 @@
+1 Animar, Soul of Elements #Commander
+1 Abundant Countryside #Lands
+1 Ainok Survivalist #Removal
+1 An Offer You Can't Refuse #Protection
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Benevolent Hydra #Synergy
+1 Birds of Paradise #Ramp
+1 Bloom Tender #Ramp
+1 Breeding Pool #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Cankerbloom #Removal
+1 Captain Kathryn Janeway #Synergy
+1 Cascade Bluffs #Lands
+1 Cinder Glade #Lands
+1 City of Brass #Lands
+1 Cloud of Faeries #Synergy
+1 Command Tower #Lands
+1 Delighted Halfling #Ramp
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Dr. Joseph M'Benga #Synergy
+1 Elvish Mystic #Ramp
+1 Endurance #Synergy
+1 Enduring Courage #Synergy
+1 Exotic Orchard #Lands
+1 Faerie Mastermind #Draw
+1 Fierce Empath #Tutor
+1 Flooded Grove #Lands
+1 Flooded Strand #Lands #UtilityLand
+3 Forest #Lands
+1 Formidable Speaker #Tutor
+1 Foundation Breaker #Removal
+1 Fyndhorn Elves #Ramp
+1 Goldvein Hydra #Ramp
+1 Guardian Project #Draw
+1 Hardened Scales #Synergy
+1 Haywire Mite #Synergy
+1 Heroic Intervention #Protection
+1 Hinterland Harbor #Lands
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+1 Hydroid Krasis #Synergy
+1 Inspiring Call #Protection #Draw
+4 Island #Lands
+1 Kami of Whispered Hopes #Synergy
+1 Karplusan Forest #Lands
+1 Llanowar Elves #Ramp
+1 Maelstrom Wanderer #Synergy
+1 Mistrise Village #Lands
+1 Mossfire Valley #Lands
+4 Mountain #Lands
+1 Mulldrifter #Draw
+1 Mystic Remora #Draw
+1 Nature's Rhythm #Tutor
+1 Nulldrifter #Draw #Finisher
+1 Ohran Frostfang #Draw
+1 Overflowing Basin #Lands
+1 Ragavan, Nimble Pilferer #Ramp
+1 Rattleclaw Mystic #Ramp
+1 Reclamation Sage #Removal
+1 Rejuvenating Springs #Lands
+1 Rhythm of the Wild #Synergy
+1 Ripples of Potential #Protection
+1 Scavenging Ooze #Synergy
+1 Selvala, Heart of the Wilds #Draw
+1 Shivan Reef #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Slithermuse #Draw
+1 Sol Ring #Ramp
+1 Sowing Mycospawn #Ramp
+1 Sphere Grid #Synergy
+1 Spire Garden #Lands
+1 Steam Vents #Lands
+1 Stomping Ground #Lands
+1 Stonecoil Serpent #Protection
+1 Stubborn Denial #Protection
+1 Surrak Dragonclaw #Synergy
+1 Swan Song #Protection
+1 Terrasymbiosis #Synergy
+1 Terror of the Peaks #Finisher
+1 Tinder Wall #Removal #Ramp
+1 Tishana's Tidebinder #Synergy
+1 Toski, Bearer of Secrets #Draw
+1 Ugin's Binding #Recursion
+1 Veil of Summer #Protection #Draw
+1 Vision, Synthezoid Avenger #Synergy
+1 Walking Ballista #Removal
+1 Wan Shi Tong, Librarian #Draw
+1 Warstorm Surge #Finisher
+1 Windswept Heath #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya Coast #Lands
+
+SIDEBOARD:
+1 Volcanic Island #UpgradeTarget #Lands
+1 Tropical Island #UpgradeTarget #Lands
+1 Taiga #UpgradeTarget #Lands
+1 The Great Henge #UpgradeTarget #Ramp #Draw
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Cavern of Souls #UpgradeTarget #Lands
+1 Kozilek, Butcher of Truth #UpgradeTarget #Draw
+1 Badgermole Cub #UpgradeTarget #Synergy
+1 Vaultborn Tyrant #UpgradeTarget #Draw #Finisher
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Otawara, Soaring City #UpgradeTarget #Lands #UtilityLand
+1 Fanatic of Rhonas #MetaTech #Ramp
+1 Force of Negation #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Ornithopter of Paradise #VerifiedAlt #Ramp
+1 Chasm Skulker #VerifiedAlt #Draw
+1 Cloud of Faeries #VerifiedAlt #Synergy
+1 Stratus Dancer #VerifiedAlt #Protection
+1 The Goose Mother #VerifiedAlt #Draw
+1 Ancestral Statue #RunnerUp #Synergy
+1 Hullbreaker Horror #RunnerUp #Synergy
+1 Peregrine Drake #RunnerUp #Synergy
+1 Imperial Recruiter #RunnerUp #Tutor
+1 Spellskite #RunnerUp #Synergy
+1 Consecrated Sphinx #RunnerUp #Draw #Finisher
+1 Worldly Tutor #RunnerUp #Tutor
+1 Fierce Guardianship #RunnerUp #Protection
+1 Phyrexian Metamorph #RunnerUp #Synergy
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Wandering Archaic // Explore the Vastlands #RunnerUp #Synergy
+1 Allosaurus Shepherd #FromPrevious #Synergy
+1 Arbor Elf #FromPrevious #Synergy
+1 Arcane Denial #FromPrevious #Protection #Draw
+1 Chord of Calling #FromPrevious #Tutor
+1 Cityscape Leveler #FromPrevious #Recursion #Finisher
+1 Eldritch Evolution #FromPrevious #Tutor
