@@ -1,0 +1,131 @@
+1 Kaalia of the Vast #Commander
+1 Akroma's Will #Protection #Finisher
+1 Ancient Brass Dragon #Finisher
+1 Ancient Copper Dragon #Ramp #Finisher
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Archangel Avacyn // Avacyn, the Purifier #Protection
+1 Archfiend of Despair #HateTech #Finisher
+1 Arena of Glory #Lands
+1 Arid Mesa #Lands #UtilityLand
+1 Aurelia, the Warleader #Finisher
+1 Avacyn, Angel of Hope #Finisher
+1 Avacyn, Angel of Horror #Finisher
+1 Badlands #Lands
+1 Balefire Dragon #Finisher
+1 Battlefield Forge #Lands
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Blood Crypt #Lands
+1 Bloodgift Demon #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Bloodthirster #Finisher
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boros Charm #Protection #Removal
+1 Boros Signet #Ramp
+1 Cavern of Souls #Lands
+1 Caves of Koilos #Lands
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Dark Ritual #Ramp
+1 Deadly Rollick #Removal
+1 Deflecting Swat #Synergy
+1 Demonic Counsel #Synergy
+1 Dragon Tempest #Synergy
+1 Esper Sentinel #Draw
+1 Exotic Orchard #Lands
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Gisela, Blade of Goldnight #Finisher
+1 Gleaming Splendor #Ramp #Draw
+1 Godless Shrine #Lands
+1 Kaalia, Zenith Seeker #Draw
+1 Lavaspur Boots #Synergy
+1 Liesa, Forgotten Archangel #Synergy
+1 Lotho, Corrupt Shirriff #Ramp
+1 Lotus Petal #Ramp
+1 Luxury Suite #Lands
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Mithril Coat #Synergy
+1 Mother of Runes #Protection
+1 Mountain #Lands
+1 Orzhov Signet #Ramp
+1 Path to Exile #Removal
+1 Phyrexian Arena #Draw
+2 Plains #Lands
+1 Plateau #Lands
+1 Plaza of Heroes #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Pyroblast #Protection #Removal
+1 Ragavan, Nimble Pilferer #Ramp
+1 Rakdos Charm #Wipe #HateTech
+1 Rakdos Signet #Ramp
+1 Rakdos, Patron of Chaos #Draw #Finisher
+1 Reflecting Pool #Lands
+1 Rune-Scarred Demon #Tutor #Finisher
+1 Sacred Foundry #Lands
+1 Scalding Tarn #Lands #UtilityLand
+1 Scrubland #Lands
+1 Sephara, Sky's Blade #Finisher
+1 Serra's Emissary #Protection #Finisher
+1 Silent Clearing #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Starting Town #Lands
+1 Summon: Bahamut #Draw #Finisher
+1 Sunbillow Verge #Lands
+1 Swamp #Lands
+1 Swiftfoot Boots #Synergy
+1 Swords to Plowshares #Removal
+1 Talisman of Conviction #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Indulgence #Ramp
+1 Terror of the Peaks #Finisher
+1 Thraben Charm #Removal #Finisher
+1 Trouble in Pairs #Draw
+1 Twinflame Tyrant #Synergy
+1 Utvara Hellkite #Finisher
+1 Valgavoth, Terror Eater #Finisher
+1 Vault of Champions #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vilis, Broker of Blood #Removal #Finisher
+1 Voice of Victory #HateTech
+1 Wear // Tear #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Your Temple Is Under Attack #Protection #Draw
+
+SIDEBOARD:
+1 Grand Abolisher #MetaTech #HateTech
+1 Teferi's Protection #MetaTech #Protection
+1 Giver of Runes #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Lightning Greaves #RunnerUp #Synergy
+1 Razaketh, the Foulblooded #RunnerUp #Tutor #Finisher
+1 Master of Cruelties #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Reanimate #RunnerUp #Synergy
+1 Lord of the Void #RunnerUp #Finisher
+1 Smothering Tithe #RunnerUp #Ramp
+1 Savai Triome #RunnerUp #Lands
+1 Hellkite Tyrant #RunnerUp #Finisher
+1 Animate Dead #RunnerUp #Synergy
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Ancient Tomb #RunnerUp #Lands
+1 Hoarding Broodlord #RunnerUp #Tutor #Finisher
+1 Drana and Linvala #RunnerUp #Synergy
+1 Chrome Mox #RunnerUp #Ramp
+1 Angel of Despair #RunnerUp #Removal #Finisher
+1 Ancient Gold Dragon #FromPrevious #Finisher
+1 Archangel of Thune #FromPrevious #Synergy
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Bruna, the Fading Light #FromPrevious #Recursion #Finisher
+1 Burning-Rune Demon #FromPrevious #Finisher
+1 Clever Concealment #FromPrevious #Protection
+1 Clifftop Retreat #FromPrevious #Lands
+1 Commander's Plate #FromPrevious #Protection

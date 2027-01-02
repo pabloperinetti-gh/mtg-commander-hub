@@ -1,0 +1,140 @@
+1 Baylen, the Haymaker #Commander
+1 Academy Manufactor #Ramp
+1 Adeline, Resplendent Cathar #Synergy
+1 Akroma's Will #Protection #Finisher
+1 Anim Pakal, Thousandth Moon #Synergy
+1 Arasta of the Endless Web #Synergy
+1 Arcane Signet #Ramp
+1 Archdruid's Charm #Removal #Finisher
+1 Artifact Mutation #Removal
+1 Aura Mutation #Removal
+1 Avacyn's Pilgrim #Ramp
+1 Battlefield Forge #Lands
+1 Belladonna Took #Draw
+1 Bennie Bracks, Zoologist #Draw
+1 Big Score #Ramp #Draw
+1 Birds of Paradise #Ramp
+1 Bountiful Promenade #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Brushland #Lands
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Caretaker's Talent #Draw
+1 Castle Ardenvale #Lands
+1 Chord of Calling #Tutor
+1 Cinder Glade #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Delighted Halfling #Ramp
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Dire Fleet Daredevil #Synergy
+1 Edgewall Innkeeper #Draw
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Endurance #Synergy
+1 Exalted Sunborn #Synergy
+1 Exotic Orchard #Lands
+1 Farmer Cotton #Synergy
+1 Fire-Lit Thicket #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Folk Hero #Draw
+3 Forest #Lands
+1 Gilded Goose #Ramp
+1 Grand Crescendo #Protection
+1 Haazda Marshal #Synergy
+1 Heroic Intervention #Protection
+1 Horizon Canopy #Lands #UtilityLand
+1 Humble Defector #Draw
+1 Hushwood Verge #Lands
+1 Impact Tremors #Synergy
+1 Jacked Rabbit #Synergy
+1 Jetmir, Nexus of Revels #Finisher
+1 Legolas Greenleaf #Draw
+1 Loran of the Third Path #Draw
+1 Mangara, the Diplomat #Draw
+1 Master of the Wild Hunt #Finisher
+1 Mossfire Valley #Lands
+1 Mountain #Lands
+1 Naya Panorama #Lands #UtilityLand
+1 Path to Exile #Removal
+1 Pawpatch Formation #Removal #Draw
+1 Peregrin Took #Draw
+3 Plains #Lands
+1 Professional Face-Breaker #Ramp #Draw
+1 Purphoros, God of the Forge #Synergy
+1 Red Elemental Blast #Protection
+1 Reprieve #Draw
+1 Rugged Prairie #Lands
+1 Sacred Foundry #Lands
+1 Scute Swarm #Synergy
+1 Season of the Burrow #Removal #Recursion
+1 Second Harvest #Synergy
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Spire Garden #Lands
+1 Springleaf Parade #Ramp
+1 Starting Town #Lands
+1 Stomping Ground #Lands
+1 Sunbillow Verge #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sungrass Prairie #Lands
+1 Sunscorched Divide #Lands
+1 Swords to Plowshares #Removal
+1 Tataru Taru #Ramp #Draw
+1 Temple Garden #Lands
+1 The Queen of Dale #Synergy
+1 Thornspire Verge #Lands
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Tireless Provisioner #Ramp
+1 Veil of Summer #Protection #Draw
+1 Warleader's Call #Synergy
+1 Wildfire Awakener #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+
+SIDEBOARD:
+1 Taiga #UpgradeTarget #Lands
+1 Plateau #UpgradeTarget #Lands
+1 Savannah #UpgradeTarget #Lands
+1 Anointed Procession #UpgradeTarget #Synergy
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Elspeth, Storm Slayer #UpgradeTarget #Removal
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Arid Mesa #UpgradeTarget #Lands #UtilityLand
+1 The Cabbage Merchant #UpgradeTarget #Ramp
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 Silence #MetaTech #HateTech
+1 Teferi's Protection #MetaTech #Protection
+1 Ranger-Captain of Eos #MetaTech #Tutor #HateTech
+1 Grand Abolisher #MetaTech #HateTech
+
+CONSIDERING:
+1 Finneas, Ace Archer #VerifiedAlt #Draw
+1 Sunstar Lightsmith #VerifiedAlt #Draw
+1 Okoye, Mighty and Adored #VerifiedAlt #Draw #Finisher
+1 Setessan Champion #VerifiedAlt #Draw
+1 Smothering Tithe #RunnerUp #Ramp
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 The Unbeatable Squirrel Girl #RunnerUp #Synergy
+1 Seedborn Muse #RunnerUp #Synergy
+1 Rosie Cotton of South Lane #RunnerUp #Synergy
+1 Halo Fountain #RunnerUp #Draw #Finisher
+1 Doubling Season #RunnerUp #Synergy
+1 Quark, Humble Proprietor #RunnerUp #Ramp
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Deflecting Swat #RunnerUp #Synergy
+1 Delney, Streetwise Lookout #RunnerUp #Synergy
+1 Drumbellower #RunnerUp #Synergy
+1 Authority of the Consuls #FromPrevious #Synergy
+1 Awaken the Woods #FromPrevious #Synergy
+1 Blind Obedience #FromPrevious #Synergy
+1 Bloom Tender #FromPrevious #Ramp
+1 Boros Charm #FromPrevious #Protection #Removal
+1 Branchloft Pathway // Boulderloft Pathway #FromPrevious #Lands
+1 Brightglass Gearhulk #FromPrevious #Tutor
+1 Copperline Gorge #FromPrevious #Lands

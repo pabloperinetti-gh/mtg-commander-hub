@@ -1,0 +1,142 @@
+1 Caesar, Legion's Emperor #Commander
+1 Adeline, Resplendent Cathar #Synergy
+1 Agate Instigator #Synergy
+1 Ainok Strike Leader #Protection
+1 Ajani, Nacatl Pariah // Ajani, Nacatl Avenger #Finisher
+1 Akroma's Will #Protection #Finisher
+1 Anguished Unmaking #Removal
+1 Anim Pakal, Thousandth Moon #Synergy
+1 Anointed Procession #Synergy
+1 Arcane Signet #Ramp
+1 Arid Mesa #Lands #UtilityLand
+1 Badlands #Lands
+1 Bastion of Remembrance #Finisher
+1 Battlefield Forge #Lands
+1 Belladonna Took #Draw
+1 Bitterblossom #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Blazemire Verge #Lands
+1 Bleachbone Verge #Lands
+1 Blood Crypt #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Caves of Koilos #Lands
+1 Charismatic Conqueror #Synergy
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Commissar Severina Raine #Draw #Finisher
+1 Cruel Celebrant #Finisher
+1 Dawn's Truce #Protection
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Deflecting Swat #Synergy
+1 Elas il-Kor, Sadistic Pilgrim #Finisher
+1 Elspeth, Storm Slayer #Removal
+1 Esper Sentinel #Draw
+1 Exalted Sunborn #Synergy
+1 Exotic Orchard #Lands
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 General's Enforcer #Synergy
+1 Gleaming Splendor #Ramp #Draw
+1 Goblin Bombardment #Removal
+1 Godless Shrine #Lands
+1 Impact Tremors #Synergy
+1 Isshin, Two Heavens as One #Synergy
+1 Kambal, Profiteering Mayor #Finisher
+1 Loran of the Third Path #Draw
+1 Lotho, Corrupt Shirriff #Ramp
+1 Loyal Apprentice #Synergy
+1 Luxury Suite #Lands
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Mirkwood Bats #Finisher
+1 Mondrak, Glory Dominus #Synergy
+1 Mountain #Lands
+1 Multiversal Passage #Lands
+1 Myrel, Shield of Argive #HateTech
+1 Ocelot Pride #Synergy
+1 Paladin Elizabeth Taggerdy #Draw
+1 Path to Exile #Removal
+1 Pitiless Plunderer #Ramp
+2 Plains #Lands
+1 Plateau #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Purphoros, God of the Forge #Synergy
+1 Reflecting Pool #Lands
+1 Sacred Foundry #Lands
+1 Scalding Tarn #Lands #UtilityLand
+1 Scrubland #Lands
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Starting Town #Lands
+1 Sunbillow Verge #Lands
+2 Swamp #Lands
+1 Swords to Plowshares #Removal
+1 Talisman of Conviction #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Indulgence #Ramp
+1 The Queen of Dale #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Vault of Champions #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Voice of Victory #HateTech
+1 Warleader's Call #Synergy
+1 Wear // Tear #Removal
+1 Will of the Mardu #Synergy
+1 Windcrag Siege #Synergy
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+1 Zurgo Stormrender #Draw #Finisher
+
+SIDEBOARD:
+1 Shadowblood Ridge #BudgetSwap #Lands
+1 Castle Ardenvale #BudgetSwap #Lands
+1 Smoldering Marsh #BudgetSwap #Lands
+1 Humble Defector #BudgetSwap #Draw
+1 Aryel, Knight of Windgrace #BudgetSwap #Removal
+1 Fetid Heath #BudgetSwap #Lands
+1 Professional Face-Breaker #BudgetSwap #Ramp #Draw
+1 Clifftop Retreat #BudgetSwap #Lands
+1 Dragonskull Summit #BudgetSwap #Lands
+1 Desolate Mire #BudgetSwap #Lands
+1 Sunscorched Divide #BudgetSwap #Lands
+1 Sulfurous Springs #BudgetSwap #Lands
+1 Teferi's Protection #MetaTech #Protection
+1 Desdemona, Freedom's Edge #MetaTech #Recursion
+1 Ruthless Radrat #MetaTech #Synergy
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Boros Charm #VerifiedAlt #Protection #Removal
+1 Lethal Scheme #VerifiedAlt #Removal #Draw
+1 Vandalblast #VerifiedAlt #Removal
+1 Savai Triome #RunnerUp #Lands
+1 Ruinous Ultimatum #RunnerUp #Wipe
+1 Ojer Taq, Deepest Foundation // Temple of Civilization #RunnerUp #Ramp
+1 Secure the Wastes #RunnerUp #Synergy
+1 Morbid Opportunist #RunnerUp #Draw
+1 Isolated Chapel #RunnerUp #Lands
+1 Smothering Tithe #RunnerUp #Ramp
+1 Temple of Triumph #RunnerUp #Lands
+1 Temple of Silence #RunnerUp #Lands
+1 MacCready, Lamplight Mayor #RunnerUp #Synergy
+1 Craig Boone, Novac Guard #RunnerUp #Finisher
+1 Phyrexian Tower #RunnerUp #Lands
+1 Martial Coup #RunnerUp #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Ashnod's Altar #FromPrevious #Ramp
+1 Blasphemous Act #FromPrevious #Synergy
+1 Blind Obedience #FromPrevious #Synergy
+1 Blood Artist #FromPrevious #Synergy
+1 Boros Signet #FromPrevious #Ramp
+1 Caretaker's Talent #FromPrevious #Draw
+1 Delney, Streetwise Lookout #FromPrevious #Synergy

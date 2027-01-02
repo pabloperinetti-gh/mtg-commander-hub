@@ -1,0 +1,96 @@
+1 Cloud, Ex-SOLDIER
+1 Command Tower
+1 City of Brass
+1 Mana Confluence
+1 Exotic Orchard
+1 Starting Town
+1 Savannah
+1 Plateau
+1 Taiga
+1 Temple Garden
+1 Sacred Foundry
+1 Stomping Ground
+1 Jetmir's Garden
+1 Windswept Heath
+1 Arid Mesa
+1 Wooded Foothills
+1 Flooded Strand
+1 Bountiful Promenade
+1 Spectator Seating
+1 Spire Garden
+1 Hushwood Verge
+1 Sunbillow Verge
+1 Thornspire Verge
+1 Brushland
+1 Battlefield Forge
+1 Reflecting Pool
+1 Sunpetal Grove
+1 Clifftop Retreat
+1 Boseiju, Who Endures
+1 Eiganjo, Seat of the Empire
+4 Plains
+2 Forest
+1 Mountain
+1 Witch Enchanter // Witch-Blessed Meadow
+1 Bridgeworks Battle // Tanglespan Bridgeworks
+1 Sol Ring
+1 Birds of Paradise
+1 Delighted Halfling
+1 Sulu, Space Swashbuckler
+1 Freya Crescent
+1 Arcane Signet
+1 Adaptive Omnitool
+1 Nature's Lore
+1 Three Visits
+1 Bugenhagen, Wise Elder
+1 Cid, Freeflier Pilot
+1 Esper Sentinel
+1 Puresteel Paladin
+1 Sram, Senior Edificer
+1 Kíli the Resourceful
+1 Professor Hojo
+1 Sylvan Library
+1 Akiri, Fearless Voyager
+1 Kutzil, Malamet Exemplar
+1 Sigarda's Aid
+1 Steelshaper's Gift
+1 Cloud, Midgar Mercenary
+1 Stoneforge Mystic
+1 Fighter Class
+1 Federation Resupply
+1 Kellan, the Fae-Blooded // Birthright Boon
+1 Forge Anew
+1 Ardenn, Intrepid Archaeologist
+1 Codsworth, Handy Helper
+1 Colossus Hammer
+1 Shadowspear
+1 Commander's Plate
+1 Conqueror's Flail
+1 Brotherhood Regalia
+1 Sword of the Animist
+1 Lion Sash
+1 Blackblade Reforged
+1 Buster Sword
+1 Sword of Feast and Famine
+1 The Reaver Cleaver
+1 Mithril Coat
+1 Hammer of Nazahn
+1 Mjölnir, Hammer of Thor
+1 Swordsman's Steel
+1 Genji Glove
+1 Embercleave
+1 Red XIII, Proud Warrior
+1 Kodama of the West Tree
+1 Lightning, Army of One
+1 Tifa, Martial Artist
+1 Halvar, God of Battle // Sword of the Realms
+1 Swords to Plowshares
+1 Path to Exile
+1 Dispatch
+1 Thraben Charm
+1 Untimely Malfunction
+1 Heroic Intervention
+1 Boros Charm
+1 Flawless Maneuver
+1 Clever Concealment
+1 Akroma's Will

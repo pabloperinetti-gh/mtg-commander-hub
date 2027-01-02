@@ -1,0 +1,140 @@
+1 Cloud, Ex-SOLDIER #Commander
+1 Command Tower #Lands
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Exotic Orchard #Lands
+1 Starting Town #Lands
+1 Savannah #Lands
+1 Plateau #Lands
+1 Taiga #Lands
+1 Temple Garden #Lands
+1 Sacred Foundry #Lands
+1 Stomping Ground #Lands
+1 Jetmir's Garden #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Arid Mesa #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Spectator Seating #Lands
+1 Spire Garden #Lands
+1 Hushwood Verge #Lands
+1 Sunbillow Verge #Lands
+1 Thornspire Verge #Lands
+1 Brushland #Lands
+1 Battlefield Forge #Lands
+1 Reflecting Pool #Lands
+1 Sunpetal Grove #Lands
+1 Clifftop Retreat #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+4 Plains #Lands
+2 Forest #Lands
+1 Mountain #Lands
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Sulu, Space Swashbuckler #Draw
+1 Freya Crescent #Ramp
+1 Arcane Signet #Ramp
+1 Adaptive Omnitool #Draw
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Cid, Freeflier Pilot #Ramp #Recursion
+1 Esper Sentinel #Draw
+1 Puresteel Paladin #Draw
+1 Sram, Senior Edificer #Draw
+1 Kíli the Resourceful #Draw
+1 Professor Hojo #Draw
+1 Sylvan Library #Synergy
+1 Akiri, Fearless Voyager #Protection #Draw
+1 Kutzil, Malamet Exemplar #Draw #HateTech
+1 Sigarda's Aid #Synergy
+1 Steelshaper's Gift #Tutor
+1 Cloud, Midgar Mercenary #Tutor
+1 Stoneforge Mystic #Tutor
+1 Fighter Class #Tutor
+1 Federation Resupply #Tutor
+1 Kellan, the Fae-Blooded // Birthright Boon #Tutor #Finisher
+1 Forge Anew #Recursion
+1 Ardenn, Intrepid Archaeologist #Synergy
+1 Codsworth, Handy Helper #Ramp
+1 Colossus Hammer #Synergy
+1 Shadowspear #Synergy
+1 Commander's Plate #Protection
+1 Conqueror's Flail #HateTech
+1 Brotherhood Regalia #Synergy
+1 Sword of the Animist #Ramp
+1 Lion Sash #Synergy
+1 Blackblade Reforged #Synergy
+1 Buster Sword #Draw
+1 Sword of Feast and Famine #Protection
+1 The Reaver Cleaver #Ramp
+1 Mithril Coat #Synergy
+1 Hammer of Nazahn #Synergy
+1 Mjölnir, Hammer of Thor #Synergy
+1 Swordsman's Steel #Draw
+1 Genji Glove #Finisher
+1 Embercleave #Finisher
+1 Red XIII, Proud Warrior #Recursion
+1 Kodama of the West Tree #Ramp
+1 Lightning, Army of One #Synergy
+1 Tifa, Martial Artist #Synergy
+1 Halvar, God of Battle // Sword of the Realms #Finisher
+1 Swords to Plowshares #Removal
+1 Path to Exile #Removal
+1 Dispatch #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Untimely Malfunction #Protection #Removal
+1 Heroic Intervention #Protection
+1 Boros Charm #Protection #Removal
+1 Flawless Maneuver #Protection
+1 Clever Concealment #Protection
+1 Akroma's Will #Protection #Finisher
+
+SIDEBOARD:
+1 Rugged Prairie #BudgetSwap #Lands
+1 Rootbound Crag #BudgetSwap #Lands
+1 Mossfire Valley #BudgetSwap #Lands
+1 Edgewall Innkeeper #BudgetSwap #Draw
+1 Folk Hero #BudgetSwap #Draw
+1 Naya Panorama #BudgetSwap #Lands #UtilityLand
+1 Sunscorched Divide #BudgetSwap #Lands
+1 Canopy Vista #BudgetSwap #Lands
+1 Humble Defector #BudgetSwap #Draw
+1 Giver of Runes #BudgetSwap #Protection
+1 Heliod's Pilgrim #BudgetSwap #Tutor
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Sword of Fire and Ice #MetaTech #Protection #Removal
+1 Teferi's Protection #MetaTech #Protection
+1 Sword of Hearth and Home #MetaTech #Protection #Ramp
+1 Sword of Wealth and Power #MetaTech #Protection #Ramp
+
+CONSIDERING:
+1 Mary Jane Watson #VerifiedAlt #Draw
+1 Humble Defector #VerifiedAlt #Draw
+1 Excalibur, Sword of Eden #RunnerUp #Synergy
+1 Open the Armory #RunnerUp #Tutor
+1 Sunforger #RunnerUp #Synergy
+1 Danitha Capashen, Paragon #RunnerUp #Ramp
+1 Kaldra Compleat #RunnerUp #Synergy
+1 Furycalm Snarl #RunnerUp #Lands
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Fortified Village #RunnerUp #Lands
+1 Helm of the Host #RunnerUp #Synergy
+1 Aggravated Assault #RunnerUp #Synergy
+1 Game Trail #RunnerUp #Lands
+1 Urza's Saga #RunnerUp #Lands #UtilityLand
+1 Deflecting Swat #RunnerUp #Synergy
+1 Inventory Management #RunnerUp #Synergy
+1 Archivist of Oghma #FromPrevious #Draw
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Basilisk Collar #FromPrevious #Synergy
+1 Batterskull #FromPrevious #Synergy
+1 Beast Within #FromPrevious #Removal
+1 Blasphemous Act #FromPrevious #Synergy
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Bloom Tender #FromPrevious #Ramp

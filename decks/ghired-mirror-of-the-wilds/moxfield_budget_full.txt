@@ -1,0 +1,139 @@
+1 Ghired, Mirror of the Wilds #Commander
+1 Adeline, Resplendent Cathar #Synergy
+1 Agate Instigator #Synergy
+1 Arid Mesa #Lands #UtilityLand
+1 Avacyn's Pilgrim #Ramp
+1 Avenger of Zendikar #Synergy
+1 Battlefield Forge #Lands
+1 Baylen, the Haymaker #Ramp #Draw
+1 Beast Within #Removal
+1 Belladonna Took #Draw
+1 Bennie Bracks, Zoologist #Draw
+1 Birds of Paradise #Ramp
+1 Bountiful Promenade #Lands
+1 Bramble Sovereign #Synergy
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Brigid, Clachan's Heart // Brigid, Doun's Mind #Synergy
+1 Brushland #Lands
+1 Calamity, Galloping Inferno #Finisher
+1 Caretaker's Talent #Draw
+1 Charming Scoundrel #Ramp #Draw
+1 Chord of Calling #Tutor
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Dawn's Truce #Protection
+1 Delighted Halfling #Ramp
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Dire Fleet Daredevil #Synergy
+1 Edgewall Innkeeper #Draw
+1 Elvish Mystic #Ramp
+1 Esika's Chariot #Synergy
+1 Exalted Sunborn #Synergy
+1 Exotic Orchard #Lands
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki #Ramp
+1 Fire-Lit Thicket #Lands
+1 Flawless Maneuver #Protection
+1 Folk Hero #Draw
+3 Forest #Lands
+1 Grand Crescendo #Protection
+1 Grove of the Burnwillows #Lands
+1 Haazda Marshal #Synergy
+1 Heroic Intervention #Protection
+1 Horizon Canopy #Lands #UtilityLand
+1 Hour of Reckoning #Synergy
+1 Humble Defector #Draw
+1 Hushwood Verge #Lands
+1 Idol of Oblivion #Draw
+1 Jaxis, the Troublemaker #Draw
+1 Jetmir, Nexus of Revels #Finisher
+1 Jiang Yanggu, Never Alone #Synergy
+1 Karplusan Forest #Lands
+1 Llanowar Elves #Ramp
+1 Loran of the Third Path #Draw
+1 Master of the Wild Hunt #Finisher
+1 Molten Duplication #Synergy
+1 Mossfire Valley #Lands
+2 Mountain #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Nesting Dovehawk #Synergy
+1 Path to Exile #Removal
+2 Plains #Lands
+1 Professional Face-Breaker #Ramp #Draw
+1 Purphoros, God of the Forge #Synergy
+1 Rugged Prairie #Lands
+1 Sacred Foundry #Lands
+1 Samut, Hazoret's Champion #Synergy
+1 Scute Swarm #Synergy
+1 Skullclamp #Draw
+1 Sokenzan, Crucible of Defiance #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Spire Garden #Lands
+1 Stomping Ground #Lands
+1 Stone of Erech #Draw #HateTech
+1 Sunbaked Canyon #Lands #UtilityLand
+1 Sunbillow Verge #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sundering Growth #Removal
+1 Sungrass Prairie #Lands
+1 Sunscorched Divide #Lands
+1 Swords to Plowshares #Removal
+1 Temple Garden #Lands
+1 Temporal Anomaly #Lands
+1 Terror of the Peaks #Finisher
+1 The Jolly Balloon Man #Synergy
+1 The Needs of the Many #Protection
+1 Thornspire Verge #Lands
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Toski, Bearer of Secrets #Draw
+1 Voice of Victory #HateTech
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Wylie Duke, Atiin Hero #Draw
+
+SIDEBOARD:
+1 Taiga #UpgradeTarget #Lands
+1 Plateau #UpgradeTarget #Lands
+1 Savannah #UpgradeTarget #Lands
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Elspeth, Storm Slayer #UpgradeTarget #Removal
+1 Badgermole Cub #UpgradeTarget #Synergy
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Craterhoof Behemoth #UpgradeTarget #Finisher
+1 Shang-Chi, Master of Kung Fu #UpgradeTarget #Synergy
+1 Deflecting Swat #UpgradeTarget #Synergy
+1 Mimic Vat #MetaTech #Synergy
+1 Teferi's Protection #MetaTech #Protection
+1 Dino DNA #MetaTech #Removal
+1 Séance #MetaTech #Removal
+
+CONSIDERING:
+1 Loran of the Third Path #VerifiedAlt #Draw
+1 Kiki-Jiki, Mirror Breaker #RunnerUp #Synergy
+1 Twinflame #RunnerUp #Synergy
+1 Roxanne, Starfall Savant #RunnerUp #Removal #Ramp
+1 Orthion, Hero of Lavabrink #RunnerUp #Synergy
+1 Jetmir's Garden #RunnerUp #Lands
+1 Village Bell-Ringer #RunnerUp #Synergy
+1 Midnight Guard #RunnerUp #Synergy
+1 Springheart Nantuko #RunnerUp #Synergy
+1 Flameshadow Conjuring #RunnerUp #Synergy
+1 Heat Shimmer #RunnerUp #Synergy
+1 Sunstrike Legionnaire #RunnerUp #Synergy
+1 Arcane Signet #RunnerUp #Ramp
+1 Feldon of the Third Path #RunnerUp #Synergy
+1 Gala Greeters #RunnerUp #Ramp
+1 Cadric, Soul Kindler #RunnerUp #Synergy
+1 Aurelia, the Warleader #FromPrevious #Finisher
+1 Awakening Zone #FromPrevious #Ramp
+1 Blasphemous Act #FromPrevious #Synergy
+1 Chaos Warp #FromPrevious #Synergy
+1 Clifftop Retreat #FromPrevious #Lands
+1 Commercial District #FromPrevious #Lands
+1 Doubling Season #FromPrevious #Synergy

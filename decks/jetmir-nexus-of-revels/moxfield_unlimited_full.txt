@@ -1,0 +1,140 @@
+1 Jetmir, Nexus of Revels #Commander
+1 Savannah #Lands
+1 Taiga #Lands
+1 Plateau #Lands
+1 Temple Garden #Lands
+1 Stomping Ground #Lands
+1 Sacred Foundry #Lands
+3 Plains #Lands
+3 Forest #Lands
+1 Mountain #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Arid Mesa #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Command Tower #Lands
+1 Exotic Orchard #Lands
+1 Mana Confluence #Lands
+1 City of Brass #Lands
+1 Reflecting Pool #Lands
+1 Bountiful Promenade #Lands
+1 Spire Garden #Lands
+1 Spectator Seating #Lands
+1 Brushland #Lands
+1 Karplusan Forest #Lands
+1 Battlefield Forge #Lands
+1 Horizon Canopy #Lands #UtilityLand
+1 Sunbaked Canyon #Lands #UtilityLand
+1 Hushwood Verge #Lands
+1 Sunbillow Verge #Lands
+1 Thornspire Verge #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Sokenzan, Crucible of Defiance #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Avacyn's Pilgrim #Ramp
+1 Llanowar Elves #Ramp
+1 Elvish Mystic #Ramp
+1 Fyndhorn Elves #Ramp
+1 Sol Ring #Ramp
+1 Arcane Signet #Ramp
+1 Bloom Tender #Ramp
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Brigid, Clachan's Heart // Brigid, Doun's Mind #Synergy
+1 Enduring Vitality #Ramp
+1 Ocelot Pride #Synergy
+1 Stadium Headliner #Finisher
+1 Voice of Victory #HateTech
+1 Ainok Strike Leader #Protection
+1 Charismatic Conqueror #Synergy
+1 Agate Instigator #Synergy
+1 Impact Tremors #Synergy
+1 Adeline, Resplendent Cathar #Synergy
+1 Anim Pakal, Thousandth Moon #Synergy
+1 Krenko, Tin Street Kingpin #Synergy
+1 Captain Jean-Luc Picard #Synergy
+1 Baylen, the Haymaker #Ramp #Draw
+1 Myrel, Shield of Argive #HateTech
+1 Purphoros, God of the Forge #Synergy
+1 Mondrak, Glory Dominus #Synergy
+1 Anointed Procession #Synergy
+1 Elspeth, Storm Slayer #Removal
+1 Avenger of Zendikar #Synergy
+1 Elesh Norn, Grand Cenobite #Finisher
+1 Craterhoof Behemoth #Finisher
+1 Esper Sentinel #Draw
+1 Skullclamp #Draw
+1 Belladonna Took #Draw
+1 Archivist of Oghma #Draw
+1 Kutzil, Malamet Exemplar #Draw #HateTech
+1 Caretaker's Talent #Draw
+1 Loran of the Third Path #Draw
+1 Toski, Bearer of Secrets #Draw
+1 Guardian Project #Draw
+1 Bennie Bracks, Zoologist #Draw
+1 Ohran Frostfang #Draw
+1 Finale of Devastation #Finisher
+1 Chord of Calling #Tutor
+1 Grand Crescendo #Protection
+1 Flawless Maneuver #Protection
+1 Heroic Intervention #Protection
+1 Dawn's Truce #Protection
+1 Boros Charm #Protection #Removal
+1 The Needs of the Many #Protection
+1 Clever Concealment #Protection
+1 Galadriel's Dismissal #Synergy
+1 Boromir, Warden of the Tower #Protection
+1 Swords to Plowshares #Removal
+1 Path to Exile #Removal
+1 Thraben Charm #Removal #Finisher
+1 Stone of Erech #Draw #HateTech
+1 Aura Mutation #Removal
+1 Artifact Mutation #Removal
+
+SIDEBOARD:
+1 Castle Ardenvale #BudgetSwap #Lands
+1 Rugged Prairie #BudgetSwap #Lands
+1 Thran Quarry #BudgetSwap #Lands
+1 Edgewall Innkeeper #BudgetSwap #Draw
+1 Subspace Anomaly #BudgetSwap #Lands
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #BudgetSwap #Removal
+1 Mossfire Valley #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Master of the Wild Hunt #BudgetSwap #Finisher
+1 Professional Face-Breaker #BudgetSwap #Ramp #Draw
+1 Folk Hero #BudgetSwap #Draw
+1 Beast Within #BudgetSwap #Removal
+1 Drannith Magistrate #MetaTech #HateTech
+1 Grand Abolisher #MetaTech #HateTech
+1 Mother of Runes #MetaTech #Protection
+1 Ranger-Captain of Eos #MetaTech #Tutor #HateTech
+
+CONSIDERING:
+1 King Darien XLVIII #VerifiedAlt #Protection
+1 Kamahl, Heart of Krosa #VerifiedAlt #Finisher
+1 The Queen of Dale #VerifiedAlt #Synergy
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Deafening Silence #RunnerUp #HateTech
+1 Winota, Joiner of Forces #RunnerUp #Protection
+1 Collector Ouphe #RunnerUp #Synergy
+1 Aven Mindcensor #RunnerUp #Synergy
+1 Scurry of Squirrels #RunnerUp #Synergy
+1 Aura Shards #RunnerUp #Removal
+1 Serra Ascendant #RunnerUp #Synergy
+1 Eladamri's Call #RunnerUp #Tutor
+1 Jetmir's Garden #RunnerUp #Lands
+1 Misty Rainforest #RunnerUp #Lands #UtilityLand
+1 Verdant Catacombs #RunnerUp #Lands #UtilityLand
+1 Marsh Flats #RunnerUp #Lands #UtilityLand
+1 Awaken the Woods #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Basri, Tomorrow's Champion #FromPrevious #Protection
+1 Beast Within #FromPrevious #Removal
+1 Blind Obedience #FromPrevious #Synergy
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Eiganjo, Seat of the Empire #FromPrevious #Lands #UtilityLand
+1 Emeria's Call // Emeria, Shattered Skyclave #FromPrevious #MDFC #Protection
