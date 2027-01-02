@@ -1,0 +1,139 @@
+1 Atraxa, Praetors' Voice #Commander
+1 Akroma's Will #Protection #Finisher
+1 Arcane Denial #Protection #Draw
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Bayou #Lands
+1 Beastmaster Ascension #Finisher
+1 Birds of Paradise #Ramp
+1 Bloom Tender #Ramp
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Branching Evolution #Synergy
+1 Breeding Pool #Lands
+1 Bristly Bill, Spine Sower #Synergy
+1 Brokers Ascendancy #Synergy
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Corpsejack Menace #Synergy
+1 Danny Pink #Draw
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Doubling Season #Synergy
+1 Dovin's Veto #Protection
+1 Dr. Joseph M'Benga #Synergy
+1 Dreamtide Whale #Synergy
+1 Elves of Deep Shadow #Ramp
+1 Esper Sentinel #Draw
+1 Everflowing Chalice #Ramp
+1 Evolution Sage #Synergy
+1 Exotic Orchard #Lands
+1 Fathom Mage #Draw
+1 Flooded Strand #Lands #UtilityLand
+1 Flux Channeler #Synergy
+1 Forest #Lands
+1 Godless Shrine #Lands
+1 Hallowed Fountain #Lands
+1 Hardened Scales #Synergy
+1 Herald of Secret Streams #Synergy
+1 Heroic Intervention #Protection
+1 Incubation Druid #Ramp
+1 Inexorable Tide #Synergy
+1 Innkeeper's Talent #Synergy
+1 Inspiring Call #Protection #Draw
+1 Island #Lands
+1 Kami of Whispered Hopes #Synergy
+1 Kodama of the West Tree #Ramp
+1 Mana Confluence #Lands
+1 Managorger Hydra #Synergy
+1 Marsh Flats #Lands #UtilityLand
+1 Metastatic Evangel #Synergy
+1 Misty Rainforest #Lands #UtilityLand
+1 Morphic Pool #Lands
+1 Mystic Remora #Draw
+1 Nature's Lore #Ramp
+1 Noble Hierarch #Ramp
+1 Ouroboroid #Synergy
+1 Overgrown Tomb #Lands
+1 Overwhelming Stampede #Synergy
+1 Ozolith, the Shattered Spire #Synergy
+1 Path to Exile #Removal
+1 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Pollywog Prodigy #Draw
+1 Reflecting Pool #Lands
+1 Rejuvenating Springs #Lands
+1 Ripples of Potential #Protection
+1 Rishkar, Peema Renegade #Ramp
+1 Savannah #Lands
+1 Scrubland #Lands
+1 Sea of Clouds #Lands
+1 Shalai, Voice of Plenty #Synergy
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Sphere Grid #Synergy
+1 Staff of Compleation #Removal #Ramp
+1 Stubborn Denial #Protection
+1 Swamp #Lands
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Tekuthal, Inquiry Dominus #Synergy
+1 Temple Garden #Lands
+1 Terrasymbiosis #Synergy
+1 The Ozolith #Synergy
+1 Three Visits #Ramp
+1 Thrummingbird #Synergy
+1 Tidus, Yuna's Guardian #Draw
+1 Tropical Island #Lands
+1 Tundra #Lands
+1 Underground Sea #Lands
+1 Undergrowth Stadium #Lands
+1 Vault of Champions #Lands
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vigorbloom Charm #Protection #Draw
+1 Warden of the Grove #Synergy
+1 Watery Grave #Lands
+1 Winding Constrictor #Synergy
+1 Winds of Abandon #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Canopy Vista #BudgetSwap #Lands
+1 Gemstone Mine #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Teferi, Time Raveler #BudgetSwap #Draw
+1 Mirrex #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Teferi's Protection #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Farewell #MetaTech #Wipe #HateTech
+1 Narset Transcendent #MetaTech #Draw #HateTech
+
+CONSIDERING:
+1 Veil of Summer #VerifiedAlt #Protection #Draw
+1 Return to Nature #VerifiedAlt #Removal
+1 Heritage Reclamation #VerifiedAlt #Removal #Draw
+1 Vorinclex, Monstrous Raider #RunnerUp #Finisher
+1 Vraska, Betrayal's Sting #RunnerUp #Ramp #Draw
+1 Rhystic Study #RunnerUp #Draw
+1 Karn's Bastion #RunnerUp #Lands
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Zagoth Triome #RunnerUp #Lands
+1 Indatha Triome #RunnerUp #Lands
+1 Spara's Headquarters #RunnerUp #Lands
+1 Smothering Tithe #RunnerUp #Ramp
+1 Mana Drain #RunnerUp #Protection
+1 Ezuri, Stalker of Spheres #RunnerUp #Draw
+1 Prologue to Phyresis #RunnerUp #Draw
+1 Ajani, Mentor of Heroes #FromPrevious #Draw
+1 Ajani, Sleeper Agent #FromPrevious #Synergy
+1 An Offer You Can't Refuse #FromPrevious #Protection
+1 Ashiok, Dream Render #FromPrevious #Synergy
+1 Bred for the Hunt #FromPrevious #Draw
+1 Carth the Lion #FromPrevious #Draw
+1 Contagion Engine #FromPrevious #Synergy
+1 Counterspell #FromPrevious #Protection

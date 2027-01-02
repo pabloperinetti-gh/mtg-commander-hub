@@ -1,0 +1,139 @@
+1 Yuma, Proud Protector #Commander
+1 Aftermath Analyst #Recursion
+1 Akroma's Will #Protection #Finisher
+1 Ancient Greenwarden #Synergy
+1 Archdruid's Charm #Removal #Finisher
+1 Arid Mesa #Lands #UtilityLand
+1 Avenger of Zendikar #Synergy
+1 Azusa, Lost but Seeking #Synergy
+1 Beast Within #Removal
+1 Belladonna Took #Draw
+1 Boros Charm #Protection #Removal
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Conduit of Worlds #Synergy
+1 Conduit Pylons #Lands
+1 Crucible of Worlds #Synergy
+1 Dal R'El, Augment Orphan #Ramp #Draw
+1 Dawn's Truce #Protection
+1 Deflecting Swat #Synergy
+1 Desert of the Fervent #Lands
+1 Desert of the Indomitable #Lands
+1 Desert of the True #Lands
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Dryad of the Ilysian Grove #Synergy
+1 Dune Chanter #Ramp
+1 Elvish Reclaimer #Ramp
+1 Endurance #Synergy
+1 Exploration #Synergy
+1 Exploration Broodship #Recursion
+1 Faithless Looting #Draw #Recursion
+1 Flawless Maneuver #Protection
+4 Forest #Lands
+1 Garruk's Uprising #Draw
+1 Hashep Oasis #Lands
+1 Hazezon, Shaper of Sand #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Icetill Explorer #Synergy
+1 Jetmir's Garden #Lands
+1 Knight of the Reliquary #Ramp
+1 Lazotep Quarry #Lands #UtilityLand
+1 Life from the Loam #Recursion
+1 Loran of the Third Path #Draw
+1 Lotus Cobra #Ramp
+1 Lumra, Bellow of the Woods #Recursion
+1 Misty Rainforest #Lands #UtilityLand
+1 Mole Man, Moloid Master #Synergy
+1 Mountain #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Omnath, Locus of Rage #Removal
+1 Oracle of Mul Daya #Synergy
+1 Path to Exile #Removal
+1 Plains #Lands
+1 Plateau #Lands
+1 Purphoros, God of the Forge #Synergy
+1 Ramunap Excavator #Synergy
+1 Ramunap Ruins #Lands
+1 Sacred Foundry #Lands
+1 Sand Scout #Synergy
+1 Savannah #Lands
+1 Scapeshift #Ramp
+1 Scavenger Grounds #Lands #UtilityLand
+1 Scute Swarm #Synergy
+1 Shefet Dunes #Lands #UtilityLand
+1 Six #Synergy
+1 Snow-Covered Forest #Lands
+1 Snow-Covered Mountain #Lands
+1 Snow-Covered Plains #Lands
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Spire Garden #Lands
+1 Splendid Reclamation #Recursion
+1 Springbloom Druid #Ramp
+1 Starting Town #Lands
+1 Stomping Ground #Lands
+1 Survivors' Encampment #Lands #UtilityLand
+1 Swords to Plowshares #Removal
+1 Sylvan Library #Synergy
+1 Sylvan Safekeeper #Synergy
+1 Taiga #Lands
+1 Tannuk, Memorial Ensign #Draw
+1 Temple Garden #Lands
+1 Three Visits #Ramp
+1 Tireless Provisioner #Ramp
+1 Titania, Protector of Argoth #Recursion
+1 Traveling Chocobo #Synergy
+1 Valakut Exploration #Draw
+1 Vanquish the Horde #Wipe
+1 Verdant Catacombs #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Zuran Orb #Synergy
+
+SIDEBOARD:
+1 Naya Panorama #BudgetSwap #Lands #UtilityLand
+1 Exotic Orchard #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Sunscorched Divide #BudgetSwap #Lands
+1 Riftstone Portal #BudgetSwap #Lands
+1 Plargg, Dean of Chaos // Augusta, Dean of Order #BudgetSwap #Draw
+1 Outcaster Trailblazer #BudgetSwap #Ramp #Draw
+1 Valorous Stance #BudgetSwap #Protection #Removal
+1 Mossfire Valley #BudgetSwap #Lands
+1 Flagstones of Trokair #BudgetSwap #Lands #UtilityLand
+1 Requisition Raid #BudgetSwap #Removal
+1 Wreck and Rebuild #BudgetSwap #Removal #Recursion
+1 Angel of Indemnity #MetaTech #Recursion #Finisher
+1 Hostile Desert #MetaTech #Lands #UtilityLand
+1 Perpetual Timepiece #MetaTech #Synergy
+1 Teferi's Protection #MetaTech #Protection
+
+CONSIDERING:
+1 Vigorbloom Charm #VerifiedAlt #Protection #Draw
+1 Veil of Summer #VerifiedAlt #Protection #Draw
+1 Valorous Stance #VerifiedAlt #Protection #Removal
+1 Emergency Eject #VerifiedAlt #Removal
+1 Kozilek's Command #VerifiedAlt #Removal #Ramp
+1 Cactus Preserve #RunnerUp #Lands
+1 Bristling Backwoods #RunnerUp #Lands
+1 Creosote Heath #RunnerUp #Lands
+1 Abraded Bluffs #RunnerUp #Lands
+1 Dunes of the Dead #RunnerUp #Lands
+1 Arid Archway #RunnerUp #Lands
+1 Crop Rotation #RunnerUp #Ramp
+1 Mirage Mesa #RunnerUp #Lands
+1 Spelunking #RunnerUp #Ramp #Draw
+1 Desert Warfare #RunnerUp #Synergy
+1 Painted Bluffs #RunnerUp #Lands
+1 Arcane Signet #FromPrevious #Ramp
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Blasphemous Act #FromPrevious #Synergy
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Chaos Warp #FromPrevious #Synergy
+1 Craterhoof Behemoth #FromPrevious #Finisher

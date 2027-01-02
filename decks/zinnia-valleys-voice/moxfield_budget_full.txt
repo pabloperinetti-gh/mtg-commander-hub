@@ -1,0 +1,137 @@
+1 Zinnia, Valley's Voice #Commander
+1 Adarkar Wastes #Lands
+1 Aether Channeler #Draw
+1 Agate Instigator #Synergy
+1 Ainok Strike Leader #Protection
+1 Akroma's Will #Protection #Finisher
+1 An Offer You Can't Refuse #Protection
+1 Arabella, Abandoned Doll #Synergy
+1 Arcane Signet #Ramp
+1 Azorius Signet #Ramp
+1 Battlefield Forge #Lands
+1 Boros Charm #Protection #Removal
+1 Boros Signet #Ramp
+1 Captain Jean-Luc Picard #Synergy
+1 Caretaker's Talent #Draw
+1 Cascade Bluffs #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Clifftop Retreat #Lands
+1 Command Tower #Lands
+1 Counterspell #Protection
+1 Curiosity Crafter #Draw
+1 Dawn's Truce #Protection
+1 Delney, Streetwise Lookout #Synergy
+1 Dovin's Veto #Protection
+1 Enduring Innocence #Draw
+1 Ephemerate #Removal
+1 Exalted Sunborn #Synergy
+1 Exotic Orchard #Lands
+1 Fellwar Stone #Ramp
+1 Ferrous Lake #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Fortune Teller's Talent #Synergy
+1 Glacial Fortress #Lands
+1 Hallowed Fountain #Lands
+1 Humble Defector #Draw
+1 Impact Tremors #Synergy
+1 Imperial Recruiter #Tutor
+1 Island #Lands
+1 Izzet Signet #Ramp
+1 Jacked Rabbit #Synergy
+1 Mirrex #Lands
+1 Molten Gatekeeper #Recursion
+4 Mountain #Lands
+1 Mulldrifter #Draw
+1 Mystic Gate #Lands
+1 Nesting Dovehawk #Synergy
+1 Ornithopter of Paradise #Ramp
+1 Panharmonicon #Synergy
+1 Path to Exile #Removal
+2 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Pollywog Prodigy #Draw
+1 Purphoros, God of the Forge #Synergy
+1 Rapid Hybridization #Removal
+1 Recruiter of the Guard #Tutor
+1 Reflecting Pool #Lands
+1 Release to the Wind #Removal
+1 Remorseful Cleric #HateTech
+1 Restoration Angel #Synergy
+1 Rose Room Treasurer #Ramp
+1 Rugged Prairie #Lands
+1 Sacred Foundry #Lands
+1 Sea of Clouds #Lands
+1 Selfless Spirit #Protection
+1 Shared Animosity #Synergy
+1 Shivan Reef #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Skullclamp #Draw
+1 Skyclave Apparition #Synergy
+1 Skycloud Expanse #Lands
+1 Sol Ring #Ramp
+1 Speaker of the Heavens #Synergy
+1 Spectator Seating #Lands
+1 Starfield Vocalist #Synergy
+1 Steam Vents #Lands
+1 Sulfur Falls #Lands
+1 Sunbillow Verge #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sunscorched Divide #Lands
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Talisman of Conviction #Ramp
+1 Talisman of Creativity #Ramp
+1 Talisman of Progress #Ramp
+1 The Battle of Bywater #Wipe
+1 The Theorist, Jace Beleren #Draw
+1 Thraben Charm #Removal #Finisher
+1 Training Center #Lands
+1 Warleader's Call #Synergy
+1 Weftstalker Ardent #Synergy
+1 Welcoming Vampire #Draw
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Volcanic Island #UpgradeTarget #Lands
+1 Tundra #UpgradeTarget #Lands
+1 Plateau #UpgradeTarget #Lands
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Elspeth, Storm Slayer #UpgradeTarget #Removal
+1 Calmwater Mentor #UpgradeTarget #Tutor
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Marsh Flats #UpgradeTarget #Lands #UtilityLand
+1 Arid Mesa #UpgradeTarget #Lands #UtilityLand
+1 Polluted Delta #UpgradeTarget #Lands #UtilityLand
+1 Galadriel's Dismissal #UpgradeTarget #Synergy
+1 Teferi's Protection #MetaTech #Protection
+
+CONSIDERING:
+1 Strix Serenade #VerifiedAlt #Protection
+1 Season of the Burrow #VerifiedAlt #Removal #Recursion
+1 Vandalblast #VerifiedAlt #Removal
+1 Prismari Command #VerifiedAlt #Removal
+1 Retaliate #VerifiedAlt #Wipe
+1 Sheltered by Ghosts #VerifiedAlt #Removal
+1 Kitesail Larcenist #VerifiedAlt #Ramp
+1 Seachrome Coast #RunnerUp #Lands
+1 Raugrin Triome #RunnerUp #Lands
+1 Witty Roastmaster #RunnerUp #Synergy
+1 Curiosity Crafter #RunnerUp #Draw
+1 Ojer Taq, Deepest Foundation // Temple of Civilization #RunnerUp #Ramp
+1 Rapid Augmenter #RunnerUp #Synergy
+1 Temple of Triumph #RunnerUp #Lands
+1 Temple of Enlightenment #RunnerUp #Lands
+1 Spirited Companion #RunnerUp #Draw
+1 Austere Command #FromPrevious #Wipe
+1 Bennie Bracks, Zoologist #FromPrevious #Draw
+1 Cloud of Faeries #FromPrevious #Synergy
+1 Dauntless Dismantler #FromPrevious #Synergy
+1 Eiganjo, Seat of the Empire #FromPrevious #Lands #UtilityLand
+1 Faerie Mastermind #FromPrevious #Draw
+1 Fountainport #FromPrevious #Lands #UtilityLand
+1 Fury #FromPrevious #Finisher

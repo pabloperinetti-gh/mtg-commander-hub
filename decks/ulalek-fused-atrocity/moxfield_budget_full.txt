@@ -1,0 +1,140 @@
+1 Ulalek, Fused Atrocity #Commander
+1 Adarkar Wastes #Lands
+1 Akroma's Will #Protection #Finisher
+1 All Is Dust #Synergy
+1 Anticausal Vestige #Draw
+1 Arcane Signet #Ramp
+1 Assassin's Trophy #Removal
+1 Awakening Zone #Ramp
+1 Azlask, the Swelling Scourge #Protection #Finisher
+1 Battlefield Forge #Lands
+1 Birds of Paradise #Ramp
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Boros Charm #Protection #Removal
+1 Breeding Pool #Lands
+1 Brushland #Lands
+1 Cascade Bluffs #Lands
+1 Cascading Cataracts #Lands
+1 Cavern of Souls #Lands
+1 Caves of Koilos #Lands
+1 Chittering Dispatcher #Ramp
+1 Chronicle of Victory #Draw
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Corrupted Crossroads #Lands
+1 Crib Swap #Removal
+1 Dawn's Truce #Protection
+1 Eldrazi Ravager #Recursion
+1 Eldrazi Temple #Lands
+1 Eldritch Immunity #Protection
+1 Emrakul's Messenger #Ramp
+1 Endbringer #Removal #Draw
+1 Exotic Orchard #Lands
+1 Farseek #Ramp
+1 Fire-Lit Thicket #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Grove #Lands
+1 Forest #Lands
+1 Forsaken Monument #Finisher
+1 Garruk's Uprising #Draw
+1 Gathering Stone #Draw
+1 Glaring Fleshraker #Ramp
+1 Herald of Kozilek #Ramp
+1 Herald's Horn #Ramp #Draw
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Hideous Taskmaster #Finisher
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+1 Idol of False Gods #Ramp
+1 Island #Lands
+1 It That Heralds the End #Synergy
+1 Karplusan Forest #Lands
+1 Kozilek, Butcher of Truth #Draw
+1 Kozilek's Command #Removal #Ramp
+1 Kozilek's Unsealing #Ramp #Draw
+1 Llanowar Wastes #Lands
+1 Mistrise Village #Lands
+1 Mountain #Lands
+1 Nature's Lore #Ramp
+1 Null Elemental Blast #Protection
+1 Nulldrifter #Draw #Finisher
+1 Overgrown Tomb #Lands
+1 Path of Annihilation #Ramp
+1 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Reflecting Pool #Lands
+1 Rise of the Eldrazi #Removal #Finisher
+1 Secluded Courtyard #Lands
+1 Shivan Reef #Lands
+1 Sire of Stagnation #Draw
+1 Snapping Voidcraw #Ramp #Draw
+1 Sol Ring #Ramp
+1 Sowing Mycospawn #Ramp
+1 Spawnbed Protector #Ramp #Recursion
+1 Starting Town #Lands
+1 Sulfurous Springs #Lands
+1 Swamp #Lands
+1 Swan Song #Protection
+1 Talisman of Creativity #Ramp
+1 Talisman of Curiosity #Ramp
+1 Talisman of Dominance #Ramp
+1 Talisman of Impulse #Ramp
+1 Talisman of Resilience #Ramp
+1 Temple Garden #Lands
+1 Thran Dynamo #Ramp
+1 Three Visits #Ramp
+1 Twilight Mire #Lands
+1 Ugin, Eye of the Storms #Ramp #Draw
+1 Ugin's Binding #Recursion
+1 Ugin's Labyrinth #Lands
+1 Ulamog, the Ceaseless Hunger #Finisher
+1 Ulamog, the Defiler #Synergy
+1 Unclaimed Territory #Lands
+1 Underground River #Lands
+1 Up the Beanstalk #Draw
+1 Urza's Incubator #Ramp
+1 Wastescape Battlemage #Removal
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Bastion #Lands
+1 Writhing Chrysalis #Ramp
+1 Yavimaya Coast #Lands
+
+SIDEBOARD:
+1 Tropical Island #UpgradeTarget #Lands
+1 Bayou #UpgradeTarget #Lands
+1 Taiga #UpgradeTarget #Lands
+1 Savannah #UpgradeTarget #Lands
+1 Zhulodok, Void Gorger #UpgradeTarget #Synergy
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Delighted Halfling #UpgradeTarget #Ramp
+1 Emrakul, the Promised End #MetaTech #Protection #Finisher
+1 Void Winnower #MetaTech #HateTech
+1 Emrakul, the World Anew #MetaTech #Protection #Finisher
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Eye of Ugin #RunnerUp #Lands #UtilityLand
+1 Echoes of Eternity #RunnerUp #Synergy
+1 Conduit of Ruin #RunnerUp #Synergy
+1 Ugin, the Ineffable #RunnerUp #Removal #Ramp
+1 Ulamog, the Infinite Gyre #RunnerUp #Removal #Finisher
+1 Kozilek, the Great Distortion #RunnerUp #Protection #Draw
+1 Ancient Tomb #RunnerUp #Lands
+1 Urza's Tower #RunnerUp #Lands
+1 Urza's Power Plant #RunnerUp #Lands
+1 Urza's Mine #RunnerUp #Lands
+1 Basalt Monolith #RunnerUp #Ramp
+1 Sanctum of Ugin #RunnerUp #Lands #UtilityLand
+1 Shrine of the Forsaken Gods #RunnerUp #Lands
+1 Emrakul, the Exigent Doom #RunnerUp #Ramp #Finisher
+1 Kozilek, the Broken Reality #RunnerUp #Draw #Finisher
+1 Skittering Cicada #RunnerUp #Synergy
+1 Abstruse Appropriation #FromPrevious #Removal
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Artisan of Kozilek #FromPrevious #Recursion
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Blood Crypt #FromPrevious #Lands
+1 Bloodstained Mire #FromPrevious #Lands #UtilityLand
+1 Calamity of the Titans #FromPrevious #Synergy
+1 Chromatic Lantern #FromPrevious #Ramp
