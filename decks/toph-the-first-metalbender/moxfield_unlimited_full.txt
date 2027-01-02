@@ -1,0 +1,141 @@
+1 Toph, the First Metalbender #Commander
+1 Taiga #Lands
+1 Savannah #Lands
+1 Plateau #Lands
+1 Stomping Ground #Lands
+1 Temple Garden #Lands
+1 Sacred Foundry #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Wooded Foothills #Lands #UtilityLand
+1 Arid Mesa #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Verdant Catacombs #Lands #UtilityLand
+1 Scalding Tarn #Lands #UtilityLand
+1 Bloodstained Mire #Lands #UtilityLand
+1 Marsh Flats #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Prismatic Vista #Lands #UtilityLand
+1 Command Tower #Lands
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Exotic Orchard #Lands
+1 Spire Garden #Lands
+1 Bountiful Promenade #Lands
+1 Spectator Seating #Lands
+1 Horizon Canopy #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Ba Sing Se #Lands
+1 Tree of Tales #Lands
+1 Ancient Den #Lands
+1 Great Furnace #Lands
+3 Forest #Lands
+1 Plains #Lands
+1 Mountain #Lands
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Lotus Petal #Ramp
+1 Arcane Signet #Ramp
+1 Liquimetal Torque #Ramp
+1 Ornithopter of Paradise #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Badgermole Cub #Synergy
+1 Great Divide Guide #Ramp
+1 Lotus Cobra #Ramp
+1 Nature's Lore #Ramp
+1 Exploration #Synergy
+1 Amulet of Vigor #HateTech
+1 The Ozolith #Synergy
+1 Zuran Orb #Synergy
+1 Expedition Map #Ramp
+1 Mishra's Bauble #Draw
+1 Hardened Scales #Synergy
+1 Ichor Wellspring #Draw
+1 Bristly Bill, Spine Sower #Synergy
+1 Dryad of the Ilysian Grove #Synergy
+1 Tireless Provisioner #Ramp
+1 Tannuk, Memorial Ensign #Draw
+1 Evolution Sage #Synergy
+1 Scute Swarm #Synergy
+1 Toph, the Blind Bandit #Synergy
+1 Earthbender Ascension #Ramp
+1 Earthbending Student #Synergy
+1 Tezzeret, Cruel Captain #Tutor
+1 Toph, Earthbending Master #Synergy
+1 Toph, Hardheaded Teacher #Recursion
+1 Brightglass Gearhulk #Tutor
+1 Bumi, Eclectic Earthbender #Synergy
+1 Esper Sentinel #Draw
+1 Sylvan Library #Synergy
+1 Terrasymbiosis #Synergy
+1 Green Sun's Zenith #Synergy
+1 Eladamri's Call #Tutor
+1 Finale of Devastation #Finisher
+1 Toph, Greatest Earthbender #Finisher
+1 Bumi, Unleashed #Synergy
+1 Jetmir, Nexus of Revels #Finisher
+1 Soul-Guide Lantern #Draw
+1 Stone of Erech #Draw #HateTech
+1 Thraben Charm #Removal #Finisher
+1 Haywire Mite #Synergy
+1 Swords to Plowshares #Removal
+1 Path to Exile #Removal
+1 Origin of Metalbending #Protection #Removal
+1 Beast Within #Removal
+1 Redirect Lightning #Protection
+1 Deflecting Swat #Synergy
+1 Veil of Summer #Protection #Draw
+1 Planar Outburst #Wipe
+1 Heroic Intervention #Protection
+1 Boros Charm #Protection #Removal
+1 Flawless Maneuver #Protection
+1 Inspiring Call #Protection #Draw
+1 Earthshape #Protection
+1 Clever Concealment #Protection
+1 Akroma's Will #Protection #Finisher
+
+SIDEBOARD:
+1 Fire Nation Palace #BudgetSwap #Lands #UtilityLand
+1 Cascading Cataracts #BudgetSwap #Lands
+1 Rootbound Crag #BudgetSwap #Lands
+1 Edgewall Innkeeper #BudgetSwap #Draw
+1 Naya Panorama #BudgetSwap #Lands #UtilityLand
+1 Dal R'El, Augment Orphan #BudgetSwap #Ramp #Draw
+1 Mossfire Valley #BudgetSwap #Lands
+1 Rugged Prairie #BudgetSwap #Lands
+1 Ka-Zar of the Savage Land #BudgetSwap #Synergy
+1 Chromatic Star #BudgetSwap #Ramp #Draw
+1 Gemstone Mine #BudgetSwap #Lands
+1 Aether Hub #BudgetSwap #Lands
+1 The Stasis Coffin #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+1 Silence #MetaTech #HateTech
+1 Underworld Breach #MetaTech #Recursion
+
+CONSIDERING:
+1 Dal R'El, Augment Orphan #VerifiedAlt #Ramp #Draw
+1 Walking Ballista #VerifiedAlt #Removal
+1 Crop Rotation #RunnerUp #Ramp
+1 Urza's Saga #RunnerUp #Lands #UtilityLand
+1 Sylvan Safekeeper #RunnerUp #Synergy
+1 Ashaya, Soul of the Wild #RunnerUp #Synergy
+1 Chromatic Lantern #RunnerUp #Ramp
+1 Candelabra of Tawnos #RunnerUp #Synergy
+1 Inventors' Fair #RunnerUp #Lands #UtilityLand
+1 Lotus Field #RunnerUp #Lands
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Mox Opal #RunnerUp #Ramp
+1 Mycosynth Lattice #RunnerUp #Synergy
+1 Avatar Kyoshi, Earthbender #RunnerUp #Synergy
+1 Terra Eternal #RunnerUp #Synergy
+1 Field of the Dead #RunnerUp #Lands
+1 Ancient Greenwarden #FromPrevious #Synergy
+1 Arachnogenesis #FromPrevious #Protection
+1 Avenger of Zendikar #FromPrevious #Synergy
+1 Azusa, Lost but Seeking #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Commercial District #FromPrevious #Lands
+1 Conduit of Worlds #FromPrevious #Synergy

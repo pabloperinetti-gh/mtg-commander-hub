@@ -1,0 +1,137 @@
+1 Voja, Jaws of the Conclave #Commander
+1 Akroma's Will #Protection #Finisher
+1 Allosaurus Shepherd #Synergy
+1 Annie Joins Up #Removal
+1 Arbor Elf #Synergy
+1 Arid Mesa #Lands #UtilityLand
+1 Arwen, Weaver of Hope #Synergy
+1 Avacyn's Pilgrim #Ramp
+1 Beast Whisperer #Draw
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Bloodstained Mire #Lands #UtilityLand
+1 Bloom Tender #Ramp
+1 Boros Charm #Protection #Removal
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Bramblewood Paragon #Synergy
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Brushland #Lands
+1 Cavern of Souls #Lands
+1 Cemetery Prowler #Ramp
+1 Champions of the Perfect #Draw
+1 Chomping Changeling #Synergy
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Craterhoof Behemoth #Finisher
+1 Dawn's Truce #Protection
+1 Deflecting Swat #Synergy
+1 Delighted Halfling #Ramp
+1 Dionus, Elvish Archdruid #Synergy
+1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
+1 Druid of the Anima #Ramp
+1 Eladamri's Call #Tutor
+1 Elvish Archdruid #Ramp
+1 Elvish Mystic #Ramp
+1 Elvish Warmaster #Synergy
+1 Endurance #Synergy
+1 Exotic Orchard #Lands
+1 Finale of Devastation #Finisher
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+3 Forest #Lands
+1 Formidable Speaker #Tutor
+1 Fyndhorn Elves #Ramp
+1 Guardian Project #Draw
+1 Gyre Sage #Ramp
+1 Heroic Intervention #Protection
+1 Horizon Canopy #Lands #UtilityLand
+1 Incubation Druid #Ramp
+1 Inspiring Call #Protection #Draw
+1 Karplusan Forest #Lands
+1 Kutzil, Malamet Exemplar #Draw #HateTech
+1 Leaf-Crowned Visionary #Draw
+1 Llanowar Elves #Ramp
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Marwyn, the Nurturer #Synergy
+1 Masked Vandal #Removal
+1 Maskwood Nexus #Synergy
+1 Mirror Entity #Synergy
+1 Misty Rainforest #Lands #UtilityLand
+1 Mountain #Lands
+1 Paradise Druid #Ramp
+1 Path to Exile #Removal
+1 Plains #Lands
+1 Plateau #Lands
+1 Plaza of Heroes #Lands
+1 Priest of Titania #Ramp
+1 Realmwalker #Synergy
+1 Reclamation Sage #Removal
+1 Rhythm of the Wild #Synergy
+1 Roaming Throne #Synergy
+1 Sacred Foundry #Lands
+1 Savannah #Lands
+1 Scalding Tarn #Lands #UtilityLand
+1 Selvala, Explorer Returned #Ramp
+1 Selvala, Heart of the Wilds #Draw
+1 Shalai and Hallar #Synergy
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Spire Garden #Lands
+1 Stomping Ground #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Swords to Plowshares #Removal
+1 Taiga #Lands
+1 Taurean Mauler #Synergy
+1 Temple Garden #Lands
+1 Terrasymbiosis #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Torgal, A Fine Hound #Ramp
+1 Toski, Bearer of Secrets #Draw
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Fire-Lit Thicket #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Sunscorched Divide #BudgetSwap #Lands
+1 Mossfire Valley #BudgetSwap #Lands
+1 Rugged Prairie #BudgetSwap #Lands
+1 Rootbound Crag #BudgetSwap #Lands
+1 Sunpetal Grove #BudgetSwap #Lands
+1 Devoted Druid #BudgetSwap #Ramp
+1 Archdruid's Charm #BudgetSwap #Removal #Finisher
+1 Teferi's Protection #MetaTech #Protection
+1 Sword of Body and Mind #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Vigorbloom Charm #VerifiedAlt #Protection #Draw
+1 All Will Be One #RunnerUp #Synergy
+1 Jetmir's Garden #RunnerUp #Lands
+1 Lightning Greaves #RunnerUp #Synergy
+1 Circle of Dreams Druid #RunnerUp #Ramp
+1 Arcane Signet #RunnerUp #Ramp
+1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
+1 Damning Verdict #RunnerUp #Wipe
+1 The Great Henge #RunnerUp #Ramp #Draw
+1 Three Tree City #RunnerUp #Lands #UtilityLand
+1 Aura Shards #RunnerUp #Removal
+1 Hollowhenge Overlord #RunnerUp #Synergy
+1 Evolution Witness #RunnerUp #Recursion
+1 Reliquary Tower #RunnerUp #Lands
+1 Imperious Perfect #RunnerUp #Synergy
+1 Tolsimir, Friend to Wolves #RunnerUp #Synergy
+1 Archangel Avacyn // Avacyn, the Purifier #FromPrevious #Protection
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Blind Obedience #FromPrevious #Synergy
+1 Branching Evolution #FromPrevious #Synergy
+1 Changeling Wayfinder #FromPrevious #Ramp
+1 Chord of Calling #FromPrevious #Tutor
+1 Eiganjo, Seat of the Empire #FromPrevious #Lands #UtilityLand

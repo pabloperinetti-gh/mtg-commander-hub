@@ -1,0 +1,132 @@
+1 Felothar the Steadfast #Commander
+1 Sol Ring #Ramp
+1 Arcane Signet #Ramp
+1 Birds of Paradise #Ramp
+1 Arboreal Grazer #Ramp
+1 Overgrown Battlement #Ramp
+1 Sylvan Caryatid #Ramp
+1 Wall of Roots #Ramp
+1 Great Forest Druid #Ramp
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Farseek #Ramp
+1 Axebane Guardian #Synergy
+1 Arbor Adherent #Ramp
+1 Shield Sphere #Synergy
+1 Walking Bulwark #Synergy
+1 Wall of Blossoms #Draw
+1 Wall of Omens #Draw
+1 Crashing Drawbridge #Synergy
+1 Crystal Barricade #Synergy
+1 Stalwart Shield-Bearers #Synergy
+1 Blight Pile #Finisher
+1 Weathered Sentinels #Protection
+1 Carven Caryatid #Draw
+1 Doran, the Siege Tower #Synergy
+1 Doran, Besieged by Time #Synergy
+1 Huatli, the Sun's Heart #Synergy
+1 Assault Formation #Synergy
+1 Bedrock Tortoise #Synergy
+1 Baldin, Century Herdmaster #Finisher
+1 Tree of Perdition #Synergy
+1 Tree of Redemption #Synergy
+1 Indomitable Ancients #Synergy
+1 Rampart Architect #Ramp
+1 Betor, Kin to All #Draw #Finisher
+1 The Walls of Ba Sing Se #Finisher
+1 Welcoming Vampire #Draw
+1 Rammas Echor, Ancient Shield #Draw
+1 Fecund Greenshell #Draw #Finisher
+1 Guardian Project #Draw
+1 Ohran Frostfang #Draw
+1 Beast Whisperer #Draw
+1 Staff of Compleation #Removal #Ramp
+1 Meekstone #Synergy
+1 Tower Defense #Synergy
+1 Stoneskin #Synergy
+1 MacCready, Lamplight Mayor #Synergy
+1 Behind the Scenes #Synergy
+1 Sidar Kondo of Jamuraa #Synergy
+1 Triumph of the Hordes #Synergy
+1 Heroic Intervention #Protection
+1 Akroma's Will #Protection #Finisher
+1 Flawless Maneuver #Protection
+1 Dawn's Truce #Protection
+1 Slaughter the Strong #Synergy
+1 Dusk // Dawn #Wipe #Recursion
+1 Expel the Interlopers #Wipe
+1 Fell the Mighty #Wipe
+1 Swords to Plowshares #Removal
+1 Assassin's Trophy #Removal
+1 Anguished Unmaking #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Verdant Catacombs #Lands #UtilityLand
+1 Marsh Flats #Lands #UtilityLand
+1 Bayou #Lands
+1 Savannah #Lands
+1 Scrubland #Lands
+1 Overgrown Tomb #Lands
+1 Temple Garden #Lands
+1 Godless Shrine #Lands
+1 Reflecting Pool #Lands
+1 Undergrowth Stadium #Lands
+1 Bountiful Promenade #Lands
+1 Vault of Champions #Lands
+1 Sunpetal Grove #Lands
+1 Isolated Chapel #Lands
+1 Overgrown Farmland #Lands
+1 Hushwood Verge #Lands
+1 Wastewood Verge #Lands
+1 Llanowar Wastes #Lands
+1 Brushland #Lands
+1 Caves of Koilos #Lands
+1 Command Tower #Lands
+1 Exotic Orchard #Lands
+1 City of Brass #Lands
+1 Yavimaya, Cradle of Growth #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+3 Forest #Lands
+2 Plains #Lands
+1 Swamp #Lands
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Revitalizing Repast // Old-Growth Grove #MDFC #Protection
+1 Bleachbone Verge #Lands
+1 Horizon Canopy #Lands #UtilityLand
+1 The Needs of the Many #Protection
+
+SIDEBOARD:
+1 Twilight Mire #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Path to Exile #BudgetSwap #Removal
+1 Despark #BudgetSwap #Removal
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Teferi's Protection #MetaTech #Protection
+1 Dragonlord Dromoka #MetaTech #HateTech #Finisher
+
+CONSIDERING:
+1 Jaws of Defeat #RunnerUp #Synergy
+1 Ghalta the Immovable #RunnerUp #Synergy
+1 Last March of the Ents #RunnerUp #Draw
+1 Indatha Triome #RunnerUp #Lands
+1 Reunion of the House #RunnerUp #Recursion
+1 Brave the Sands #RunnerUp #Synergy
+1 Access Tunnel #RunnerUp #Lands
+1 Seedborn Muse #RunnerUp #Synergy
+1 Fortified Village #RunnerUp #Lands
+1 Smile at Death #RunnerUp #Recursion
+1 Ikra Shidiqi, the Usurper #RunnerUp #Synergy
+1 Towering Titan #RunnerUp #Finisher
+1 Woodland Cemetery #RunnerUp #Lands
+1 Reliquary Tower #RunnerUp #Lands
+1 Temple of Plenty #RunnerUp #Lands
+1 Temple of Silence #RunnerUp #Lands
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Beast Within #FromPrevious #Removal
+1 Blind Obedience #FromPrevious #Synergy
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Branchloft Pathway // Boulderloft Pathway #FromPrevious #Lands
+1 Brightclimb Pathway // Grimclimb Pathway #FromPrevious #Lands

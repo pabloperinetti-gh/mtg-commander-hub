@@ -1,0 +1,142 @@
+1 Y'shtola, Night's Blessed #Commander
+1 Adarkar Wastes #Lands
+1 Aetherflux Reservoir #Removal
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Bender's Waterskin #Ramp
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Bloodchief Ascension #Synergy
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Caves of Koilos #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Curiosity #Draw
+1 Dark Ritual #Ramp
+1 Dawn's Truce #Protection
+1 Deadly Rollick #Removal
+1 Debt to the Deathless #Finisher
+1 Delney, Streetwise Lookout #Synergy
+1 Deserted Beach #Lands
+1 Dig Through Time #Draw
+1 Dimir Signet #Ramp
+1 Dismember #Removal
+1 Emet-Selch of the Third Seat #Recursion
+1 Enduring Tenacity #Synergy
+1 Esper Sentinel #Draw
+1 Exotic Orchard #Lands
+1 Exsanguinate #Finisher
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Flare of Denial #Protection
+1 Flare of Fortitude #Protection
+1 Flare of Malice #Synergy
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Force of Negation #Protection
+1 Frantic Search #Draw
+1 Geist of Saint Thalia #Ramp
+1 Generous Gift #Removal
+1 Gloomlake Verge #Lands
+1 Godless Shrine #Lands
+1 Hallowed Fountain #Lands
+1 Impossible Choice #Removal #Draw
+1 Island #Lands
+1 Kambal, Consul of Allocation #Synergy
+1 Lethal Scheme #Removal #Draw
+1 Lotho, Corrupt Shirriff #Ramp
+1 Lyse Hext #Ramp #Finisher
+1 Mai, Scornful Striker #Synergy
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Mindbreak Trap #Synergy
+1 Misdirection #Protection
+1 Misty Rainforest #Lands #UtilityLand
+1 Mnemonic Betrayal #HateTech
+1 Morphic Pool #Lands
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Papalymo Totolymo #Synergy
+1 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Quantum Misalignment #Synergy
+1 Reflecting Pool #Lands
+1 Rewind #Protection
+1 Risky Shortcut #Draw
+1 Scalding Tarn #Lands #UtilityLand
+1 Scrubland #Lands
+1 Sea Gate Restoration // Sea Gate, Reborn #MDFC #Ramp
+1 Sea of Clouds #Lands
+1 Shattered Sanctum #Lands
+1 Sheoldred, the Apocalypse #Draw
+1 Shipwreck Marsh #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Snuff Out #Synergy
+1 Sol Ring #Ramp
+1 Split Up #Synergy
+1 Staff of Compleation #Removal #Ramp
+1 Starting Town #Lands
+1 Subtlety #Synergy
+2 Swamp #Lands
+1 Talisman of Dominance #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Progress #Ramp
+1 Torment of Hailfire #Finisher
+1 Toxic Deluge #Synergy
+1 Treasure Cruise #Draw
+1 Tundra #Lands
+1 Underground River #Lands
+1 Underground Sea #Lands
+1 Unwind #Protection
+1 Vault of Champions #Lands
+1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal #Protection #Removal
+1 Vito, Thorn of the Dusk Rose #Synergy
+1 Void Rend #Removal
+1 Watery Grave #Lands
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wound Reflection #Finisher
+
+SIDEBOARD:
+1 Prairie Stream #BudgetSwap #Lands
+1 Drowned Catacomb #BudgetSwap #Lands
+1 Skycloud Expanse #BudgetSwap #Lands
+1 Observed Stasis #BudgetSwap #Draw
+1 Teferi, Time Raveler #BudgetSwap #Draw
+1 Sunken Hollow #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Sunken Ruins #BudgetSwap #Lands
+1 Fetid Heath #BudgetSwap #Lands
+1 Desolate Mire #BudgetSwap #Lands
+1 White Auracite #BudgetSwap #Removal #Ramp
+1 The One Ring #MetaTech #Protection #Draw
+1 Grand Abolisher #MetaTech #HateTech
+1 Silence #MetaTech #HateTech
+1 Cleansing Nova #MetaTech #Wipe
+
+CONSIDERING:
+1 Malakir Rebirth // Malakir Mire #VerifiedAlt #MDFC #Ramp
+1 Faerie Mastermind #VerifiedAlt #Draw
+1 Ophidian Eye #RunnerUp #Draw
+1 Fierce Guardianship #RunnerUp #Protection
+1 Rhystic Study #RunnerUp #Draw
+1 Smothering Tithe #RunnerUp #Ramp
+1 Swords to Plowshares #RunnerUp #Removal
+1 Force of Will #RunnerUp #Protection
+1 Helm of the Ghastlord #RunnerUp #Draw
+1 Demonic Tutor #RunnerUp #Tutor
+1 Talion, the Kindly Lord #RunnerUp #Draw
+1 Mystic Remora #RunnerUp #Draw
+1 Ancient Tomb #RunnerUp #Lands
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Swan Song #RunnerUp #Protection
+1 Orcish Bowmasters #RunnerUp #Removal
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 An Offer You Can't Refuse #FromPrevious #Protection
+1 Animate Dead #FromPrevious #Synergy
+1 Archmage Emeritus #FromPrevious #Draw
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Azorius Signet #FromPrevious #Ramp
+1 Blind Obedience #FromPrevious #Synergy
+1 Brainstorm #FromPrevious #Draw

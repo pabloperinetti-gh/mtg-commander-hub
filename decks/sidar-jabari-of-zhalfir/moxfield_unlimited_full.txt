@@ -1,0 +1,141 @@
+1 Sidar Jabari of Zhalfir #Commander
+1 Adarkar Wastes #Lands
+1 Adeline, Resplendent Cathar #Synergy
+1 Akroma's Will #Protection #Finisher
+1 An Offer You Can't Refuse #Protection
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Battle Angels of Tyr #Ramp #Draw
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Buried Alive #Tutor
+1 Cavalier of Dawn #Recursion
+1 Cavalier of Night #Removal #Recursion
+1 Cavern of Souls #Lands
+1 Caves of Koilos #Lands
+1 Cecil, Dark Knight // Cecil, Redeemed Paladin #Protection
+1 Changeling Outcast #Synergy
+1 Chivalric Alliance #Draw
+1 Chronicle of Victory #Draw
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Corpse Knight #Finisher
+1 Crib Swap #Removal
+1 Dauntless Bodyguard #Protection
+1 Dawn's Truce #Protection
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Dovin's Veto #Protection
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elenda and Azor #Draw #Finisher
+1 Exotic Orchard #Lands
+1 Exsanguinator Cavalry #Synergy
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fellwar Stone #Ramp
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Foulmire Knight // Profane Insight #Draw
+1 Gloomlake Verge #Lands
+1 Godless Shrine #Lands
+1 Guardian of Faith #Protection
+1 Haakon, Stromgald Scourge #Recursion
+1 Hallowed Fountain #Lands
+1 Haytham Kenway #Protection
+1 Herald of Hoofbeats #Synergy
+1 Island #Lands
+1 Kindred Discovery #Draw
+1 Kinsbaile Cavalier #Finisher
+1 Knight Exemplar #Synergy
+1 Knight of the Ebon Legion #Synergy
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Marshal of Zhalfir #Synergy
+1 Midnight Reaper #Draw
+1 Misty Rainforest #Lands #UtilityLand
+1 Monument to Endurance #Ramp #Draw
+1 Moonshaker Cavalry #Finisher
+1 Morphic Pool #Lands
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Patchwork Banner #Ramp
+1 Path to Exile #Removal
+2 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Raise the Palisade #Wipe
+1 Reanimate #Synergy
+1 Reflecting Pool #Lands
+1 Roaming Throne #Synergy
+1 Scrubland #Lands
+1 Sea of Clouds #Lands
+1 Secluded Courtyard #Lands
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Skyhunter Strike Force #Synergy
+1 Sol Ring #Ramp
+1 Starting Town #Lands
+1 Summon: Knights of Round #Finisher
+1 Swamp #Lands
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Syr Konrad, the Grim #Synergy
+1 Syr Vondam, Sunstar Exemplar #Synergy
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talisman of Dominance #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Progress #Ramp
+1 Teferi's Ageless Insight #Draw
+1 Test of Priorities #Removal #Draw
+1 The Soul Stone #Ramp #Recursion
+1 Thraben Charm #Removal #Finisher
+1 Tundra #Lands
+1 Underground River #Lands
+1 Underground Sea #Lands
+1 Vault of Champions #Lands
+1 Vodalian Wave-Knight #Draw
+1 Watery Grave #Lands
+1 Westfold Rider #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Naya Panorama #BudgetSwap #Lands #UtilityLand
+1 Desolate Mire #BudgetSwap #Lands
+1 The Grey Havens #BudgetSwap #Lands
+1 Knight of the White Orchid #BudgetSwap #Ramp
+1 Fetid Heath #BudgetSwap #Lands
+1 Mystic Gate #BudgetSwap #Lands
+1 Skycloud Expanse #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Sunken Ruins #BudgetSwap #Lands
+1 Wintermoor Commander #BudgetSwap #Protection
+1 Locthwain Lancer #BudgetSwap #Draw #Finisher
+1 Valiant Knight #BudgetSwap #Finisher
+1 Teferi's Protection #MetaTech #Protection
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Knight of Dusk's Shadow #MetaTech #HateTech
+
+CONSIDERING:
+1 Emergency Eject #VerifiedAlt #Removal
+1 Arcane Denial #VerifiedAlt #Protection #Draw
+1 Hindering Light #VerifiedAlt #Protection #Draw
+1 Dismantling Wave #VerifiedAlt #Wipe
+1 Final Showdown #VerifiedAlt #Wipe #Protection
+1 Kozilek's Command #VerifiedAlt #Removal #Ramp
+1 Knights' Charge #RunnerUp #Recursion #Finisher
+1 Herald's Horn #RunnerUp #Ramp #Draw
+1 Raffine's Tower #RunnerUp #Lands
+1 Summon: Primal Odin #RunnerUp #Removal #Draw
+1 Bloodthirsty Conqueror #RunnerUp #Synergy
+1 Smitten Swordmaster // Curry Favor #RunnerUp #Finisher
+1 Entomb #RunnerUp #Tutor
+1 Murderous Rider // Swift End #RunnerUp #Removal
+1 Silverwing Squadron #RunnerUp #Finisher
+1 Lightning Greaves #RunnerUp #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Archaeomancer's Map #FromPrevious #Ramp #Tutor
+1 Archfiend of Ifnir #FromPrevious #Synergy
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Damn #FromPrevious #Removal
+1 Deadly Rollick #FromPrevious #Removal
+1 Filth #FromPrevious #Synergy

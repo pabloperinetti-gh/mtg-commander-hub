@@ -1,0 +1,128 @@
+1 Arcades, the Strategist #Commander
+1 Akroma's Will #Protection #Finisher
+1 An Offer You Can't Refuse #Protection
+1 Assault Formation #Synergy
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Bountiful Promenade #Lands
+1 Breeding Pool #Lands
+1 Carven Caryatid #Draw
+1 City of Brass #Lands
+1 Command Tower #Lands
+1 Counterspell #Protection
+1 Crashing Drawbridge #Synergy
+1 Crystal Barricade #Synergy
+1 Dovin's Veto #Protection
+1 Drift of Phantasms #Synergy
+1 Dusk // Dawn #Wipe #Recursion
+1 Eerie Interlude #Synergy
+1 Exotic Orchard #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Grove #Lands
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Flumph #Draw
+1 Force of Negation #Protection
+3 Forest #Lands
+1 Ghalta the Immovable #Synergy
+1 Glacial Fortress #Lands
+1 Hallowed Fountain #Lands
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 High Alert #Synergy
+1 Hindering Light #Protection #Draw
+1 Hinterland Harbor #Lands
+1 Hover Barrier #Synergy
+1 Hushwood Verge #Lands
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+2 Island #Lands
+1 Jeskai Barricade #Synergy
+1 Loyal Drake #Draw
+1 Mana Confluence #Lands
+1 Misty Rainforest #Lands #UtilityLand
+1 Mystic Gate #Lands
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Overflowing Basin #Lands
+1 Overgrown Battlement #Ramp
+1 Path to Exile #Removal
+1 Perimeter Captain #Synergy
+1 Plagon, Lord of the Beach #Draw
+2 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Rammas Echor, Ancient Shield #Draw
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Reflecting Pool #Lands
+1 Rejuvenating Springs #Lands
+1 Resolute Watchdog #Protection
+1 Retribution of the Meek #Wipe
+1 Return to Nature #Removal
+1 Saruli Caretaker #Ramp
+1 Sea of Clouds #Lands
+1 Shield Sphere #Synergy
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Skycloud Expanse #Lands
+1 Slaughter the Strong #Synergy
+1 Sol Ring #Ramp
+1 Stalwart Shield-Bearers #Synergy
+1 Sungrass Prairie #Lands
+1 Sunpetal Grove #Lands
+1 Sunscape Familiar #Ramp
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Sylvan Caryatid #Ramp
+1 Temple Garden #Lands
+1 The Pride of Hull Clade #Draw
+1 The Walls of Ba Sing Se #Finisher
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vigorbloom Charm #Protection #Draw
+1 Vine Trellis #Ramp
+1 Walking Bulwark #Synergy
+1 Wall of Blossoms #Draw
+1 Wall of Denial #Synergy
+1 Wall of Frost #Synergy
+1 Wall of Junk #Synergy
+1 Wall of Omens #Draw
+1 Wall of Roots #Ramp
+1 Wall of Runes #Synergy
+1 Wall of Stolen Identity #Synergy
+1 Weathered Sentinels #Protection
+1 Willowrush Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Yavimaya Coast #Lands
+1 Your Temple Is Under Attack #Protection #Draw
+
+SIDEBOARD:
+1 Tundra #UpgradeTarget #Lands
+1 Tropical Island #UpgradeTarget #Lands
+1 Savannah #UpgradeTarget #Lands
+1 Marsh Flats #UpgradeTarget #Lands #UtilityLand
+1 Gleaming Splendor #UpgradeTarget #Ramp #Draw
+1 Delighted Halfling #UpgradeTarget #Ramp
+1 Teferi's Protection #MetaTech #Protection
+
+CONSIDERING:
+1 Orator of Ojutai #VerifiedAlt #Draw
+1 Arcane Denial #VerifiedAlt #Protection #Draw
+1 Axebane Guardian #RunnerUp #Synergy
+1 Tetsuko Umezawa, Fugitive #RunnerUp #Synergy
+1 Meekstone #RunnerUp #Synergy
+1 Tower Defense #RunnerUp #Synergy
+1 Arcane Signet #RunnerUp #Ramp
+1 Tree of Redemption #RunnerUp #Synergy
+1 Shield-Wall Sentinel #RunnerUp #Tutor
+1 Spara's Headquarters #RunnerUp #Lands
+1 Brave the Sands #RunnerUp #Synergy
+1 Wall of Tanglecord #RunnerUp #Synergy
+1 Fell the Mighty #RunnerUp #Wipe
+1 Reliquary Tower #RunnerUp #Lands
+1 Lightning Greaves #RunnerUp #Synergy
+1 Wingmantle Chaplain #RunnerUp #Synergy
+1 Access Tunnel #FromPrevious #Lands
+1 Alchemist's Refuge #FromPrevious #Lands
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Blind Obedience #FromPrevious #Synergy
+1 Boseiju, Who Endures #FromPrevious #Lands #UtilityLand

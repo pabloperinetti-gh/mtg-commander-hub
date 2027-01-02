@@ -1,0 +1,96 @@
+1 Arcades, the Strategist
+1 Akroma's Will
+1 An Offer You Can't Refuse
+1 Assault Formation
+1 Beast Within
+1 Birds of Paradise
+1 Bountiful Promenade
+1 Breeding Pool
+1 Carven Caryatid
+1 City of Brass
+1 Command Tower
+1 Counterspell
+1 Crashing Drawbridge
+1 Crystal Barricade
+1 Dovin's Veto
+1 Drift of Phantasms
+1 Dusk // Dawn
+1 Eerie Interlude
+1 Exotic Orchard
+1 Flawless Maneuver
+1 Flooded Grove
+1 Flooded Strand
+1 Floodfarm Verge
+1 Flumph
+1 Force of Negation
+3 Forest
+1 Ghalta the Immovable
+1 Glacial Fortress
+1 Hallowed Fountain
+1 Heritage Reclamation
+1 Heroic Intervention
+1 High Alert
+1 Hindering Light
+1 Hinterland Harbor
+1 Hover Barrier
+1 Hushwood Verge
+1 Hydroelectric Specimen // Hydroelectric Laboratory
+2 Island
+1 Jeskai Barricade
+1 Loyal Drake
+1 Mana Confluence
+1 Misty Rainforest
+1 Mystic Gate
+1 Nature's Claim
+1 Nature's Lore
+1 Overflowing Basin
+1 Overgrown Battlement
+1 Path to Exile
+1 Perimeter Captain
+1 Plagon, Lord of the Beach
+2 Plains
+1 Polluted Delta
+1 Rammas Echor, Ancient Shield
+1 Razorgrass Ambush // Razorgrass Field
+1 Reflecting Pool
+1 Rejuvenating Springs
+1 Resolute Watchdog
+1 Retribution of the Meek
+1 Return to Nature
+1 Saruli Caretaker
+1 Sea of Clouds
+1 Shield Sphere
+1 Sink into Stupor // Soporific Springs
+1 Skycloud Expanse
+1 Slaughter the Strong
+1 Sol Ring
+1 Stalwart Shield-Bearers
+1 Sungrass Prairie
+1 Sunpetal Grove
+1 Sunscape Familiar
+1 Swan Song
+1 Swords to Plowshares
+1 Sylvan Caryatid
+1 Temple Garden
+1 The Pride of Hull Clade
+1 The Walls of Ba Sing Se
+1 Thraben Charm
+1 Three Visits
+1 Verdant Catacombs
+1 Vigorbloom Charm
+1 Vine Trellis
+1 Walking Bulwark
+1 Wall of Blossoms
+1 Wall of Denial
+1 Wall of Frost
+1 Wall of Junk
+1 Wall of Omens
+1 Wall of Roots
+1 Wall of Runes
+1 Wall of Stolen Identity
+1 Weathered Sentinels
+1 Willowrush Verge
+1 Windswept Heath
+1 Witch Enchanter // Witch-Blessed Meadow
+1 Yavimaya Coast
+1 Your Temple Is Under Attack

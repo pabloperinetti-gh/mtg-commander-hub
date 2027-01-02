@@ -1,0 +1,139 @@
+1 Jin Sakai, Ghost of Tsushima #Commander
+1 Adarkar Wastes #Lands
+1 Akroma's Will #Protection #Finisher
+1 An Offer You Can't Refuse #Protection
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Aura Blast #Removal #Draw
+1 Austere Command #Wipe
+1 Basim Ibn Ishaq #Draw
+1 Bleachbone Verge #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Brotherhood Regalia #Synergy
+1 Buster Sword #Draw
+1 Caves of Koilos #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Cloud, Midgar Mercenary #Tutor
+1 Codsworth, Handy Helper #Ramp
+1 Command Tower #Lands
+1 Dark Ritual #Ramp
+1 Dawn's Truce #Protection
+1 Deadly Rollick #Removal
+1 Delney, Streetwise Lookout #Synergy
+1 Dovin's Veto #Protection
+1 Dragonfire Blade #Synergy
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Enduring Curiosity #Draw
+1 Esper Sentinel #Draw
+1 Excalibur, Sword of Eden #Synergy
+1 Exotic Orchard #Lands
+1 Faerie Mastermind #Draw
+1 Fallen Shinobi #Synergy
+1 Fellwar Stone #Ramp
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Force of Negation #Protection
+1 Genji Glove #Finisher
+1 Gloomlake Verge #Lands
+1 Godless Shrine #Lands
+1 Grim Hireling #Removal #Ramp
+1 Hallowed Fountain #Lands
+1 Hammer of Nazahn #Synergy
+1 Island #Lands
+1 Lion Sash #Synergy
+1 Loran of the Third Path #Draw
+1 Lotus Petal #Ramp
+1 Malcolm, Alluring Scoundrel #Draw
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Minamo, School at Water's Edge #Lands
+1 Misty Rainforest #Lands #UtilityLand
+1 Mithril Coat #Synergy
+1 Morphic Pool #Lands
+1 Open the Armory #Tutor
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Path to Exile #Removal
+2 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Psychic Frog #Draw
+1 Puresteel Paladin #Draw
+1 Raffine, Scheming Seer #Draw
+1 Rev, Tithe Extractor #Ramp
+1 Scalding Tarn #Lands #UtilityLand
+1 Scrubland #Lands
+1 Sea of Clouds #Lands
+1 Selfless Spirit #Protection
+1 Serra Ascendant #Synergy
+1 Shadowspear #Synergy
+1 Sheltered by Ghosts #Removal
+1 Shizo, Death's Storehouse #Lands
+1 Sigarda's Aid #Synergy
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Squall, SeeD Mercenary #Recursion #Finisher
+1 Starting Town #Lands
+1 Steelshaper's Gift #Tutor
+1 Stoneforge Mystic #Tutor
+1 Summon: Yojimbo #Removal #Ramp
+1 Swamp #Lands
+1 Swan Song #Protection
+1 Swiftfoot Boots #Synergy
+1 Sword of Feast and Famine #Protection
+1 Sword of Fire and Ice #Protection #Removal
+1 Sword of the Animist #Ramp
+1 Swords to Plowshares #Removal
+1 Talisman of Dominance #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Progress #Ramp
+1 Tundra #Lands
+1 Tymna the Weaver #Draw
+1 Underground River #Lands
+1 Underground Sea #Lands
+1 Vault of Champions #Lands
+1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal #Protection #Removal
+1 Wan Shi Tong, Librarian #Draw
+1 Watery Grave #Lands
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Academy Loremaster #BudgetSwap #Synergy
+1 Shadowmage Infiltrator #BudgetSwap #Draw
+1 Void Rend #BudgetSwap #Removal
+1 Sunken Ruins #BudgetSwap #Lands
+1 Skycloud Expanse #BudgetSwap #Lands
+1 Prosperous Thief #BudgetSwap #Ramp
+1 Aang, Swift Savior // Aang and La, Ocean's Fury #BudgetSwap #Synergy
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Teferi's Protection #MetaTech #Protection
+1 Grand Abolisher #MetaTech #HateTech
+1 Voice of Victory #MetaTech #HateTech
+1 Sword of Hearth and Home #MetaTech #Protection #Ramp
+
+CONSIDERING:
+1 Geordi La Forge, Innovator #VerifiedAlt #Draw
+1 Aerial Extortionist #VerifiedAlt #Draw
+1 Snooping Page #VerifiedAlt #Draw
+1 Nimble Brigand #VerifiedAlt #Draw
+1 Aang, Swift Savior // Aang and La, Ocean's Fury #VerifiedAlt #Synergy
+1 Unstoppable Slasher #RunnerUp #Synergy
+1 Raffine's Tower #RunnerUp #Lands
+1 Lightning Greaves #RunnerUp #Synergy
+1 Cyclonic Rift #RunnerUp #Synergy
+1 Eiganjo Castle #RunnerUp #Lands #UtilityLand
+1 Fierce Guardianship #RunnerUp #Protection
+1 Mana Drain #RunnerUp #Protection
+1 Rhystic Study #RunnerUp #Draw
+1 Sakashima of a Thousand Faces #RunnerUp #Synergy
+1 Counterspell #RunnerUp #Protection
+1 Smothering Tithe #RunnerUp #Ramp
+1 Academy Ruins #FromPrevious #Lands
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Archpriest of Shadows #FromPrevious #Recursion
+1 Baleful Strix #FromPrevious #Draw
+1 Bloodletter of Aclazotz #FromPrevious #Synergy
+1 Commander's Plate #FromPrevious #Protection
+1 Damn #FromPrevious #Removal
+1 Dauthi Voidwalker #FromPrevious #Synergy

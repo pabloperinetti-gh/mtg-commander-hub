@@ -1,0 +1,141 @@
+1 Marneus Calgar #Commander
+1 Academy Loremaster #Synergy
+1 Adarkar Wastes #Lands
+1 Adeline, Resplendent Cathar #Synergy
+1 Akroma's Will #Protection #Finisher
+1 An Offer You Can't Refuse #Protection
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Aryel, Knight of Windgrace #Removal
+1 Bastion Protector #Finisher
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Castle Ardenvale #Lands
+1 Caves of Koilos #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Collective Effort #Removal
+1 Command Tower #Lands
+1 Commissar Severina Raine #Draw #Finisher
+1 Dark Ritual #Ramp
+1 Darkwater Catacombs #Lands
+1 Desolate Mire #Lands
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elas il-Kor, Sadistic Pilgrim #Finisher
+1 Elspeth, Sun's Champion #Wipe #Finisher
+1 Emrakul's Messenger #Ramp
+1 Exalted Sunborn #Synergy
+1 Exotic Orchard #Lands
+1 Faerie Mastermind #Draw
+1 Fellwar Stone #Ramp
+1 Fetid Heath #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Floodfarm Verge #Lands
+1 Flusterstorm #Protection
+1 Glacial Fortress #Lands
+1 Godless Shrine #Lands
+1 Grand Crescendo #Protection
+1 Grim Hireling #Removal #Ramp
+1 Haazda Marshal #Synergy
+1 Hallowed Fountain #Lands
+1 Into the Flood Maw #Synergy
+1 Island #Lands
+1 Kambal, Profiteering Mayor #Finisher
+1 Kaya's Guile #HateTech
+1 King T'Challa // Black Panther, Hope Enduring #Protection #Draw
+1 Leave No Trace #Removal
+1 Lotho, Corrupt Shirriff #Ramp
+1 Martial Coup #Synergy
+1 Mind Stone #Ramp #Draw
+1 Mirkwood Bats #Finisher
+1 Mirrex #Lands
+1 Mischievous Mystic #Synergy
+1 Mistrise Village #Lands
+1 Mnemonic Betrayal #HateTech
+1 Morphic Pool #Lands
+1 Mortify #Removal
+1 Mystic Remora #Draw
+1 Ophiomancer #Synergy
+1 Path to Exile #Removal
+1 Pitiless Plunderer #Ramp
+4 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Prairie Stream #Lands
+1 Prince Imrahil the Fair #Synergy
+1 Retraction Helix #Synergy
+1 Rootborn Defenses #Protection
+1 Sea of Clouds #Lands
+1 Seasoned Dungeoneer #Protection
+1 Sicarian Infiltrator #Draw
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Skrelv's Hive #Synergy
+1 Skullclamp #Draw
+1 Skycloud Expanse #Lands
+1 Snapback #Synergy
+1 Sol Ring #Ramp
+1 Space Marine Devastator #Synergy
+1 Starting Town #Lands
+1 Stridehangar Automaton #Synergy
+1 Sunken Hollow #Lands
+1 Swamp #Lands
+1 Swan Song #Protection
+1 Swords to Plowshares #Removal
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talisman of Dominance #Ramp
+1 Talisman of Hierarchy #Ramp
+1 Talisman of Progress #Ramp
+1 Tataru Taru #Ramp #Draw
+1 Thalisse, Reverent Medium #Synergy
+1 Ultramarines Honour Guard #Synergy
+1 Underground River #Lands
+1 Voice of Victory #HateTech
+1 Watery Grave #Lands
+1 Zenith Chronicler #Synergy
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Underground Sea #UpgradeTarget #Lands
+1 Tundra #UpgradeTarget #Lands
+1 Scrubland #UpgradeTarget #Lands
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Elspeth, Storm Slayer #UpgradeTarget #Removal
+1 Force of Negation #UpgradeTarget #Protection
+1 Cavern of Souls #UpgradeTarget #Lands
+1 Gleaming Splendor #UpgradeTarget #Ramp #Draw
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Scalding Tarn #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 Lotus Petal #UpgradeTarget #Ramp
+1 Ranger-Captain of Eos #MetaTech #Tutor #HateTech
+1 Silence #MetaTech #HateTech
+1 Grand Abolisher #MetaTech #HateTech
+1 Vexilus Praetor #MetaTech #Protection
+
+CONSIDERING:
+1 Loran of the Third Path #VerifiedAlt #Draw
+1 The Queen of Dale #VerifiedAlt #Synergy
+1 Vanguard Suppressor #VerifiedAlt #Draw
+1 Cybernetica Datasmith #VerifiedAlt #Protection
+1 Smothering Tithe #RunnerUp #Ramp
+1 Warren Soultrader #RunnerUp #Ramp
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Orcish Bowmasters #RunnerUp #Removal
+1 Ancient Tomb #RunnerUp #Lands
+1 Thassa's Oracle #RunnerUp #Finisher
+1 Demonic Tutor #RunnerUp #Tutor
+1 Force of Will #RunnerUp #Protection
+1 Mana Vault #RunnerUp #Ramp
+1 Chrome Mox #RunnerUp #Ramp
+1 Rhystic Study #RunnerUp #Draw
+1 Pact of Negation #RunnerUp #Protection
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
+1 Ashnod's Altar #FromPrevious #Ramp
+1 Authority of the Consuls #FromPrevious #Synergy
+1 Blind Obedience #FromPrevious #Synergy
+1 Counterspell #FromPrevious #Protection
+1 Damnation #FromPrevious #Wipe
+1 Despark #FromPrevious #Removal
