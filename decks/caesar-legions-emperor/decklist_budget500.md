@@ -2,6 +2,7 @@
 
 - **Cartas:** 100 | **Tierras:** 35 frontales + 3 MDFCs = **38 efectivas** | **Precio estimado (paper cheapest):** $468.22
 - **Estado:** `PASS` | **Score:** **82/100** | **WinT7:** 78.5% (c/Prot 68.5%) | **Resiliencia 4v4:** 93% | **Cast en curva:** 84.2%
+- **Forge 360° 4v4 (Reglas Completas):** **25.0%** (4/16 vs 25% mesa | CI95 [10.2, 49.5]% | Cobertura `360_CR_FULL`)
 
 ## Commander (1)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |

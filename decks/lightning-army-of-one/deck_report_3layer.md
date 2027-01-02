@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Lightning, Army of One
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$468.65** ahorra **$998.95** frente a Unlimited **$1467.60** manteniendo Score **83/100** (Δ -1.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Unlimited rinde **31.25%** vs Budget **18.75%** en Forge 4v4 por **+$998.95** de diferencia (Score 84/100 vs 83/100).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **84/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~6 de cada 10 partidas (63.1%)** (con protección en mano: **~6 de cada 10 partidas (55.2%)**; turno letal promedio: **T6.97**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (91.6%)** (retraso medio **0.12 turnos**, **38 tierras efectivas**, **0 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~9 de cada 10 partidas (86.5%)** (re-cast comandante **94.2%**, sobrevivís wipes **12.2%**).
+- **Partidas 4v4 reales en MTG Forge:** **31.25% de victorias** (5/16 vs 25% base · ~4.88 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **31.25%** (5/16) vs Budget **18.75%** (3/16) · Δ=-12.5 pp (p=0.6851).
 - **Experiencia en mesa física:** Fricción **68.5/100** (DFCs=5, Shuffles=10, Contadores=1) | Cartas de alto Salt: **1** | Volatilidad de precio 7d: **±$39.52**.
 - **Track Budget:** **$468.65** | Score **83/100** | Cierre T7 **67%** | Resiliencia **89.4%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,800,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **92.55 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,800,000 manos simuladas** · **32 partidas Forge 4v4** · **94.41 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.89 s | Upgrades applied -> auto_20270101_210839.txt |
 | Final Deep Validation | `OK` | 25.58 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 31.74 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 377.55 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.81 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 1.02 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$39.52` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$39.52` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[14.2, 55.6]`
 - **Karsten Delta:** `1.68` | **U_max:** `4` | **Colorless Headroom:** `4` | **F2F T7:** `0.01%`
 - **Grafo de Sinergia:** PPR connected=`0.766`, Louvain Q=`0.189`, Compression=`0.63`, CES=`0.7`
 - **Top MVPs (Ablation):** Aurelia, the Warleader (18.53), Karlach, Fury of Avernus (11.27), Cloud, Midgar Mercenary (11.25), Ragavan, Nimble Pilferer (10.9), Cid, Freeflier Pilot (9.99), Stoneforge Mystic (9.91)

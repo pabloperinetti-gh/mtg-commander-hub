@@ -1,6 +1,6 @@
 # Ygra, Eater of All — Bracket 3 Clash Primer
 
-> Budget ($462.91) ahorra $701.06 frente a Unlimited ($1163.97) reteniendo Score 83/100 (Δ -3.0 pts).
+> Unlimited rinde 50.0% vs Budget 18.75% en Forge 4v4 por +$697.01 de diferencia (Score 86/100 vs 83/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (10 i
 - **[[Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel]]** (Ablation impact `13.33`)
 - **[[Marionette Apprentice]]** (Ablation impact `9.29`)
 
-## Modular Budget Swap Guide (Unlimited $1163.97 ↔ Budget $462.91)
+## Modular Budget Swap Guide (Unlimited $1164.98 ↔ Budget $467.97)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Bayou]] → `IN` [[Gingerbread Cabin]] (Tierras, Δ `$-512.03`)
 - `OUT` [[Boseiju, Who Endures]] → `IN` [[Tainted Wood]] (Tierras, Δ `$-52.06`)

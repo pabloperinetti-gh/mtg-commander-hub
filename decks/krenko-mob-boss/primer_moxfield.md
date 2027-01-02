@@ -1,6 +1,6 @@
 # Krenko, Mob Boss — Bracket 3 Clash Primer
 
-> Budget ($463.47) ahorra $106.11 frente a Unlimited ($569.58) reteniendo Score 85/100 (Δ +0.0 pts).
+> Unlimited rinde 25.0% vs Budget 12.5% en Forge 4v4 por +$107.91 de diferencia (Score 85/100 vs 85/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (10 i
 - **[[Skullclamp]]** (Ablation impact `10.77`)
 - **[[Dark-Dweller Oracle]]** (Ablation impact `9.68`)
 
-## Modular Budget Swap Guide (Unlimited $569.58 ↔ Budget $463.47)
+## Modular Budget Swap Guide (Unlimited $569.97 ↔ Budget $462.06)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Deflecting Swat]] → `IN` [[Torch Courier]] (Sinergia / Motor → Núcleo Tribal, Δ `$-87.82`)
 - `OUT` [[Thousand-Year Elixir]] → `IN` [[Mogg Salvage]] (Sinergia / Motor → Interacción, Δ `$-18.29`)

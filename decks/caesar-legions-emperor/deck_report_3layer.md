@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Caesar, Legion's Emperor
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$468.22** ahorra **$2241.39** frente a Unlimited **$2709.61** manteniendo Score **82/100** (Δ -3.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Empate real en mesa 4v4 (Forge: Budget **25.0%** vs Unlimited **25.0%**, p=1.0). **Conviene empezar por Budget ($468.22) y ahorrar $2241.39** (o proxy libre si tu mesa lo permite).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **85/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~8 de cada 10 partidas (83.0%)** (con protección en mano: **~7 de cada 10 partidas (70.1%)**; turno letal promedio: **T6.57**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (91.1%)** (retraso medio **0.15 turnos**, **38 tierras efectivas**, **0 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~9 de cada 10 partidas (92.4%)** (re-cast comandante **92.7%**, sobrevivís wipes **11.1%**).
+- **Partidas 4v4 reales en MTG Forge:** **25.0% de victorias** (4/16 vs 25% base · ~4.99 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **25.0%** (4/16) vs Budget **25.0%** (4/16) · Δ=0.0 pp (p=1.0).
 - **Experiencia en mesa física:** Fricción **73.5/100** (DFCs=5, Shuffles=9, Contadores=2) | Cartas de alto Salt: **1** | Volatilidad de precio 7d: **±$57.34**.
 - **Track Budget:** **$468.22** | Score **82/100** | Cierre T7 **78.5%** | Resiliencia **93%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,880,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **71.19 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,880,000 manos simuladas** · **32 partidas Forge 4v4** · **72.79 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.02 s | Upgrades applied -> auto_20270101_213315.txt |
 | Final Deep Validation | `OK` | 18.11 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 27.09 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 365.64 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.72 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 0.85 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$57.34` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$57.34` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[10.2, 49.5]`
 - **Karsten Delta:** `0.45` | **U_max:** `1` | **Colorless Headroom:** `0` | **F2F T7:** `0.01%`
 - **Grafo de Sinergia:** PPR connected=`0.737`, Louvain Q=`0.1596`, Compression=`0.47`, CES=`0.71`
 - **Top MVPs (Ablation):** Sol Ring (10.26), Skullclamp (7.22), Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (6.59), Esper Sentinel (6.31), Commissar Severina Raine (5.97), Ocelot Pride (5.65)

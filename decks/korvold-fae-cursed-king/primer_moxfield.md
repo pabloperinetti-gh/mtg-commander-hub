@@ -1,6 +1,6 @@
 # Korvold, Fae-Cursed King — Bracket 3 Clash Primer
 
-> Budget ($468.76) ahorra $2237.35 frente a Unlimited ($2706.11) reteniendo Score 86/100 (Δ -1.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 18.75% vs Unlimited 18.75%, p=1.0). Conviene empezar por Budget ($468.76) y ahorrar $2237.35.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

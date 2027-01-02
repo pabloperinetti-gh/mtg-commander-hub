@@ -3,57 +3,57 @@
 ## Lista Anterior (moxfield_previous) → Rebuild Nuevo (64 conservadas | 36 salidas → 36 entradas)
 | Rol | Sale (Anterior) | Entra (Rebuild) | ΔUSD | ΔMV | Justificación |
 |---|---|---|---:|---:|---|
-| #Tutor | [Solve the Equation](https://scryfall.com/card/stx/54/solve-the-equation) | — | $-4.01 | -3 | Recorte estructural en #Tutor para reforzar slots prioritarios |
-| #Tutor | [Spellseeker](https://scryfall.com/card/cmm/120/spellseeker) | — | $-16.89 | -3 | Recorte estructural en #Tutor para reforzar slots prioritarios |
-| #Synergy | [Jill, Shiva's Dominant // Shiva, Warden of Ice](https://scryfall.com/card/fin/58/jill-shivas-dominant-shiva-warden-of-ice) | [Fiery Inscription](https://scryfall.com/card/ltr/126/fiery-inscription) | $+0.22 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Chaos Warp](https://scryfall.com/card/mbc/72/chaos-warp) | [Vivi Ornitier](https://scryfall.com/card/fin/248/vivi-ornitier) | $+43.48 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Blasphemous Act](https://scryfall.com/card/msc/163/blasphemous-act) | [Aetherize](https://scryfall.com/card/fdn/151/aetherize) | $-0.65 | -5 | Baja curva (ΔMV -5) |
-| #Synergy | [Clout of the Dominus](https://scryfall.com/card/eve/99/clout-of-the-dominus) | [Chain of Vapor](https://scryfall.com/card/c16/84/chain-of-vapor) | $+4.04 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Into the Flood Maw](https://scryfall.com/card/blb/52/into-the-flood-maw) | $+1.03 | -1 | Baja curva (ΔMV -1) |
+| #Tutor | [Solve the Equation](https://scryfall.com/card/stx/54/solve-the-equation) | — | $-3.94 | -3 | Recorte estructural en #Tutor para reforzar slots prioritarios |
+| #Tutor | [Spellseeker](https://scryfall.com/card/cmm/120/spellseeker) | — | $-16.96 | -3 | Recorte estructural en #Tutor para reforzar slots prioritarios |
+| #Synergy | [Chaos Warp](https://scryfall.com/card/mbc/72/chaos-warp) | [Fiery Inscription](https://scryfall.com/card/ltr/126/fiery-inscription) | $+0.19 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Jill, Shiva's Dominant // Shiva, Warden of Ice](https://scryfall.com/card/fin/58/jill-shivas-dominant-shiva-warden-of-ice) | [Vivi Ornitier](https://scryfall.com/card/fin/248/vivi-ornitier) | $+43.74 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Blasphemous Act](https://scryfall.com/card/msc/163/blasphemous-act) | [Aetherize](https://scryfall.com/card/fdn/151/aetherize) | $-0.64 | -5 | Baja curva (ΔMV -5) |
+| #Synergy | [Clout of the Dominus](https://scryfall.com/card/eve/99/clout-of-the-dominus) | [Chain of Vapor](https://scryfall.com/card/c16/84/chain-of-vapor) | $+4.01 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Into the Flood Maw](https://scryfall.com/card/blb/52/into-the-flood-maw) | $+1.28 | -1 | Baja curva (ΔMV -1) |
 | #Synergy | [The Reality Chip](https://scryfall.com/card/neo/74/the-reality-chip) | — | $-3.18 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Sigil of Sleep](https://scryfall.com/card/ddi/25/sigil-of-sleep) | — | $-5.42 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Hullbreaker Horror](https://scryfall.com/card/inr/68/hullbreaker-horror) | — | $-7.18 | -7 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Shadowspear](https://scryfall.com/card/thb/236/shadowspear) | — | $-23.54 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Ghyrson Starn, Kelermorph](https://scryfall.com/card/40k/124/ghyrson-starn-kelermorph) | — | $-25.16 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Roaming Throne](https://scryfall.com/card/lci/258/roaming-throne) | — | $-52.21 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Ramp | [Wayfarer's Bauble](https://scryfall.com/card/plst/M3C-315/wayfarers-bauble) | [Ragavan, Nimble Pilferer](https://scryfall.com/card/mh2/138/ragavan-nimble-pilferer) | $+36.65 | +0 | MVP empírico (Ablation +7.6) |
-| #Ramp | [Midnight Clock](https://scryfall.com/card/otc/100/midnight-clock) | [Monument to Endurance](https://scryfall.com/card/dft/237/monument-to-endurance) | $+13.55 | +0 | MVP empírico (Ablation +23.9) |
-| #Ramp | [Relic of Legends](https://scryfall.com/card/msc/209/relic-of-legends) | [Artist's Talent](https://scryfall.com/card/blb/124/artists-talent) | $+3.93 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +3.7) |
-| #Ramp | [Thought Vessel](https://scryfall.com/card/msc/222/thought-vessel) | [Izzet Signet](https://scryfall.com/card/frc/58/izzet-signet) | $-1.80 | +0 | MVP empírico (Ablation +3.4) |
-| #Ramp | [Decanter of Endless Water](https://scryfall.com/card/clb/309/decanter-of-endless-water) | [Pentad Prism](https://scryfall.com/card/eoc/56/pentad-prism) | $-2.37 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +2.9) |
-| #Protection | [Wash Away](https://scryfall.com/card/vow/87/wash-away) | [Pyroblast](https://scryfall.com/card/ema/142/pyroblast) | $+5.63 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
-| #Protection | [Spider-Sense](https://scryfall.com/card/spm/46/spider-sense) | [Delay](https://scryfall.com/card/tsr/61/delay) | $+0.86 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
-| #Protection | [Muddle the Mixture](https://scryfall.com/card/rvr/50/muddle-the-mixture) | [Untimely Malfunction](https://scryfall.com/card/dsk/161/untimely-malfunction) | $+6.14 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
-| #Protection | [Mana Drain](https://scryfall.com/card/2x2/57/mana-drain) | [Hydroelectric Specimen // Hydroelectric Laboratory](https://scryfall.com/card/mh3/240/hydroelectric-specimen-hydroelectric-laboratory) | $-54.16 | +1 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Synergy | [Sigil of Sleep](https://scryfall.com/card/ddi/25/sigil-of-sleep) | — | $-5.18 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Hullbreaker Horror](https://scryfall.com/card/inr/68/hullbreaker-horror) | — | $-7.49 | -7 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Shadowspear](https://scryfall.com/card/thb/236/shadowspear) | — | $-23.71 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Ghyrson Starn, Kelermorph](https://scryfall.com/card/40k/124/ghyrson-starn-kelermorph) | — | $-25.46 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Roaming Throne](https://scryfall.com/card/lci/258/roaming-throne) | — | $-52.49 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Ramp | [Wayfarer's Bauble](https://scryfall.com/card/plst/M3C-315/wayfarers-bauble) | [Ragavan, Nimble Pilferer](https://scryfall.com/card/mh2/138/ragavan-nimble-pilferer) | $+36.35 | +0 | MVP empírico (Ablation +7.6) |
+| #Ramp | [Midnight Clock](https://scryfall.com/card/otc/100/midnight-clock) | [Monument to Endurance](https://scryfall.com/card/dft/237/monument-to-endurance) | $+13.81 | +0 | MVP empírico (Ablation +23.9) |
+| #Ramp | [Relic of Legends](https://scryfall.com/card/msc/209/relic-of-legends) | [Artist's Talent](https://scryfall.com/card/blb/124/artists-talent) | $+3.87 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +3.7) |
+| #Ramp | [Thought Vessel](https://scryfall.com/card/msc/222/thought-vessel) | [Izzet Signet](https://scryfall.com/card/frc/58/izzet-signet) | $-1.73 | +0 | MVP empírico (Ablation +3.4) |
+| #Ramp | [Decanter of Endless Water](https://scryfall.com/card/clb/309/decanter-of-endless-water) | [Pentad Prism](https://scryfall.com/card/eoc/56/pentad-prism) | $-2.23 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +2.9) |
+| #Protection | [Wash Away](https://scryfall.com/card/vow/87/wash-away) | [Pyroblast](https://scryfall.com/card/ema/142/pyroblast) | $+5.90 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Protection | [Spider-Sense](https://scryfall.com/card/spm/46/spider-sense) | [Delay](https://scryfall.com/card/tsr/61/delay) | $+0.82 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Protection | [Muddle the Mixture](https://scryfall.com/card/rvr/50/muddle-the-mixture) | [Untimely Malfunction](https://scryfall.com/card/dsk/161/untimely-malfunction) | $+6.19 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Protection | [Mana Drain](https://scryfall.com/card/2x2/57/mana-drain) | [Hydroelectric Specimen // Hydroelectric Laboratory](https://scryfall.com/card/mh3/240/hydroelectric-specimen-hydroelectric-laboratory) | $-54.74 | +1 | Upgrade directo en rol #Protection para consistencia 4v4 |
 | #Lands | [Island](https://scryfall.com/card/mdd/294/island) | [Mountain](https://scryfall.com/card/mdd/298/mountain) | $+0.01 | +0 | Estreno/spoiler reciente de alto impacto |
-| #Lands | [Reliquary Tower](https://scryfall.com/card/soc/398/reliquary-tower) | [Riverpyre Verge](https://scryfall.com/card/dft/260/riverpyre-verge) | $+10.05 | +0 | MVP empírico (Ablation +3.6) |
-| #Lands | [Command Beacon](https://scryfall.com/card/tdc/352/command-beacon) | [Volcanic Island](https://scryfall.com/card/vma/324/volcanic-island) | $+1007.78 | +0 | MVP empírico (Ablation +3.4) |
-| #Lands | [Witch's Clinic](https://scryfall.com/card/dsc/325/witchs-clinic) | — | $-5.03 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
-| #Lands | [Minamo, School at Water's Edge](https://scryfall.com/card/chk/279/minamo-school-at-waters-edge) | — | $-24.26 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
-| #Lands | [Prismatic Vista](https://scryfall.com/card/mh1/244/prismatic-vista) | — | $-30.38 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
+| #Lands | [Command Beacon](https://scryfall.com/card/tdc/352/command-beacon) | [Riverpyre Verge](https://scryfall.com/card/dft/260/riverpyre-verge) | $+9.94 | +0 | MVP empírico (Ablation +3.6) |
+| #Lands | [Reliquary Tower](https://scryfall.com/card/soc/398/reliquary-tower) | [Volcanic Island](https://scryfall.com/card/vma/324/volcanic-island) | $+1007.94 | +0 | MVP empírico (Ablation +3.4) |
+| #Lands | [Witch's Clinic](https://scryfall.com/card/dsc/325/witchs-clinic) | — | $-5.17 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
+| #Lands | [Minamo, School at Water's Edge](https://scryfall.com/card/chk/279/minamo-school-at-waters-edge) | — | $-24.41 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
+| #Lands | [Prismatic Vista](https://scryfall.com/card/mh1/244/prismatic-vista) | — | $-30.52 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
 | #Lands | [Arid Mesa](https://scryfall.com/card/mh2/244/arid-mesa) | — | $-33.24 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
-| #Lands | [Gemstone Caverns](https://scryfall.com/card/tsr/280/gemstone-caverns) | — | $-63.84 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
+| #Lands | [Gemstone Caverns](https://scryfall.com/card/tsr/280/gemstone-caverns) | — | $-64.08 | +0 | Recorte estructural en #Lands para reforzar slots prioritarios |
 | #Draw | [Treasure Cruise](https://scryfall.com/card/soc/205/treasure-cruise) | [Jace, Wielder of Mysteries](https://scryfall.com/card/war/54/jace-wielder-of-mysteries) | $+11.47 | -4 | Baja curva (ΔMV -4) · MVP empírico (Ablation +22.9) |
-| #Draw | [Dig Through Time](https://scryfall.com/card/soc/195/dig-through-time) | [Frantic Search](https://scryfall.com/card/tle/159/frantic-search) | $+0.24 | -5 | Baja curva (ΔMV -5) |
-| #Draw | [Dress Down](https://scryfall.com/card/mh2/39/dress-down) | [Prismari Charm](https://scryfall.com/card/sos/211/prismari-charm) | $-0.01 | +0 | Upgrade directo en rol #Draw para consistencia 4v4 |
-| #Draw | [Wavebreak Hippocamp](https://scryfall.com/card/j25/387/wavebreak-hippocamp) | [Wan Shi Tong, Librarian](https://scryfall.com/card/tla/78/wan-shi-tong-librarian) | $+32.22 | -1 | Baja curva (ΔMV -1) |
+| #Draw | [Dig Through Time](https://scryfall.com/card/soc/195/dig-through-time) | [Frantic Search](https://scryfall.com/card/tle/159/frantic-search) | $+0.30 | -5 | Baja curva (ΔMV -5) |
+| #Draw | [Dress Down](https://scryfall.com/card/mh2/39/dress-down) | [Prismari Charm](https://scryfall.com/card/sos/211/prismari-charm) | $-0.03 | +0 | Upgrade directo en rol #Draw para consistencia 4v4 |
+| #Draw | [Wavebreak Hippocamp](https://scryfall.com/card/j25/387/wavebreak-hippocamp) | [Wan Shi Tong, Librarian](https://scryfall.com/card/tla/78/wan-shi-tong-librarian) | $+31.91 | -1 | Baja curva (ΔMV -1) |
 | #Draw | [Psychosis Crawler](https://scryfall.com/card/mkc/234/psychosis-crawler) | [Consider](https://scryfall.com/card/tle/157/consider) | $-0.69 | -4 | Baja curva (ΔMV -4) |
-| #Draw | [Psychic Possession](https://scryfall.com/card/dis/30/psychic-possession) | [Faithless Looting](https://scryfall.com/card/soc/244/faithless-looting) | $-10.28 | -3 | Baja curva (ΔMV -3) · MVP empírico (Ablation +2.2) |
-| #Finisher | — | [Chandra's Ignition](https://scryfall.com/card/lcc/220/chandras-ignition) | $+4.67 | +5 | MVP empírico (Ablation +18.9) |
-| #Removal | — | [Flame of Anor](https://scryfall.com/card/ltr/203/flame-of-anor) | $+2.61 | +3 | Refuerzo estructural en #Removal |
-| #Ramp | — | [Lotus Petal](https://scryfall.com/card/tpr/225/lotus-petal) | $+35.05 | +0 | MVP empírico (Ablation +2.5) |
+| #Draw | [Psychic Possession](https://scryfall.com/card/dis/30/psychic-possession) | [Faithless Looting](https://scryfall.com/card/soc/244/faithless-looting) | $-10.17 | -3 | Baja curva (ΔMV -3) · MVP empírico (Ablation +2.2) |
+| #Finisher | — | [Chandra's Ignition](https://scryfall.com/card/lcc/220/chandras-ignition) | $+4.84 | +5 | MVP empírico (Ablation +18.9) |
+| #Removal | — | [Flame of Anor](https://scryfall.com/card/ltr/203/flame-of-anor) | $+2.51 | +3 | Refuerzo estructural en #Removal |
+| #Ramp | — | [Lotus Petal](https://scryfall.com/card/tpr/225/lotus-petal) | $+35.10 | +0 | MVP empírico (Ablation +2.5) |
 | #Removal | — | [Overload](https://scryfall.com/card/inv/157/overload) | $+0.62 | +1 | Refuerzo estructural en #Removal |
 | #Protection | — | [Pact of Negation](https://scryfall.com/card/tsr/77/pact-of-negation) | $+15.52 | +0 | MVP empírico (Ablation +3.4) |
 | #Removal | — | [Prismari Command](https://scryfall.com/card/soc/323/prismari-command) | $+0.30 | +3 | Refuerzo estructural en #Removal |
-| #Protection | — | [Redirect Lightning](https://scryfall.com/card/tla/151/redirect-lightning) | $+12.91 | +1 | Refuerzo estructural en #Protection |
-| #Ramp | — | [Shatterskull Smashing // Shatterskull, the Hammer Pass](https://scryfall.com/card/znr/161/shatterskull-smashing-shatterskull-the-hammer-pass) | $+6.89 | +2 | Refuerzo estructural en #Ramp |
-| #Protection | — | [Shore Up](https://scryfall.com/card/blb/69/shore-up) | $+0.25 | +1 | Refuerzo estructural en #Protection |
+| #Protection | — | [Redirect Lightning](https://scryfall.com/card/tla/151/redirect-lightning) | $+13.10 | +1 | Refuerzo estructural en #Protection |
+| #Ramp | — | [Shatterskull Smashing // Shatterskull, the Hammer Pass](https://scryfall.com/card/znr/161/shatterskull-smashing-shatterskull-the-hammer-pass) | $+7.05 | +2 | Refuerzo estructural en #Ramp |
+| #Protection | — | [Shore Up](https://scryfall.com/card/blb/69/shore-up) | $+0.27 | +1 | Refuerzo estructural en #Protection |
 | #Draw | — | [Soul-Guide Lantern](https://scryfall.com/card/eoc/143/soul-guide-lantern) | $+0.21 | +1 | MVP empírico (Ablation +4.1) |
-| #Ramp | — | [Strike It Rich](https://scryfall.com/card/mh2/143/strike-it-rich) | $+1.50 | +1 | Refuerzo estructural en #Ramp |
-| #Removal | — | [Vandalblast](https://scryfall.com/card/msc/168/vandalblast) | $+2.35 | +1 | Refuerzo estructural en #Removal |
-| #Finisher | — | [Wheel of Misfortune](https://scryfall.com/card/cmr/211/wheel-of-misfortune) | $+6.18 | +3 | MVP empírico (Ablation +22.1) |
+| #Ramp | — | [Strike It Rich](https://scryfall.com/card/mh2/143/strike-it-rich) | $+1.26 | +1 | Refuerzo estructural en #Ramp |
+| #Removal | — | [Vandalblast](https://scryfall.com/card/msc/168/vandalblast) | $+2.59 | +1 | Refuerzo estructural en #Removal |
+| #Finisher | — | [Wheel of Misfortune](https://scryfall.com/card/cmr/211/wheel-of-misfortune) | $+6.35 | +3 | MVP empírico (Ablation +22.1) |
 
-## Unlimited ($2274.34) → Budget ($454.54) — Comparador Emparejado por Rol (13 cambios | Δ neto: $-1819.80)
+## Unlimited ($2279.85) → Budget ($458.90) — Comparador Emparejado por Rol (13 cambios | Δ neto: $-1820.95)
 
 ### Cambios 1-a-1 dentro del mismo rol (9)
 | Rol | Sale (OUT) | USD | Entra (IN) | USD | ΔUSD | ΔMV | Justificación |

@@ -1,11 +1,11 @@
 1 Killian, Decisive Mentor #Commander
+1 Akroma's Will #Protection #Finisher
 1 All That Glitters #Synergy
 1 Anguished Unmaking #Removal
-1 Arcane Lighthouse #Lands
 1 Arcane Signet #Ramp
 1 Archon of Sun's Grace #Synergy
+1 Arid Mesa #Lands #UtilityLand
 1 Armored Skyhunter #Synergy
-1 Black Market Connections #Ramp #Draw
 1 Bleachbone Verge #Lands
 1 Boggart Trawler // Boggart Bog #MDFC #Ramp
 1 Breena, the Demagogue #Synergy
@@ -13,6 +13,7 @@
 1 Brilliant Wings #Synergy
 1 Caves of Koilos #Lands
 1 Changing Loyalty #Synergy
+1 City of Brass #Lands
 1 Clever Concealment #Protection
 1 Coercive Impetus #Draw
 1 Command Tower #Lands
@@ -20,109 +21,110 @@
 1 Darksteel Mutation #Synergy
 1 Dawn's Truce #Protection
 1 Deadly Rollick #Removal
-1 Eclipsed Steppe #Lands
+1 Eidolon of Countless Battles #Synergy
 1 Eiganjo Dynastorian // Replenish #Recursion
 1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Enduring Tenacity #Synergy
 1 Eriette of the Charmed Apple #Finisher
 1 Esper Sentinel #Draw
 1 Ethereal Armor #Synergy
+1 Everybody Lives! #Protection #HateTech
 1 Exotic Orchard #Lands
-1 Eye of Nidhogg #Synergy
 1 Feather of Flight #Draw
-1 Federation Resupply #Tutor
 1 Fell the Profane // Fell Mire #MDFC #Removal
 1 Fellwar Stone #Ramp
 1 Fetid Heath #Lands
+1 Flare of Fortitude #Protection
 1 Flawless Maneuver #Protection
 1 Flickering Ward #Protection
 1 Flooded Strand #Lands #UtilityLand
 1 Fracture #Removal
-1 Ghoulish Impetus #Synergy
-1 Gleaming Splendor #Ramp #Draw
+1 Galadriel's Dismissal #Synergy
+1 Genji Glove #Finisher
+1 Glasswing Grace // Age-Graced Chapel #MDFC #Ramp
 1 Godless Shrine #Lands
 1 Hall of Heliod's Generosity #Lands
+1 Hallowed Haunting #Synergy
 1 Hateful Eidolon #Draw
 1 Herald of Amity #Synergy
-1 Inkshield #Protection
 1 Isolated Chapel #Lands
 1 Kaya's Ghostform #Synergy
 1 Killian, Ink Duelist #Synergy
 1 Kor Spiritdancer #Draw
-1 Kozilek's Command #Removal #Ramp
-1 Land Tax #Ramp
 1 Light-Paws, Emperor's Voice #Tutor
 1 Lord Skitter's Blessing #Synergy
 1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
-1 Mantle of the Ancients #Recursion
 1 Marsh Flats #Lands #UtilityLand
 1 Mesa Enchantress #Draw
-1 Nowhere to Run #Synergy
-1 Open the Armory #Tutor
+1 Moonshaker Cavalry #Finisher
 1 Orzhov Signet #Ramp
-1 Parasitic Impetus #Synergy
 1 Path to Exile #Removal
 1 Pearl-Ear, Imperial Advisor #Draw
-5 Plains #Lands
+1 Phyresis #Synergy
+4 Plains #Lands
 1 Polluted Delta #Lands #UtilityLand
-1 Retether #Recursion
-1 Sage's Reverie #Draw
+1 Redemption Arc #Synergy
+1 Restoration Magic #Protection
 1 Scriv, the Obligator #Synergy
-1 Scrollshift #Draw
 1 Scrubland #Lands
-1 Shadowy Backstreet #Lands
 1 Shattered Sanctum #Lands
 1 Sheltered by Ghosts #Removal
+1 Shineshadow Snarl #Lands
+1 Sigil of the Empty Throne #Synergy
 1 Silent Clearing #Lands #UtilityLand
 1 Sol Ring #Ramp
-1 Spellbook Vendor #Synergy
+1 Songbirds' Blessing #Synergy
+1 Soul-Guide Lantern #Draw
 1 Spirit Mantle #Protection
 1 Sram, Senior Edificer #Draw
 1 Starfield Mystic #Ramp
-4 Swamp #Lands
+3 Swamp #Lands
 1 Swords to Plowshares #Removal
+1 Tainted Field #Lands
 1 Takenuma, Abandoned Mire #Lands #UtilityLand
 1 Talisman of Hierarchy #Ramp
-1 Tempest Technique #Synergy
+1 Thraben Charm #Removal #Finisher
 1 Tomik, Wielder of Law #Draw
 1 Transcendent Envoy #Ramp
-1 Twinblade Blessing #Finisher
+1 True Conviction #Finisher
+1 Vanquish the Horde #Wipe
 1 Vault of Champions #Lands
-1 War Room #Lands #UtilityLand
+1 War of the Last Alliance #Finisher
 1 Winds of Rath #Wipe
 1 Windswept Heath #Lands #UtilityLand
 1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
 
 SIDEBOARD:
+1 Eclipsed Steppe #BudgetSwap #Lands
 1 Desolate Mire #BudgetSwap #Lands
 1 Folk Hero #BudgetSwap #Draw
-1 Supernatural Stamina #BudgetSwap #Synergy
 1 Bojuka Bog #MetaTech #Lands #UtilityLand
 1 Teferi's Protection #MetaTech #Protection
 1 Unquestioned Authority #MetaTech #Protection #Draw
 1 Sentinel's Eyes #MetaTech #Recursion
 
 CONSIDERING:
-1 Turbulent Moor #VerifiedAlt #Lands
-1 Minas Tirith #VerifiedAlt #Lands #UtilityLand
-1 Castle Locthwain #VerifiedAlt #Lands #UtilityLand
-1 Bonders' Enclave #VerifiedAlt #Lands #UtilityLand
-1 Stardew Valley #VerifiedAlt #Lands #UtilityLand
-1 Redemption Arc #RunnerUp #Synergy
-1 Songbirds' Blessing #RunnerUp #Synergy
+1 Erode #VerifiedAlt #Removal
+1 Scrollshift #VerifiedAlt #Draw
+1 Dismantling Wave #VerifiedAlt #Wipe
+1 War Room #VerifiedAlt #Lands #UtilityLand
+1 Ghoulish Impetus #RunnerUp #Synergy
+1 Eye of Nidhogg #RunnerUp #Synergy
+1 Sage's Reverie #RunnerUp #Draw
+1 Parasitic Impetus #RunnerUp #Synergy
+1 Retether #RunnerUp #Recursion
 1 Ondu Spiritdancer #RunnerUp #Synergy
 1 Gift of Immortality #RunnerUp #Synergy
 1 Animate Dead #RunnerUp #Synergy
+1 Land Tax #RunnerUp #Ramp
+1 Arcane Lighthouse #RunnerUp #Lands
 1 Sphere of Safety #RunnerUp #Synergy
 1 Ghostly Prison #RunnerUp #Synergy
-1 Martial Impetus #RunnerUp #Synergy
-1 Sigarda's Aid #RunnerUp #Synergy
-1 Spirit Link #RunnerUp #Synergy
-1 Codsworth, Handy Helper #RunnerUp #Ramp
 1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
 1 Authority of the Consuls #FromPrevious #Synergy
+1 Black Market Connections #FromPrevious #Ramp #Draw
 1 Blind Obedience #FromPrevious #Synergy
 1 Bojuka Bog #FromPrevious #Lands #UtilityLand
 1 Cabal Coffers #FromPrevious #Lands
 1 Conviction #FromPrevious #Synergy
 1 Daxos, Blessed by the Sun #FromPrevious #Synergy
-1 Daybreak Coronet #FromPrevious #Synergy

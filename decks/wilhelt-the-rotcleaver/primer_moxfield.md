@@ -1,6 +1,6 @@
 # Wilhelt, the Rotcleaver — Bracket 3 Clash Primer
 
-> Budget ($460.31) ahorra $1602.06 frente a Unlimited ($2062.37) reteniendo Score 84/100 (Δ -1.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 18.75% vs Unlimited 12.5%, p=1.0). Conviene empezar por Budget ($466.43) y ahorrar $1603.48.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (7 in
 - **[[Dark Ritual]]** (Ablation impact `8.87`)
 - **[[Skullclamp]]** (Ablation impact `8.33`)
 
-## Modular Budget Swap Guide (Unlimited $2062.37 ↔ Budget $460.31)
+## Modular Budget Swap Guide (Unlimited $2069.91 ↔ Budget $466.43)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Underground Sea]] → `IN` [[Promising Vein]] (Tierras, Δ `$-1192.84`)
 - `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Mistrise Village]] (Tierras, Δ `$-51.45`)
@@ -41,16 +41,16 @@ See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Living Death]] → `IN` [[Foil]] (Wipes → Interacción, Δ `$-2.97`)
 
 ## Notable Considering & Meta Flex Slots
+- **[[Arcane Denial]]** (`#VerifiedAlt #Protection #Draw`) — Upgrade verificado sobre Patriarch's Bidding (Δ empírico +3.25)
+- **[[Fake Your Own Death]]** (`#VerifiedAlt #Ramp`) — Upgrade verificado sobre Patriarch's Bidding (Δ empírico +1.78)
+- **[[Three Tree City]]** (`#VerifiedAlt #Lands #UtilityLand`) — Upgrade verificado sobre Bojuka Bog (Δ empírico +1.70)
+- **[[Hela's Arcanum]]** (`#VerifiedAlt #Synergy`) — Alternativa equivalente (Sidegrade) sobre Patriarch's Bidding (Δ empírico +0.02)
 - **[[Phyrexian Altar]]** (`#RunnerUp #Ramp`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 - **[[Warren Soultrader]]** (`#RunnerUp #Ramp`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 - **[[Mikaeus, the Unhallowed]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 - **[[Unholy Grotto]]** (`#RunnerUp #Lands`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 - **[[Poppet Stitcher // Poppet Factory]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 - **[[Field of the Dead]]** (`#RunnerUp #Lands`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
-- **[[Zombie Apocalypse]]** (`#RunnerUp #Recursion`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
-- **[[Empty the Laboratory]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
-- **[[Entomb]]** (`#RunnerUp #Tutor`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
-- **[[Grave Pact]]** (`#RunnerUp #Synergy`) — Top alternativa del pool EDHREC/Archidekt (score 0.0)
 
 ## Rebuild Changelog (vs moxfield_previous)
 Conservadas: **57** cartas | Cambios: **43** slots.
@@ -58,9 +58,9 @@ Conservadas: **57** cartas | Cambios: **43** slots.
 - `OUT` [[Viscera Seer]] → `IN` [[Champion of the Perished]] — MVP empírico (Ablation +2.8)
 - `OUT` [[Swiftfoot Boots]] → `IN` [[Accursed Marauder]] — MVP empírico (Ablation +3.0)
 - `OUT` [[Poppet Stitcher // Poppet Factory]] → `IN` [[Victimize]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Pact of the Serpent]] → `IN` [[Cleaver Skaab]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Rooftop Storm]] → `IN` [[Living Death]] — Baja curva (ΔMV -1)
-- `OUT` [[Propaganda]] → `IN` [[Cleaver Skaab]] — Upgrade directo en rol #Synergy para consistencia 4v4
-- `OUT` [[Pact of the Serpent]] → `IN` [[Necroduality]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Propaganda]] → `IN` [[Necroduality]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Lightning Greaves]] → `IN` [[Into the Flood Maw]] — Baja curva (ΔMV -1)
 - `OUT` [[Eldrazi Monument]] → `IN` [[Reanimate]] — Baja curva (ΔMV -4)
 - `OUT` [[Mikaeus, the Unhallowed]] → `IN` [[Stitcher's Supplier]] — Baja curva (ΔMV -5) · MVP empírico (Ablation +3.3)

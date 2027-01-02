@@ -1,6 +1,6 @@
 # Anikthea, Hand of Erebos — Bracket 3 Clash Primer
 
-> Budget ($467.63) ahorra $2061.32 frente a Unlimited ($2528.95) reteniendo Score 81/100 (Δ -4.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 31.25% vs Unlimited 18.75%, p=0.6851). Conviene empezar por Budget ($467.63) y ahorrar $2061.32.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

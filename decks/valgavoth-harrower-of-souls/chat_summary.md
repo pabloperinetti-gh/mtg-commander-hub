@@ -1,4 +1,4 @@
-**Valgavoth, Harrower of Souls** — `PASS` · **67/100** · Unlimited **$1511.47** | Budget **$466.59** (70/100)
-- **Mesa 4v4:** WinT7 `38.2%` (c/Prot `32%`, Letal T`7.84`) · Cast `87.1%` · Resiliencia `76%` · Tierras efectivas `37` (`0` taplands)
-- **Veredicto:** Budget ahorra **$1044.88** (Δ `+3.0` pts) · Primeros upgrades: Badlands (+$600), Sheoldred, the Apocalypse (+$81).
-- **Cómputo (147.91s):** `2,800,000` manos Goldfish · MILP `528` vars (277.7 ms) · Corpus `10` Mox + `36` Arch.
+**Valgavoth, Harrower of Souls** — `PASS` · **80/100** · Unlimited **$1244.10** | Budget **$473.87** (79/100)
+- **Mesa 4v4:** WinT7 `70.6%` (c/Prot `60.3%`, Letal T`6.99`) · Cast `88.2%` · Resiliencia `89.8%` · Tierras efectivas `37` (`0` taplands)
+- **Veredicto:** Budget ahorra **$770.23** (Δ `-1.0` pts) · Primeros upgrades: Badlands (+$600), Sheoldred, the Apocalypse (+$79).
+- **Cómputo (83.52s):** `2,780,000` manos Goldfish · MILP `527` vars (219.5 ms) · Corpus `10` Mox + `36` Arch.

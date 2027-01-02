@@ -1,6 +1,6 @@
 # Marneus Calgar — Bracket 3 Clash Primer
 
-> Budget ($462.01) ahorra $3100.23 frente a Unlimited ($3562.24) reteniendo Score 79/100 (Δ -8.0 pts).
+> Unlimited rinde 18.75% vs Budget 6.25% en Forge 4v4 por +$3100.23 de diferencia (Score 87/100 vs 79/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

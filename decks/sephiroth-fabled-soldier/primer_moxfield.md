@@ -1,6 +1,6 @@
 # Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel — Bracket 3 Clash Primer
 
-> Budget ($469.15) ahorra $238.28 frente a Unlimited ($707.43) reteniendo Score 86/100 (Δ +0.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 25.0% vs Unlimited 18.75%, p=1.0). Conviene empezar por Budget ($470.88) y ahorrar $237.46.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (3 in
 - **[[Gray Merchant of Asphodel]]** (Ablation impact `12.64`)
 - **[[Sol Ring]]** (Ablation impact `12.34`)
 
-## Modular Budget Swap Guide (Unlimited $707.43 ↔ Budget $469.15)
+## Modular Budget Swap Guide (Unlimited $708.34 ↔ Budget $470.88)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Swamp]] (Tierras, Δ `$-57.75`)
 - `OUT` [[Gate to Phyrexia]] → `IN` [[Titan's Presence]] (Interacción, Δ `$-55.30`)

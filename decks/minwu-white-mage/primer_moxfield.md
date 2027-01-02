@@ -1,6 +1,6 @@
 # Minwu, White Mage — Bracket 3 Clash Primer
 
-> Budget ($464.61) ahorra $229.31 frente a Unlimited ($693.92) reteniendo Score 87/100 (Δ +0.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 31.25% vs Unlimited 25.0%, p=1.0). Conviene empezar por Budget ($467.53) y ahorrar $226.12.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (14 i
 - **[[Righteous Valkyrie]]** (Ablation impact `10.58`)
 - **[[Archivist of Oghma]]** (Ablation impact `9.68`)
 
-## Modular Budget Swap Guide (Unlimited $693.92 ↔ Budget $464.61)
+## Modular Budget Swap Guide (Unlimited $693.65 ↔ Budget $467.53)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Nykthos, Shrine to Nyx]] → `IN` [[Nomad Stadium]] (Tierras, Δ `$-54.65`)
 - `OUT` [[Galadriel's Dismissal]] → `IN` [[Frontline Medic]] (Protección, Δ `$-25.52`)

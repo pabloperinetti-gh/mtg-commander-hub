@@ -1,6 +1,6 @@
 # Teval, the Balanced Scale — Bracket 3 Clash Primer
 
-> Budget ($459.33) ahorra $2626.35 frente a Unlimited ($3085.68) reteniendo Score 81/100 (Δ -4.0 pts).
+> Unlimited rinde 31.25% vs Budget 25.0% en Forge 4v4 por +$2623.11 de diferencia (Score 85/100 vs 81/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (12 i
 - **[[Uro, Titan of Nature's Wrath]]** (Ablation impact `9.31`)
 - **[[Phyrexian Reclamation]]** (Ablation impact `8.06`)
 
-## Modular Budget Swap Guide (Unlimited $3085.68 ↔ Budget $459.33)
+## Modular Budget Swap Guide (Unlimited $3088.42 ↔ Budget $465.31)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Underground Sea]] → `IN` [[Twilight Mire]] (Tierras, Δ `$-1192.71`)
 - `OUT` [[Tropical Island]] → `IN` [[Kishla Village]] (Tierras, Δ `$-619.85`)
@@ -66,5 +66,5 @@ Conservadas: **51** cartas | Cambios: **49** slots.
 - `OUT` [[Lightning Greaves]] → `IN` [[Mole Man, Moloid Master]] — MVP empírico (Ablation +7.7)
 - `OUT` [[Scute Swarm]] → `IN` [[Victimize]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Altar of Dementia]] → `IN` [[Stitcher's Supplier]] — Baja curva (ΔMV -1) · MVP empírico (Ablation +2.8)
-- `OUT` [[No Mercy]] → `IN` [[Sylvan Safekeeper]] — Baja curva (ΔMV -3) · MVP empírico (Ablation +2.9)
+- `OUT` [[Mesmeric Orb]] → `IN` [[Sylvan Safekeeper]] — Baja curva (ΔMV -1) · MVP empírico (Ablation +2.9)
 - `OUT` [[Titania, Protector of Argoth]] → `IN` [[Phyrexian Reclamation]] — Baja curva (ΔMV -4) · MVP empírico (Ablation +8.1)

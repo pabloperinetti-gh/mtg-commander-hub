@@ -1,6 +1,6 @@
 # Sythis, Harvest's Hand — Bracket 3 Clash Primer
 
-> Budget ($470.56) ahorra $758.68 frente a Unlimited ($1229.24) reteniendo Score 87/100 (Δ -2.0 pts).
+> Unlimited rinde 18.75% vs Budget 6.25% en Forge 4v4 por +$758.68 de diferencia (Score 89/100 vs 87/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

@@ -1,6 +1,6 @@
 # Morophon, the Boundless — Bracket 3 Clash Primer
 
-> Budget ($468.38) ahorra $7088.04 frente a Unlimited ($7556.42) reteniendo Score 84/100 (Δ -1.0 pts).
+> Unlimited rinde 37.5% vs Budget 25.0% en Forge 4v4 por +$7086.80 de diferencia (Score 85/100 vs 84/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (14 i
 - **[[Terror of the Peaks]]** (Ablation impact `11.87`)
 - **[[Rivaz of the Claw]]** (Ablation impact `11.24`)
 
-## Modular Budget Swap Guide (Unlimited $7556.42 ↔ Budget $468.38)
+## Modular Budget Swap Guide (Unlimited $7561.51 ↔ Budget $474.71)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Underground Sea]] → `IN` [[Castle Locthwain]] (Tierras, Δ `$-1192.04`)
 - `OUT` [[Volcanic Island]] → `IN` [[Island]] (Tierras, Δ `$-1011.15`)

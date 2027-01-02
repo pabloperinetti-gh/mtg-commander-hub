@@ -1,6 +1,6 @@
 # Chatterfang, Squirrel General — Bracket 3 Clash Primer
 
-> Budget ($464.92) ahorra $887.58 frente a Unlimited ($1352.50) reteniendo Score 85/100 (Δ -4.0 pts).
+> Unlimited rinde 18.75% vs Budget 6.25% en Forge 4v4 por +$885.38 de diferencia (Score 89/100 vs 85/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (7 in
 - **[[Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel]]** (Ablation impact `9.49`)
 - **[[Priest of Forgotten Gods]]** (Ablation impact `8.59`)
 
-## Modular Budget Swap Guide (Unlimited $1352.50 ↔ Budget $464.92)
+## Modular Budget Swap Guide (Unlimited $1354.16 ↔ Budget $468.78)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Bayou]] → `IN` [[Gingerbread Cabin]] (Tierras, Δ `$-512.03`)
 - `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Swamp]] (Tierras, Δ `$-57.75`)

@@ -1,11 +1,11 @@
 1 Killian, Decisive Mentor
+1 Akroma's Will
 1 All That Glitters
 1 Anguished Unmaking
-1 Arcane Lighthouse
 1 Arcane Signet
 1 Archon of Sun's Grace
+1 Arid Mesa
 1 Armored Skyhunter
-1 Black Market Connections
 1 Bleachbone Verge
 1 Boggart Trawler // Boggart Bog
 1 Breena, the Demagogue
@@ -13,6 +13,7 @@
 1 Brilliant Wings
 1 Caves of Koilos
 1 Changing Loyalty
+1 City of Brass
 1 Clever Concealment
 1 Coercive Impetus
 1 Command Tower
@@ -20,74 +21,75 @@
 1 Darksteel Mutation
 1 Dawn's Truce
 1 Deadly Rollick
-1 Eclipsed Steppe
+1 Eidolon of Countless Battles
 1 Eiganjo Dynastorian // Replenish
 1 Eiganjo, Seat of the Empire
+1 Enduring Tenacity
 1 Eriette of the Charmed Apple
 1 Esper Sentinel
 1 Ethereal Armor
+1 Everybody Lives!
 1 Exotic Orchard
-1 Eye of Nidhogg
 1 Feather of Flight
-1 Federation Resupply
 1 Fell the Profane // Fell Mire
 1 Fellwar Stone
 1 Fetid Heath
+1 Flare of Fortitude
 1 Flawless Maneuver
 1 Flickering Ward
 1 Flooded Strand
 1 Fracture
-1 Ghoulish Impetus
-1 Gleaming Splendor
+1 Galadriel's Dismissal
+1 Genji Glove
+1 Glasswing Grace // Age-Graced Chapel
 1 Godless Shrine
 1 Hall of Heliod's Generosity
+1 Hallowed Haunting
 1 Hateful Eidolon
 1 Herald of Amity
-1 Inkshield
 1 Isolated Chapel
 1 Kaya's Ghostform
 1 Killian, Ink Duelist
 1 Kor Spiritdancer
-1 Kozilek's Command
-1 Land Tax
 1 Light-Paws, Emperor's Voice
 1 Lord Skitter's Blessing
 1 Malakir Rebirth // Malakir Mire
-1 Mantle of the Ancients
 1 Marsh Flats
 1 Mesa Enchantress
-1 Nowhere to Run
-1 Open the Armory
+1 Moonshaker Cavalry
 1 Orzhov Signet
-1 Parasitic Impetus
 1 Path to Exile
 1 Pearl-Ear, Imperial Advisor
-5 Plains
+1 Phyresis
+4 Plains
 1 Polluted Delta
-1 Retether
-1 Sage's Reverie
+1 Redemption Arc
+1 Restoration Magic
 1 Scriv, the Obligator
-1 Scrollshift
 1 Scrubland
-1 Shadowy Backstreet
 1 Shattered Sanctum
 1 Sheltered by Ghosts
+1 Shineshadow Snarl
+1 Sigil of the Empty Throne
 1 Silent Clearing
 1 Sol Ring
-1 Spellbook Vendor
+1 Songbirds' Blessing
+1 Soul-Guide Lantern
 1 Spirit Mantle
 1 Sram, Senior Edificer
 1 Starfield Mystic
-4 Swamp
+3 Swamp
 1 Swords to Plowshares
+1 Tainted Field
 1 Takenuma, Abandoned Mire
 1 Talisman of Hierarchy
-1 Tempest Technique
+1 Thraben Charm
 1 Tomik, Wielder of Law
 1 Transcendent Envoy
-1 Twinblade Blessing
+1 True Conviction
+1 Vanquish the Horde
 1 Vault of Champions
-1 War Room
+1 War of the Last Alliance
 1 Winds of Rath
 1 Windswept Heath
 1 Witch Enchanter // Witch-Blessed Meadow

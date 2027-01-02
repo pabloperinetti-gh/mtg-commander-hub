@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Niv-Mizzet, Parun
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$454.54** ahorra **$1819.80** frente a Unlimited **$2274.34** manteniendo Score **84/100** (Δ -2.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Unlimited rinde **18.75%** vs Budget **12.5%** en Forge 4v4 por **+$1820.95** de diferencia (Score 86/100 vs 84/100).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **86/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~2 de cada 10 partidas (21.3%)** (con protección en mano: **~2 de cada 10 partidas (21.2%)**; turno letal promedio: **T8.34**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (87.5%)** (retraso medio **0.15 turnos**, **37 tierras efectivas**, **0 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~7 de cada 10 partidas (70.5%)** (re-cast comandante **90.6%**, sobrevivís wipes **41.2%**).
+- **Partidas 4v4 reales en MTG Forge:** **18.75% de victorias** (3/16 vs 25% base · ~5.14 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **18.75%** (3/16) vs Budget **12.5%** (2/16) · Δ=-6.25 pp (p=1.0).
 - **Experiencia en mesa física:** Fricción **69.5/100** (DFCs=7, Shuffles=6, Contadores=3) | Cartas de alto Salt: **2** | Volatilidad de precio 7d: **±$107.29**.
 - **Track Budget:** **$454.54** | Score **84/100** | Cierre T7 **11.5%** | Resiliencia **60.4%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,840,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **95.06 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,840,000 manos simuladas** · **32 partidas Forge 4v4** · **99.95 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.1 s | Upgrades applied -> auto_20261231_215602.txt |
 | Final Deep Validation | `OK` | 17.86 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 44.18 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 376.06 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 3.22 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 1.63 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$107.29` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$107.29` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[6.6, 43.0]`
 - **Karsten Delta:** `3.73` | **U_max:** `0` | **Colorless Headroom:** `0` | **F2F T7:** `0.01%`
 - **Grafo de Sinergia:** PPR connected=`0.821`, Louvain Q=`0.1503`, Compression=`0.72`, CES=`0.7`
 - **Top MVPs (Ablation):** Monument to Endurance (23.94), Jace, Wielder of Mysteries (22.93), Wheel of Misfortune (22.06), Chandra's Ignition (18.86), Ragavan, Nimble Pilferer (7.57), Sol Ring (4.84)

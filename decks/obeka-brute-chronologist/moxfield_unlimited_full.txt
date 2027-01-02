@@ -1,11 +1,10 @@
 1 Obeka, Brute Chronologist #Commander
 1 An Offer You Can't Refuse #Protection
-1 Apprentice Necromancer #Recursion
-1 Araumi of the Dead Tide #Recursion
 1 Arcane Denial #Protection #Draw
 1 Arcane Signet #Ramp
 1 Archon of Cruelty #Draw #Finisher
 1 Badlands #Lands
+1 Baleful Strix #Draw
 1 Blazemire Verge #Lands
 1 Blood Crypt #Lands
 1 Bloodstained Mire #Lands #UtilityLand
@@ -13,27 +12,26 @@
 1 Cascade Bluffs #Lands
 1 City of Brass #Lands
 1 Command Tower #Lands
-1 Dimir Signet #Ramp
-1 Electroduplicate #Recursion
+1 Drowned Catacomb #Lands
+1 Enduring Curiosity #Draw
+1 Ertai Resurrected #Protection
+1 Essence Flux #Removal
 1 Exotic Orchard #Lands
 1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki #Ramp
 1 Faithless Looting #Draw #Recursion
 1 Feldon of the Third Path #Synergy
 1 Fell the Profane // Fell Mire #MDFC #Removal
 1 Fellwar Stone #Ramp
-1 Final Fortune #Finisher
 1 Flame of Anor #Removal
-1 Flameshadow Conjuring #Synergy
+1 Flare of Denial #Protection
 1 Force of Negation #Protection
 1 Full Throttle #Synergy
+1 Glasspool Mimic // Glasspool Shore #MDFC #Ramp
+1 Glen Elendra Archmage #Protection
 1 Gloomlake Verge #Lands
-1 Glorious End #Synergy
-1 Goldlust Triad #Ramp
-1 Graven Cairns #Lands
-1 Gray and Adira, Forever Joined #Synergy
 1 Gray Merchant of Asphodel #Finisher
-1 Hexing Squelcher #Synergy
-1 Ideas Unbound #Draw
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+1 Identity Thief #Synergy
 1 Impact Tremors #Synergy
 1 Island #Lands
 1 Izzet Charm #Protection #Removal
@@ -42,25 +40,31 @@
 1 Karlach, Fury of Avernus #Synergy
 1 Kefka, Court Mage // Kefka, Ruler of Ruin #Draw
 1 Kokusho, the Evening Star #Finisher
-1 Lavaspur Boots #Synergy
-1 Lotus Petal #Ramp
+1 Kolaghan's Command #Removal #Recursion
+1 Lightning Greaves #Synergy
+1 Loyal Apprentice #Synergy
 1 Luxury Suite #Lands
 1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
 1 Mana Confluence #Lands
 1 March of Swirling Mist #Protection
 1 Minamo, School at Water's Edge #Lands
+1 Mirkwood Bats #Finisher
+1 Misty Rainforest #Lands #UtilityLand
+1 Molten Duplication #Synergy
 1 Molten Gatekeeper #Recursion
 1 Morphic Pool #Lands
-1 Mount Doom #Lands
-2 Mountain #Lands
+1 Mountain #Lands
 1 Mulldrifter #Draw
+1 Mystic Remora #Draw
+1 Negate #Protection
 1 Otawara, Soaring City #Lands #UtilityLand
+1 Overload #Removal
 1 Polluted Delta #Lands #UtilityLand
+1 Professional Face-Breaker #Ramp #Draw
 1 Purphoros, God of the Forge #Synergy
 1 Quantum Riddler #Draw
 1 Rakdos Charm #Wipe #HateTech
 1 Rakdos Signet #Ramp
-1 Reanimate #Synergy
 1 Redoubled Stormsinger #Synergy
 1 Reflecting Pool #Lands
 1 Riverpyre Verge #Lands
@@ -69,72 +73,69 @@
 1 Scourge of the Throne #Finisher
 1 Shivan Reef #Lands
 1 Sink into Stupor // Soporific Springs #MDFC #Ramp
-1 Slip Out the Back #Synergy
-1 Sneak Attack #Synergy
+1 Siren Stormtamer #Protection
 1 Sol Ring #Ramp
 1 Soul-Guide Lantern #Draw
+1 Spell Pierce #Protection
 1 Starting Town #Lands
 1 Starwinder #Synergy
 1 Steam Vents #Lands
+1 Stubborn Denial #Protection
+1 Sulfur Falls #Lands
 1 Sulfurous Springs #Lands
 1 Sundial of the Infinite #Synergy
-2 Swamp #Lands
+1 Swamp #Lands
 1 Swan Song #Protection
-1 Swiftfoot Boots #Synergy
 1 Talisman of Creativity #Ramp
 1 Talisman of Dominance #Ramp
 1 Talisman of Indulgence #Ramp
-1 Tannuk, Steadfast Second #Synergy
-1 The Master, Multiplied #Synergy
+1 Terror of the Peaks #Finisher
+1 The Soul Stone #Ramp #Recursion
 1 Training Center #Lands
 1 Underground River #Lands
 1 Underground Sea #Lands
-1 Untimely Malfunction #Protection #Removal
-1 Vandalblast #Removal
 1 Volcanic Island #Lands
+1 Wash Away #Protection
 1 Watery Grave #Lands
 1 Weftstalker Ardent #Synergy
-1 Will Riker, First in the Field #Synergy
-1 Withering Torment #Removal
 
 SIDEBOARD:
 1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
-1 Glimmervoid #BudgetSwap #Lands
-1 Sulfur Falls #BudgetSwap #Lands
-1 Darkwater Catacombs #BudgetSwap #Lands
-1 Sunken Hollow #BudgetSwap #Lands
-1 Shimmer Dragon #BudgetSwap #Draw #Finisher
-1 Ferrous Lake #BudgetSwap #Lands
-1 Emperor of Bones #BudgetSwap #Synergy
-1 Red Elemental Blast #BudgetSwap #Protection
-1 Chaos Warp #BudgetSwap #Synergy
 1 Shadowblood Ridge #BudgetSwap #Lands
+1 Sunken Hollow #BudgetSwap #Lands
+1 Ferrous Lake #BudgetSwap #Lands
+1 Darkwater Catacombs #BudgetSwap #Lands
+1 Smoldering Marsh #BudgetSwap #Lands
+1 Graven Cairns #BudgetSwap #Lands
+1 Dragonskull Summit #BudgetSwap #Lands
+1 Red Sun's Twilight #BudgetSwap #Synergy
+1 Chaos Warp #BudgetSwap #Synergy
 1 Mimic Vat #MetaTech #Synergy
 1 Underworld Breach #MetaTech #Recursion
 1 Amphin Mutineer #MetaTech #Recursion
-1 Foggy Swamp Visions #MetaTech #Synergy
+1 Araumi of the Dead Tide #MetaTech #Recursion
 
 CONSIDERING:
-1 Pact of Negation #VerifiedAlt #Protection
-1 Overload #VerifiedAlt #Removal
+1 Final Fortune #RunnerUp #Finisher
 1 Last Chance #RunnerUp #Finisher
 1 Warrior's Oath #RunnerUp #Finisher
+1 Sneak Attack #RunnerUp #Synergy
 1 Kiki-Jiki, Mirror Breaker #RunnerUp #Synergy
-1 Lightning Greaves #RunnerUp #Synergy
+1 Ideas Unbound #RunnerUp #Draw
+1 Glorious End #RunnerUp #Synergy
 1 Isochron Scepter #RunnerUp #Synergy
 1 Hellkite Courser #RunnerUp #Finisher
 1 Xander's Lounge #RunnerUp #Lands
 1 Deflecting Swat #RunnerUp #Synergy
+1 Flameshadow Conjuring #RunnerUp #Synergy
 1 Come Back Wrong #RunnerUp #Removal
 1 Psychic Vortex #RunnerUp #Draw
 1 Rhystic Study #RunnerUp #Draw
 1 Fierce Guardianship #RunnerUp #Protection
-1 Demonic Tutor #RunnerUp #Tutor
-1 Ilharg, the Raze-Boar #RunnerUp #Synergy
 1 Alchemist's Gambit #FromPrevious #Finisher
+1 Araumi of the Dead Tide #FromPrevious #Recursion
 1 Archfiend of Despair #FromPrevious #HateTech #Finisher
 1 Arid Mesa #FromPrevious #Lands #UtilityLand
-1 Baleful Strix #FromPrevious #Draw
 1 Black Market Connections #FromPrevious #Ramp #Draw
 1 Blasphemous Act #FromPrevious #Synergy
 1 Blightstep Pathway // Searstep Pathway #FromPrevious #Lands

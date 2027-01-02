@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Dina, Essence Brewer
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$466.14** ahorra **$752.03** frente a Unlimited **$1218.17** manteniendo Score **87/100** (Δ -1.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Unlimited rinde **18.75%** vs Budget **12.5%** en Forge 4v4 por **+$748.33** de diferencia (Score 88/100 vs 87/100).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **88/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~8 de cada 10 partidas (78.9%)** (con protección en mano: **~6 de cada 10 partidas (60.7%)**; turno letal promedio: **T6.63**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (86.7%)** (retraso medio **0.18 turnos**, **38 tierras efectivas**, **1 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~9 de cada 10 partidas (93.3%)** (re-cast comandante **94.1%**, sobrevivís wipes **5.2%**).
+- **Partidas 4v4 reales en MTG Forge:** **18.75% de victorias** (3/16 vs 25% base · ~5.22 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **18.75%** (3/16) vs Budget **12.5%** (2/16) · Δ=-6.25 pp (p=1.0).
 - **Experiencia en mesa física:** Fricción **99.5/100** (DFCs=7, Shuffles=10, Contadores=3) | Cartas de alto Salt: **0** | Volatilidad de precio 7d: **±$53.85**.
 - **Track Budget:** **$466.14** | Score **87/100** | Cierre T7 **74.5%** | Resiliencia **93%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,820,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **96.08 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,820,000 manos simuladas** · **32 partidas Forge 4v4** · **99.6 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.28 s | Upgrades applied -> auto_20270101_004817.txt |
 | Final Deep Validation | `OK` | 29.2 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 34.89 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 368.48 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 1.75 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 1.75 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$53.85` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$53.85` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[6.6, 43.0]`
 - **Karsten Delta:** `1.61` | **U_max:** `3` | **Colorless Headroom:** `2` | **F2F T7:** `0%`
 - **Grafo de Sinergia:** PPR connected=`0.805`, Louvain Q=`0.1767`, Compression=`0.53`, CES=`0.71`
 - **Top MVPs (Ablation):** Deathrite Shaman (14.94), Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (9.94), Stensian Sanguinist // Exsanguinate (8.9), Blood Artist (8.12), Defiling Daemogoth (8.1), Blossoming Bogbeast (8.02)

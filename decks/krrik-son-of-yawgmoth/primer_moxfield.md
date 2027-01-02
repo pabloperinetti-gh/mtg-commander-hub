@@ -1,6 +1,6 @@
 # K'rrik, Son of Yawgmoth — Bracket 3 Clash Primer
 
-> Budget ($472.21) ahorra $933.06 frente a Unlimited ($1405.27) reteniendo Score 82/100 (Δ -2.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 25.0% vs Unlimited 18.75%, p=1.0). Conviene empezar por Budget ($476.31) y ahorrar $933.94.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (2 in
 - **[[Sensei's Divining Top]]** (Ablation impact `10.98`)
 - **[[Blood Celebrant]]** (Ablation impact `10.19`)
 
-## Modular Budget Swap Guide (Unlimited $1405.27 ↔ Budget $472.21)
+## Modular Budget Swap Guide (Unlimited $1410.25 ↔ Budget $476.31)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[City of Traitors]] → `IN` [[Swamp]] (Tierras, Δ `$-556.93`)
 - `OUT` [[Lake of the Dead]] → `IN` [[Swamp]] (Tierras, Δ `$-131.39`)

@@ -1,46 +1,43 @@
 1 Morophon, the Boundless
 1 Akroma's Will
-1 Anguished Unmaking
+1 An Offer You Can't Refuse
+1 Anzrag, the Quake-Mole
 1 Arcane Denial
 1 Assassin's Trophy
 1 Athreos, God of Passage
-1 Beast Within
-1 Bloodstained Mire
 1 Boggart Trawler // Boggart Bog
 1 Boros Charm
 1 Breeding Pool
 1 Canopy Vista
 1 Cascading Cataracts
 1 City of Brass
-1 Clifftop Retreat
 1 Command Tower
+1 Dawn's Truce
 1 Delighted Halfling
 1 Despark
-1 Djeru and Hazoret
 1 Dovin's Veto
 1 Eidolon of Blossoms
 1 Enchantress's Presence
 1 Entity Tracker
 1 Ephara, God of the Polis
 1 Erebos, Bleak-Hearted
+1 Erebos, God of the Dead
 1 Esika, God of the Tree // The Prismatic Bridge
+1 Everybody Lives!
 1 Exotic Orchard
+1 Faeburrow Elder
 1 Fertile Ground
-1 Fist of Suns
+1 Final Showdown
 1 Flawless Maneuver
-1 Flooded Strand
 4 Forest
 1 Fortified Beachhead
-1 God-Eternal Oketra
+1 God-Eternal Kefnet
 1 Hallowed Fountain
-1 Heliod, God of the Sun
 1 Herald of the Pantheon
 1 Herald's Horn
 1 Heroic Intervention
-1 Inga and Esika
 1 Iroas, God of Victory
 1 Island
-1 Jodah, Archmage Eternal
 1 Jodah, the Unifier
 1 Jukai Naturalist
 1 Karametra, God of Harvests
@@ -48,47 +45,50 @@
 1 Keranos, God of Storms
 1 Klothys, God of Destiny
 1 Kratos, Stoic Father
-1 Leyline Binding
 1 Mogis, God of Slaughter
 1 Mountain
 1 Nature's Lore
+1 Negate
 1 Nylea, God of the Hunt
+1 Nylea, Keen-Eyed
 1 Overgrown Tomb
 1 Patchwork Banner
 1 Path to Exile
 1 Pharika, God of Affliction
 4 Plains
 1 Plaza of Heroes
-1 Polluted Delta
 1 Prairie Stream
-1 Purphoros, Bronze-Blooded
 1 Reflecting Pool
+1 Reidane, God of the Worthy // Valkmira, Protector's Shield
 1 Sab-Sunen, Luxa Embodied
 1 Sacred Foundry
 1 Sanctum Weaver
+1 Secluded Courtyard
 1 Setessan Champion
-1 Shared Animosity
-1 Smoldering Marsh
 1 Sol Ring
 1 Starting Town
-1 Sterling Grove
-1 Supreme Verdict
+1 Stomping Ground
 1 Swamp
+1 Swan Song
 1 Swords to Plowshares
 1 Sythis, Harvest's Hand
 1 Temple Garden
 1 Tendo Ice Bridge
-1 Thassa, Deep-Dwelling
 1 Thassa, God of the Sea
+1 The Locust God
 1 The Scorpion God
 1 The World Tree
 1 Thor, God of Thunder
+1 Thraben Charm
 1 Thran Quarry
 1 Three Visits
+1 Unclaimed Territory
 1 Urza's Incubator
 1 Utopia Sprawl
+1 Verdant Catacombs
 1 Wild Growth
 1 Windswept Heath
 1 Witch Enchanter // Witch-Blessed Meadow
 1 Wooded Foothills
-1 Xenagos, God of Revels
+1 Woodland Cemetery
+1 Wrath of God

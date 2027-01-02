@@ -1,6 +1,6 @@
 # Lightning, Army of One — Bracket 3 Clash Primer
 
-> Budget ($468.65) ahorra $998.95 frente a Unlimited ($1467.60) reteniendo Score 83/100 (Δ -1.0 pts).
+> Unlimited rinde 31.25% vs Budget 18.75% en Forge 4v4 por +$998.95 de diferencia (Score 84/100 vs 83/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

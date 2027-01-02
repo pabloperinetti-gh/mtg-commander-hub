@@ -1,6 +1,6 @@
 # Dina, Essence Brewer — Bracket 3 Clash Primer
 
-> Budget ($466.14) ahorra $752.03 frente a Unlimited ($1218.17) reteniendo Score 87/100 (Δ -1.0 pts).
+> Unlimited rinde 18.75% vs Budget 12.5% en Forge 4v4 por +$748.33 de diferencia (Score 88/100 vs 87/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (6 in
 - **[[Defiling Daemogoth]]** (Ablation impact `8.1`)
 - **[[Blossoming Bogbeast]]** (Ablation impact `8.02`)
 
-## Modular Budget Swap Guide (Unlimited $1218.17 ↔ Budget $466.14)
+## Modular Budget Swap Guide (Unlimited $1218.45 ↔ Budget $470.12)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Bayou]] → `IN` [[Twilight Mire]] (Tierras, Δ `$-512.02`)
 - `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Viridescent Bog]] (Tierras, Δ `$-57.59`)
@@ -57,8 +57,8 @@ Conservadas: **42** cartas | Cambios: **58** slots.
 - `OUT` [[Rot-Curse Rakshasa]] → `IN` [[Blood Artist]] — MVP empírico (Ablation +8.1)
 - `OUT` [[Wall of Blood]] → `IN` [[Victimize]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Hardened Scales]] → `IN` [[Haywire Mite]] — Upgrade directo en rol #Synergy para consistencia 4v4
-- `OUT` [[Marwyn, the Nurturer]] → `IN` [[Warden of the Grove]] — Upgrade directo en rol #Synergy para consistencia 4v4
-- `OUT` [[Toxic Deluge]] → `IN` [[Umbral Collar Zealot]] — Baja curva (ΔMV -1)
+- `OUT` [[Toxic Deluge]] → `IN` [[Warden of the Grove]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Marwyn, the Nurturer]] → `IN` [[Umbral Collar Zealot]] — Baja curva (ΔMV -1)
 - `OUT` [[Sanguine Bond]] → `IN` [[Blossoming Bogbeast]] — MVP empírico (Ablation +8.0)
 - `OUT` [[Kalonian Hydra]] → `IN` [[Pest Infestation]] — Baja curva (ΔMV -4)
 - `OUT` [[Ozolith, the Shattered Spire]] → `IN` [[Reanimate]] — Baja curva (ΔMV -1)

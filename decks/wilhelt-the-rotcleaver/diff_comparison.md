@@ -3,62 +3,62 @@
 ## Lista Anterior (moxfield_previous) → Rebuild Nuevo (57 conservadas | 40 salidas → 43 entradas)
 | Rol | Sale (Anterior) | Entra (Rebuild) | ΔUSD | ΔMV | Justificación |
 |---|---|---|---:|---:|---|
-| #Wipe | [Damnation](https://scryfall.com/card/2x2/73/damnation) | — | $-17.85 | -4 | Recorte estructural en #Wipe para reforzar slots prioritarios |
-| #Synergy | [Fleshbag Marauder](https://scryfall.com/card/clu/111/fleshbag-marauder) | [Lord of the Accursed](https://scryfall.com/card/mic/124/lord-of-the-accursed) | $+0.09 | +0 | MVP empírico (Ablation +7.5) |
-| #Synergy | [Viscera Seer](https://scryfall.com/card/soc/229/viscera-seer) | [Champion of the Perished](https://scryfall.com/card/mid/91/champion-of-the-perished) | $-0.14 | +0 | MVP empírico (Ablation +2.8) |
-| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Accursed Marauder](https://scryfall.com/card/mh3/80/accursed-marauder) | $-1.48 | +0 | MVP empírico (Ablation +3.0) |
-| #Synergy | [Poppet Stitcher // Poppet Factory](https://scryfall.com/card/mid/71/poppet-stitcher-poppet-factory) | [Victimize](https://scryfall.com/card/tdc/198/victimize) | $-1.53 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Rooftop Storm](https://scryfall.com/card/inr/83/rooftop-storm) | [Living Death](https://scryfall.com/card/tdc/185/living-death) | $+2.22 | -1 | Baja curva (ΔMV -1) |
-| #Synergy | [Propaganda](https://scryfall.com/card/otc/108/propaganda) | [Cleaver Skaab](https://scryfall.com/card/mic/11/cleaver-skaab) | $-0.16 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Pact of the Serpent](https://scryfall.com/card/lcc/206/pact-of-the-serpent) | [Necroduality](https://scryfall.com/card/inr/79/necroduality) | $+4.65 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Lightning Greaves](https://scryfall.com/card/soc/350/lightning-greaves) | [Into the Flood Maw](https://scryfall.com/card/blb/52/into-the-flood-maw) | $-1.04 | -1 | Baja curva (ΔMV -1) |
-| #Synergy | [Eldrazi Monument](https://scryfall.com/card/cma/216/eldrazi-monument) | [Reanimate](https://scryfall.com/card/dsc/155/reanimate) | $-2.67 | -4 | Baja curva (ΔMV -4) |
-| #Synergy | [Mikaeus, the Unhallowed](https://scryfall.com/card/cmm/173/mikaeus-the-unhallowed) | [Stitcher's Supplier](https://scryfall.com/card/tdc/196/stitchers-supplier) | $-16.55 | -5 | Baja curva (ΔMV -5) · MVP empírico (Ablation +3.3) |
-| #Synergy | [No Mercy](https://scryfall.com/card/dmr/95/no-mercy) | — | $-17.61 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Mithril Coat](https://scryfall.com/card/ltr/245/mithril-coat) | — | $-23.86 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Grave Pact](https://scryfall.com/card/cmm/165/grave-pact) | — | $-29.06 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Removal | [Reality Shift](https://scryfall.com/card/soc/199/reality-shift) | [Essence Flux](https://scryfall.com/card/inr/64/essence-flux) | $+0.60 | -1 | Baja curva (ΔMV -1) |
-| #Removal | [Infernal Grasp](https://scryfall.com/card/soc/216/infernal-grasp) | [Withering Torment](https://scryfall.com/card/msc/162/withering-torment) | $+1.80 | +1 | Upgrade directo en rol #Removal para consistencia 4v4 |
-| #Removal | [Bitter Triumph](https://scryfall.com/card/tdc/173/bitter-triumph) | [Fell the Profane // Fell Mire](https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire) | $+5.00 | +2 | MVP empírico (Ablation +3.6) |
+| #Wipe | [Damnation](https://scryfall.com/card/2x2/73/damnation) | — | $-17.98 | -4 | Recorte estructural en #Wipe para reforzar slots prioritarios |
+| #Synergy | [Fleshbag Marauder](https://scryfall.com/card/clu/111/fleshbag-marauder) | [Lord of the Accursed](https://scryfall.com/card/mic/124/lord-of-the-accursed) | $+0.06 | +0 | MVP empírico (Ablation +7.5) |
+| #Synergy | [Viscera Seer](https://scryfall.com/card/soc/229/viscera-seer) | [Champion of the Perished](https://scryfall.com/card/mid/91/champion-of-the-perished) | $+0.06 | +0 | MVP empírico (Ablation +2.8) |
+| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Accursed Marauder](https://scryfall.com/card/mh3/80/accursed-marauder) | $-1.52 | +0 | MVP empírico (Ablation +3.0) |
+| #Synergy | [Poppet Stitcher // Poppet Factory](https://scryfall.com/card/mid/71/poppet-stitcher-poppet-factory) | [Victimize](https://scryfall.com/card/tdc/198/victimize) | $-1.49 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Pact of the Serpent](https://scryfall.com/card/lcc/206/pact-of-the-serpent) | [Cleaver Skaab](https://scryfall.com/card/mic/11/cleaver-skaab) | $+0.16 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Rooftop Storm](https://scryfall.com/card/inr/83/rooftop-storm) | [Living Death](https://scryfall.com/card/tdc/185/living-death) | $+2.24 | -1 | Baja curva (ΔMV -1) |
+| #Synergy | [Propaganda](https://scryfall.com/card/otc/108/propaganda) | [Necroduality](https://scryfall.com/card/inr/79/necroduality) | $+4.57 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Lightning Greaves](https://scryfall.com/card/soc/350/lightning-greaves) | [Into the Flood Maw](https://scryfall.com/card/blb/52/into-the-flood-maw) | $-0.69 | -1 | Baja curva (ΔMV -1) |
+| #Synergy | [Eldrazi Monument](https://scryfall.com/card/cma/216/eldrazi-monument) | [Reanimate](https://scryfall.com/card/dsc/155/reanimate) | $-1.96 | -4 | Baja curva (ΔMV -4) |
+| #Synergy | [Mikaeus, the Unhallowed](https://scryfall.com/card/cmm/173/mikaeus-the-unhallowed) | [Stitcher's Supplier](https://scryfall.com/card/tdc/196/stitchers-supplier) | $-16.60 | -5 | Baja curva (ΔMV -5) · MVP empírico (Ablation +3.3) |
+| #Synergy | [No Mercy](https://scryfall.com/card/dmr/95/no-mercy) | — | $-17.99 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Mithril Coat](https://scryfall.com/card/ltr/245/mithril-coat) | — | $-23.76 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Grave Pact](https://scryfall.com/card/cmm/165/grave-pact) | — | $-29.14 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Removal | [Reality Shift](https://scryfall.com/card/soc/199/reality-shift) | [Essence Flux](https://scryfall.com/card/inr/64/essence-flux) | $+0.69 | -1 | Baja curva (ΔMV -1) |
+| #Removal | [Infernal Grasp](https://scryfall.com/card/soc/216/infernal-grasp) | [Withering Torment](https://scryfall.com/card/msc/162/withering-torment) | $+1.81 | +1 | Upgrade directo en rol #Removal para consistencia 4v4 |
+| #Removal | [Bitter Triumph](https://scryfall.com/card/tdc/173/bitter-triumph) | [Fell the Profane // Fell Mire](https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire) | $+4.95 | +2 | MVP empírico (Ablation +3.6) |
 | #Removal | [Ravenous Chupacabra](https://scryfall.com/card/mkc/136/ravenous-chupacabra) | — | $-0.33 | -4 | Recorte estructural en #Removal para reforzar slots prioritarios |
-| #Removal | [Rapid Hybridization](https://scryfall.com/card/soc/198/rapid-hybridization) | — | $-0.77 | -1 | Recorte estructural en #Removal para reforzar slots prioritarios |
-| #Removal | [Pongify](https://scryfall.com/card/tdc/160/pongify) | — | $-1.50 | -1 | Recorte estructural en #Removal para reforzar slots prioritarios |
-| #Removal | [Deadly Rollick](https://scryfall.com/card/cmm/147/deadly-rollick) | — | $-27.27 | -4 | Recorte estructural en #Removal para reforzar slots prioritarios |
-| #Recursion | [Whip of Erebos](https://scryfall.com/card/dsc/159/whip-of-erebos) | [Lost Monarch of Ifnir](https://scryfall.com/card/drc/11/lost-monarch-of-ifnir) | $-8.76 | +0 | MVP empírico (Ablation +2.2) |
+| #Removal | [Rapid Hybridization](https://scryfall.com/card/soc/198/rapid-hybridization) | — | $-0.91 | -1 | Recorte estructural en #Removal para reforzar slots prioritarios |
+| #Removal | [Pongify](https://scryfall.com/card/tdc/160/pongify) | — | $-1.58 | -1 | Recorte estructural en #Removal para reforzar slots prioritarios |
+| #Removal | [Deadly Rollick](https://scryfall.com/card/cmm/147/deadly-rollick) | — | $-27.64 | -4 | Recorte estructural en #Removal para reforzar slots prioritarios |
+| #Recursion | [Whip of Erebos](https://scryfall.com/card/dsc/159/whip-of-erebos) | [Lost Monarch of Ifnir](https://scryfall.com/card/drc/11/lost-monarch-of-ifnir) | $-8.78 | +0 | MVP empírico (Ablation +2.2) |
 | #Ramp | [Mind Stone](https://scryfall.com/card/soc/352/mind-stone) | [Jet Medallion](https://scryfall.com/card/mh3/292/jet-medallion) | $+17.31 | +0 | MVP empírico (Ablation +4.8) |
-| #Ramp | [Thought Vessel](https://scryfall.com/card/msc/222/thought-vessel) | [The Soul Stone](https://scryfall.com/card/spm/66/the-soul-stone) | $+95.54 | +0 | MVP empírico (Ablation +5.1) |
-| #Ramp | [Warren Soultrader](https://scryfall.com/card/mh3/110/warren-soultrader) | [Boggart Trawler // Boggart Bog](https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog) | $-18.48 | +0 | MVP empírico (Ablation +4.6) |
-| #Ramp | [Phyrexian Altar](https://scryfall.com/card/2x2/311/phyrexian-altar) | [Sink into Stupor // Soporific Springs](https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs) | $-49.47 | +0 | MVP empírico (Ablation +3.8) |
-| #Protection | [March of Swirling Mist](https://scryfall.com/card/neo/61/march-of-swirling-mist) | [An Offer You Can't Refuse](https://scryfall.com/card/fdn/160/an-offer-you-cant-refuse) | $-0.83 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
-| #Lands | [Island](https://scryfall.com/card/mdd/294/island) | [Cavern of Souls](https://scryfall.com/card/lci/269/cavern-of-souls) | $+47.85 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Ramp | [Thought Vessel](https://scryfall.com/card/msc/222/thought-vessel) | [The Soul Stone](https://scryfall.com/card/spm/66/the-soul-stone) | $+95.61 | +0 | MVP empírico (Ablation +5.1) |
+| #Ramp | [Warren Soultrader](https://scryfall.com/card/mh3/110/warren-soultrader) | [Boggart Trawler // Boggart Bog](https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog) | $-18.46 | +0 | MVP empírico (Ablation +4.6) |
+| #Ramp | [Phyrexian Altar](https://scryfall.com/card/2x2/311/phyrexian-altar) | [Sink into Stupor // Soporific Springs](https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs) | $-49.54 | +0 | MVP empírico (Ablation +3.8) |
+| #Protection | [March of Swirling Mist](https://scryfall.com/card/neo/61/march-of-swirling-mist) | [An Offer You Can't Refuse](https://scryfall.com/card/fdn/160/an-offer-you-cant-refuse) | $-0.64 | +0 | Upgrade directo en rol #Protection para consistencia 4v4 |
+| #Lands | [Island](https://scryfall.com/card/mdd/294/island) | [Cavern of Souls](https://scryfall.com/card/lci/269/cavern-of-souls) | $+47.63 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
 | #Lands | [Swamp](https://scryfall.com/card/mdd/296/swamp) | [Exotic Orchard](https://scryfall.com/card/frc/70/exotic-orchard) | $+0.16 | +0 | MVP empírico (Ablation +2.0) |
-| #Lands | [Fabled Passage](https://scryfall.com/card/frc/71/fabled-passage) | [Gloomlake Verge](https://scryfall.com/card/dsk/260/gloomlake-verge) | $+9.82 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Lands | [Bojuka Bog](https://scryfall.com/card/soc/363/bojuka-bog) | [Lazotep Quarry](https://scryfall.com/card/plst/M3C-131/lazotep-quarry) | $+3.34 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Lands | [Reliquary Tower](https://scryfall.com/card/soc/398/reliquary-tower) | [Misty Rainforest](https://scryfall.com/card/mh2/250/misty-rainforest) | $+34.19 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Lands | [Cabal Coffers](https://scryfall.com/card/mh2/301/cabal-coffers) | [Prismatic Vista](https://scryfall.com/card/mh1/244/prismatic-vista) | $+4.87 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Fabled Passage](https://scryfall.com/card/frc/71/fabled-passage) | [Gloomlake Verge](https://scryfall.com/card/dsk/260/gloomlake-verge) | $+9.90 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Bojuka Bog](https://scryfall.com/card/soc/363/bojuka-bog) | [Lazotep Quarry](https://scryfall.com/card/plst/M3C-131/lazotep-quarry) | $+3.24 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Reliquary Tower](https://scryfall.com/card/soc/398/reliquary-tower) | [Misty Rainforest](https://scryfall.com/card/mh2/250/misty-rainforest) | $+34.43 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Cabal Coffers](https://scryfall.com/card/mh2/301/cabal-coffers) | [Prismatic Vista](https://scryfall.com/card/mh1/244/prismatic-vista) | $+5.01 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
 | #Finisher | [Bastion of Remembrance](https://scryfall.com/card/tle/160/bastion-of-remembrance) | — | $-0.28 | -3 | Recorte estructural en #Finisher para reforzar slots prioritarios |
 | #Finisher | [Zulaport Cutthroat](https://scryfall.com/card/soc/233/zulaport-cutthroat) | — | $-1.24 | -2 | Recorte estructural en #Finisher para reforzar slots prioritarios |
-| #Draw | [Village Rites](https://scryfall.com/card/inr/137/village-rites) | [Mystic Remora](https://scryfall.com/card/dmr/59/mystic-remora) | $+11.28 | +0 | MVP empírico (Ablation +5.5) |
-| #Draw | [Corrupted Conviction](https://scryfall.com/card/otj/84/corrupted-conviction) | [Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel](https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel) | $+32.71 | +2 | MVP empírico (Ablation +11.8) |
-| #Draw | [Plumb the Forbidden](https://scryfall.com/card/soc/224/plumb-the-forbidden) | [Hordewing Skaab](https://scryfall.com/card/mic/15/hordewing-skaab) | $+5.58 | +3 | Upgrade directo en rol #Draw para consistencia 4v4 |
-| #Draw | [Graveborn Muse](https://scryfall.com/card/10e/145/graveborn-muse) | [Prophet of the Scarab](https://scryfall.com/card/drc/9/prophet-of-the-scarab) | $-1.13 | +1 | Upgrade directo en rol #Draw para consistencia 4v4 |
-| #Draw | [Species Specialist](https://scryfall.com/card/c20/47/species-specialist) | — | $-8.81 | -4 | Recorte estructural en #Draw para reforzar slots prioritarios |
-| #Protection | — | [Counterspell](https://scryfall.com/card/dsc/114/counterspell) | $+2.31 | +2 | Refuerzo estructural en #Protection |
+| #Draw | [Village Rites](https://scryfall.com/card/inr/137/village-rites) | [Mystic Remora](https://scryfall.com/card/dmr/59/mystic-remora) | $+12.43 | +0 | MVP empírico (Ablation +5.5) |
+| #Draw | [Corrupted Conviction](https://scryfall.com/card/otj/84/corrupted-conviction) | [Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel](https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel) | $+32.47 | +2 | MVP empírico (Ablation +11.8) |
+| #Draw | [Plumb the Forbidden](https://scryfall.com/card/soc/224/plumb-the-forbidden) | [Hordewing Skaab](https://scryfall.com/card/mic/15/hordewing-skaab) | $+5.81 | +3 | Upgrade directo en rol #Draw para consistencia 4v4 |
+| #Draw | [Graveborn Muse](https://scryfall.com/card/10e/145/graveborn-muse) | [Prophet of the Scarab](https://scryfall.com/card/drc/9/prophet-of-the-scarab) | $-1.22 | +1 | Upgrade directo en rol #Draw para consistencia 4v4 |
+| #Draw | [Species Specialist](https://scryfall.com/card/c20/47/species-specialist) | — | $-8.89 | -4 | Recorte estructural en #Draw para reforzar slots prioritarios |
+| #Protection | — | [Counterspell](https://scryfall.com/card/dsc/114/counterspell) | $+2.38 | +2 | Refuerzo estructural en #Protection |
 | #Ramp | — | [Dark Ritual](https://scryfall.com/card/msc/793/dark-ritual) | $+0.44 | +1 | MVP empírico (Ablation +8.9) |
-| #Tutor | — | [Diabolic Intent](https://scryfall.com/card/bro/89/diabolic-intent) | $+14.75 | +2 | MVP empírico (Ablation +2.2) |
-| #Protection | — | [Force of Negation](https://scryfall.com/card/2x2/50/force-of-negation) | $+47.86 | +3 | MVP empírico (Ablation +4.2) |
+| #Tutor | — | [Diabolic Intent](https://scryfall.com/card/bro/89/diabolic-intent) | $+15.00 | +2 | MVP empírico (Ablation +2.2) |
+| #Protection | — | [Force of Negation](https://scryfall.com/card/2x2/50/force-of-negation) | $+48.19 | +3 | MVP empírico (Ablation +4.2) |
 | #Protection | — | [Lazotep Plating](https://scryfall.com/card/war/59/lazotep-plating) | $+0.34 | +2 | Refuerzo estructural en #Protection |
-| #Recursion | — | [Lord of the Undead](https://scryfall.com/card/10e/155/lord-of-the-undead) | $+1.98 | +3 | MVP empírico (Ablation +3.1) |
+| #Recursion | — | [Lord of the Undead](https://scryfall.com/card/10e/155/lord-of-the-undead) | $+1.97 | +3 | MVP empírico (Ablation +3.1) |
 | #Ramp | — | [Shambling Ghast](https://scryfall.com/card/j25/124/shambling-ghast) | $+0.36 | +1 | MVP empírico (Ablation +2.9) |
 | #Tutor | — | [Sidisi, Undead Vizier](https://scryfall.com/card/dtk/120/sidisi-undead-vizier) | $+7.60 | +5 | MVP empírico (Ablation +3.0) |
-| #Lands | — | [Sunken Hollow](https://scryfall.com/card/msc/271/sunken-hollow) | $+0.27 | +0 | Refuerzo estructural en #Lands |
-| #Protection | — | [Swan Song](https://scryfall.com/card/eoc/46/swan-song) | $+12.77 | +1 | Refuerzo estructural en #Protection |
+| #Lands | — | [Sunken Hollow](https://scryfall.com/card/msc/271/sunken-hollow) | $+0.29 | +0 | Refuerzo estructural en #Lands |
+| #Protection | — | [Swan Song](https://scryfall.com/card/eoc/46/swan-song) | $+12.92 | +1 | Refuerzo estructural en #Protection |
 | #Lands | — | [Underground Sea](https://scryfall.com/card/vma/323/underground-sea) | $+1193.13 | +0 | MVP empírico (Ablation +2.9) |
 | #Recursion | — | [Unearth](https://scryfall.com/card/2x2/96/unearth) | $+0.41 | +1 | Refuerzo estructural en #Recursion |
-| #Lands | — | [Verdant Catacombs](https://scryfall.com/card/mh2/260/verdant-catacombs) | $+31.68 | +0 | Refuerzo estructural en #Lands |
+| #Lands | — | [Verdant Catacombs](https://scryfall.com/card/mh2/260/verdant-catacombs) | $+32.07 | +0 | Refuerzo estructural en #Lands |
 | #Recursion | — | [Zul Ashur, Lich Lord](https://scryfall.com/card/fdn/77/zul-ashur-lich-lord) | $+0.46 | +2 | MVP empírico (Ablation +6.8) |
 
-## Unlimited ($2062.37) → Budget ($460.31) — Comparador Emparejado por Rol (14 cambios | Δ neto: $-1602.06)
+## Unlimited ($2069.91) → Budget ($466.43) — Comparador Emparejado por Rol (14 cambios | Δ neto: $-1603.48)
 
 ### Cambios 1-a-1 dentro del mismo rol (8)
 | Rol | Sale (OUT) | USD | Entra (IN) | USD | ΔUSD | ΔMV | Justificación |

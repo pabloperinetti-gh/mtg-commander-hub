@@ -1,4 +1,5 @@
-**Killian, Decisive Mentor** — `PASS` · **74/100** · Unlimited **$928.83** | Budget **$454.33** (74/100)
-- **Mesa 4v4:** WinT7 `3.5%` (c/Prot `3.2%`, Letal T`8.83`) · Cast `82.8%` · Resiliencia `75.6%` · Tierras efectivas `37` (`1` taplands)
-- **Veredicto:** Budget ahorra **$474.50** (Δ `+0.0` pts) · Primeros upgrades: Scrubland (+$468), Inkshield (+$4).
-- **Cómputo (137.4s):** `2,800,000` manos Goldfish · MILP `489` vars (33.9 ms) · Corpus `10` Mox + `33` Arch.
+**Killian, Decisive Mentor** — `PASS` · **86/100** · Unlimited **$973.15** | Budget **$464.44** (86/100)
+- **Mesa 4v4:** WinT7 `57%` (c/Prot `52.9%`, Letal T`7.32`) · Cast `89.3%` · Resiliencia `89.7%` · Tierras efectivas `36` (`0` taplands)
+- **Forge 360° 4v4:** `6.25%` (1/16, Pod `both (A+B)`, ~`4.67` rondas/mesa) vs Budget `25.0%` (p=0.3326)
+- **Veredicto:** Budget ahorra **$508.71** (Δ `+0.0` pts) · Primeros upgrades: Scrubland (+$468), Galadriel's Dismissal (+$25).
+- **Cómputo (105.14s):** `2,840,000` manos Goldfish · `32` partidas Forge · MILP `487` vars (24 ms) · Corpus `10` Mox + `33` Arch.

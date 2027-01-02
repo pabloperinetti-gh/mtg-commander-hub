@@ -110,6 +110,10 @@ SIDEBOARD:
 1 Necropotence #MetaTech #Synergy
 
 CONSIDERING:
+1 Arcane Denial #VerifiedAlt #Protection #Draw
+1 Fake Your Own Death #VerifiedAlt #Ramp
+1 Three Tree City #VerifiedAlt #Lands #UtilityLand
+1 Hela's Arcanum #VerifiedAlt #Synergy
 1 Phyrexian Altar #RunnerUp #Ramp
 1 Warren Soultrader #RunnerUp #Ramp
 1 Mikaeus, the Unhallowed #RunnerUp #Synergy
@@ -122,10 +126,6 @@ CONSIDERING:
 1 Grave Pact #RunnerUp #Synergy
 1 Dreadhorde Invasion #RunnerUp #Synergy
 1 Crowded Crypt #RunnerUp #Ramp
-1 Cyclonic Rift #RunnerUp #Synergy
-1 Demonic Tutor #RunnerUp #Tutor
-1 Liliana, Dreadhorde General #RunnerUp #Draw
-1 Endless Ranks of the Dead #RunnerUp #Synergy
 1 Bastion of Remembrance #FromPrevious #Finisher
 1 Bitter Triumph #FromPrevious #Removal
 1 Bojuka Bog #FromPrevious #Lands #UtilityLand

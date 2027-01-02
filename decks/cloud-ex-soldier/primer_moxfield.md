@@ -1,6 +1,6 @@
 # Cloud, Ex-SOLDIER — Bracket 3 Clash Primer
 
-> Budget ($458.68) ahorra $1767.53 frente a Unlimited ($2226.21) reteniendo Score 82/100 (Δ -5.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 31.25% vs Unlimited 31.25%, p=1.0). Conviene empezar por Budget ($458.68) y ahorrar $1767.53.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

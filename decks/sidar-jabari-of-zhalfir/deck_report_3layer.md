@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Sidar Jabari of Zhalfir
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$459.19** ahorra **$2750.32** frente a Unlimited **$3209.51** manteniendo Score **80/100** (Δ -6.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Empate real en mesa 4v4 (Forge: Budget **25.0%** vs Unlimited **25.0%**, p=1.0). **Conviene empezar por Budget ($459.19) y ahorrar $2750.32** (o proxy libre si tu mesa lo permite).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **86/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~7 de cada 10 partidas (67.3%)** (con protección en mano: **~6 de cada 10 partidas (62.4%)**; turno letal promedio: **T7.06**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (88.5%)** (retraso medio **0.18 turnos**, **40 tierras efectivas**, **0 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~9 de cada 10 partidas (89.3%)** (re-cast comandante **92.4%**, sobrevivís wipes **17.1%**).
+- **Partidas 4v4 reales en MTG Forge:** **25.0% de victorias** (4/16 vs 25% base · ~4.7 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **25.0%** (4/16) vs Budget **25.0%** (4/16) · Δ=0.0 pp (p=1.0).
 - **Experiencia en mesa física:** Fricción **63/100** (DFCs=6, Shuffles=7, Contadores=2) | Cartas de alto Salt: **0** | Volatilidad de precio 7d: **±$75.48**.
 - **Track Budget:** **$459.19** | Score **80/100** | Cierre T7 **64.2%** | Resiliencia **87.2%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,900,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **100.85 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,900,000 manos simuladas** · **32 partidas Forge 4v4** · **102.58 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.01 s | Upgrades applied -> auto_20270102_023041.txt |
 | Final Deep Validation | `OK` | 23.82 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 37.69 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 373.3 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.76 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 0.92 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$75.48` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$75.48` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[10.2, 49.5]`
 - **Karsten Delta:** `0.85` | **U_max:** `0` | **Colorless Headroom:** `0` | **F2F T7:** `0.01%`
 - **Grafo de Sinergia:** PPR connected=`0.692`, Louvain Q=`0.1703`, Compression=`0.61`, CES=`0.7`
 - **Top MVPs (Ablation):** Sol Ring (17.43), Akroma's Will (13.62), Kinsbaile Cavalier (11.83), Monument to Endurance (11.3), Arcane Signet (8.8), Fellwar Stone (8.78)

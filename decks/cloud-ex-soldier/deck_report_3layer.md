@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Cloud, Ex-SOLDIER
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$458.68** ahorra **$1767.53** frente a Unlimited **$2226.21** manteniendo Score **82/100** (Δ -5.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Empate real en mesa 4v4 (Forge: Budget **31.25%** vs Unlimited **31.25%**, p=1.0). **Conviene empezar por Budget ($458.68) y ahorrar $1767.53** (o proxy libre si tu mesa lo permite).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **87/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~7 de cada 10 partidas (72.8%)** (con protección en mano: **~6 de cada 10 partidas (55.0%)**; turno letal promedio: **T6.71**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (87.2%)** (retraso medio **0.17 turnos**, **38 tierras efectivas**, **1 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~9 de cada 10 partidas (87.3%)** (re-cast comandante **87.1%**, sobrevivís wipes **13.4%**).
+- **Partidas 4v4 reales en MTG Forge:** **31.25% de victorias** (5/16 vs 25% base · ~4.72 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **31.25%** (5/16) vs Budget **31.25%** (5/16) · Δ=0.0 pp (p=1.0).
 - **Experiencia en mesa física:** Fricción **75.5/100** (DFCs=3, Shuffles=14, Contadores=1) | Cartas de alto Salt: **1** | Volatilidad de precio 7d: **±$51.46**.
 - **Track Budget:** **$458.68** | Score **82/100** | Cierre T7 **65.5%** | Resiliencia **86.2%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,840,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **54.49 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,840,000 manos simuladas** · **32 partidas Forge 4v4** · **56.04 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -42,7 +44,9 @@
 | Apply Confirmed Swaps | `SKIPPED` | 0 s | -SkipApplySwaps |
 | Final Deep Validation | `SKIPPED` | 0 s | Reused Stage 2 Deep pass (deck unchanged) |
 | Budget MILP + Gate | `OK` | 27.21 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 367.29 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.7 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 0.83 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -55,7 +59,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$51.46` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$51.46` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[14.2, 55.6]`
 - **Karsten Delta:** `3.19` | **U_max:** `0` | **Colorless Headroom:** `0` | **F2F T7:** `0%`
 - **Grafo de Sinergia:** PPR connected=`0.616`, Louvain Q=`0.1353`, Compression=`0.48`, CES=`0.71`
 - **Top MVPs (Ablation):** Tifa, Martial Artist (12.9), Kellan, the Fae-Blooded // Birthright Boon (11.6), Akroma's Will (10.76), Cloud, Midgar Mercenary (10.62), Genji Glove (9.8), Cid, Freeflier Pilot (8.28)

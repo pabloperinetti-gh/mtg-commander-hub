@@ -1,6 +1,6 @@
 # Gargos, Vicious Watcher — Bracket 3 Clash Primer
 
-> Unlimited ya entra en presupuesto ($489.63) — 0 recortes necesarios.
+> Unlimited rinde 37.5% vs Budget 37.5% en Forge 4v4 por +$0.00 de diferencia (Score 84/100 vs 83/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -37,14 +37,14 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (11 i
 
 ## Rebuild Changelog (vs moxfield_previous)
 Conservadas: **50** cartas | Cambios: **51** slots.
-- `OUT` [[Hydra Broodmaster]] → `IN` [[Hydra Omnivore]] — MVP empírico (Ablation +4.3)
 - `OUT` [[Invigorate]] → `IN` [[Endurance]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Whip Silk]] → `IN` [[Arbor Elf]] — MVP empírico (Ablation +5.5)
+- `OUT` [[Hydra Broodmaster]] → `IN` [[Hydra Omnivore]] — MVP empírico (Ablation +4.3)
 - `OUT` [[Tail Swipe]] → `IN` [[Green Sun's Zenith]] — MVP empírico (Ablation +4.5)
 - `OUT` [[Voracious Hydra]] → `IN` [[Gaea's Gift]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Bounty of the Hunt]] → `IN` [[Overwhelming Stampede]] — MVP empírico (Ablation +2.7)
-- `OUT` [[Genesis Hydra]] → `IN` [[Scavenging Ooze]] — MVP empírico (Ablation +2.1)
 - `OUT` [[Hunter's Insight]] → `IN` [[Mossborn Hydra]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Genesis Hydra]] → `IN` [[Scavenging Ooze]] — MVP empírico (Ablation +2.1)
 - `OUT` [[Vines of Vastwood]] → `IN` [[Hardened Scales]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Hooded Hydra]] → `IN` [[Nyxborn Hydra]] — Baja curva (ΔMV -1)
 - `OUT` [[Agonasaur Rex]] → `IN` [[Terrasymbiosis]] — Baja curva (ΔMV -2) · MVP empírico (Ablation +3.6)

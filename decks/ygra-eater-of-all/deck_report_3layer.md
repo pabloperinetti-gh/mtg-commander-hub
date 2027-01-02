@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Ygra, Eater of All
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$462.91** ahorra **$701.06** frente a Unlimited **$1163.97** manteniendo Score **83/100** (Δ -3.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Unlimited rinde **50.0%** vs Budget **18.75%** en Forge 4v4 por **+$697.01** de diferencia (Score 86/100 vs 83/100).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **86/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~6 de cada 10 partidas (65.0%)** (con protección en mano: **~5 de cada 10 partidas (53.8%)**; turno letal promedio: **T6.89**).
 - **Maná y curva:** jugás en curva en **~9 de cada 10 partidas (86.5%)** (retraso medio **0.17 turnos**, **38 tierras efectivas**, **0 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~8 de cada 10 partidas (80.1%)** (re-cast comandante **77.7%**, sobrevivís wipes **7.2%**).
+- **Partidas 4v4 reales en MTG Forge:** **50.0% de victorias** (8/16 vs 25% base · ~4.91 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **50.0%** (8/16) vs Budget **18.75%** (3/16) · Δ=-31.25 pp (p=0.1351).
 - **Experiencia en mesa física:** Fricción **75/100** (DFCs=8, Shuffles=9, Contadores=1) | Cartas de alto Salt: **0** | Volatilidad de precio 7d: **±$51.94**.
 - **Track Budget:** **$466.91** | Score **83/100** | Cierre T7 **51.9%** | Resiliencia **75%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,800,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **82.48 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,800,000 manos simuladas** · **32 partidas Forge 4v4** · **84.37 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -41,7 +43,9 @@
 | Apply Confirmed Swaps | `OK` | 1.53 s | Upgrades applied -> auto_20270101_005042.txt |
 | Final Deep Validation | `OK` | 21.27 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 29.85 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 376.7 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.81 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 1.04 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -54,7 +58,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$51.94` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$51.94` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[28.0, 72.0]`
 - **Karsten Delta:** `2.63` | **U_max:** `0` | **Colorless Headroom:** `0` | **F2F T7:** `0%`
 - **Grafo de Sinergia:** PPR connected=`0.718`, Louvain Q=`0.1482`, Compression=`0.76`, CES=`1.4`
 - **Top MVPs (Ablation):** Deathrite Shaman (15.99), Night of the Sweets' Revenge (14.67), Return of the Wildspeaker (13.6), Thornvault Forager (13.44), Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel (13.33), Marionette Apprentice (9.29)

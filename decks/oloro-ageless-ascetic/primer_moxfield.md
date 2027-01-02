@@ -1,6 +1,6 @@
 # Oloro, Ageless Ascetic — Bracket 3 Clash Primer
 
-> Budget ($460.32) ahorra $2954.68 frente a Unlimited ($3415.00) reteniendo Score 83/100 (Δ -2.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 43.75% vs Unlimited 37.5%, p=1.0). Conviene empezar por Budget ($466.29) y ahorrar $2958.20.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (12 i
 - **[[Aetherflux Reservoir]]** (Ablation impact `11.84`)
 - **[[Test of Endurance]]** (Ablation impact `11.04`)
 
-## Modular Budget Swap Guide (Unlimited $3415.00 ↔ Budget $460.32)
+## Modular Budget Swap Guide (Unlimited $3424.49 ↔ Budget $466.29)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Underground Sea]] → `IN` [[Mystic Gate]] (Tierras, Δ `$-1192.61`)
 - `OUT` [[Tundra]] → `IN` [[Fetid Heath]] (Tierras, Δ `$-714.01`)

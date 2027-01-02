@@ -1,46 +1,43 @@
 1 Morophon, the Boundless #Commander
 1 Akroma's Will #Protection #Finisher
-1 Anguished Unmaking #Removal
+1 An Offer You Can't Refuse #Protection
+1 Anzrag, the Quake-Mole #Synergy
 1 Arcane Denial #Protection #Draw
 1 Assassin's Trophy #Removal
 1 Athreos, God of Passage #Synergy
-1 Beast Within #Removal
-1 Bloodstained Mire #Lands #UtilityLand
 1 Boggart Trawler // Boggart Bog #MDFC #Ramp
 1 Boros Charm #Protection #Removal
 1 Breeding Pool #Lands
 1 Canopy Vista #Lands
 1 Cascading Cataracts #Lands
 1 City of Brass #Lands
-1 Clifftop Retreat #Lands
 1 Command Tower #Lands
+1 Dawn's Truce #Protection
 1 Delighted Halfling #Ramp
 1 Despark #Removal
-1 Djeru and Hazoret #Synergy
 1 Dovin's Veto #Protection
 1 Eidolon of Blossoms #Draw
 1 Enchantress's Presence #Draw
 1 Entity Tracker #Draw
 1 Ephara, God of the Polis #Draw
 1 Erebos, Bleak-Hearted #Removal #Draw
+1 Erebos, God of the Dead #Draw #HateTech
 1 Esika, God of the Tree // The Prismatic Bridge #Ramp
+1 Everybody Lives! #Protection #HateTech
 1 Exotic Orchard #Lands
+1 Faeburrow Elder #Ramp
 1 Fertile Ground #Synergy
-1 Fist of Suns #Synergy
+1 Final Showdown #Wipe #Protection
 1 Flawless Maneuver #Protection
-1 Flooded Strand #Lands #UtilityLand
 4 Forest #Lands
 1 Fortified Beachhead #Lands
-1 God-Eternal Oketra #Finisher
+1 God-Eternal Kefnet #Synergy
 1 Hallowed Fountain #Lands
-1 Heliod, God of the Sun #Synergy
 1 Herald of the Pantheon #Ramp
 1 Herald's Horn #Ramp #Draw
 1 Heroic Intervention #Protection
-1 Inga and Esika #Ramp #Draw
 1 Iroas, God of Victory #Protection
 1 Island #Lands
-1 Jodah, Archmage Eternal #Synergy
 1 Jodah, the Unifier #Finisher
 1 Jukai Naturalist #Ramp
 1 Karametra, God of Harvests #Ramp
@@ -48,50 +45,53 @@
 1 Keranos, God of Storms #Removal #Draw
 1 Klothys, God of Destiny #Ramp
 1 Kratos, Stoic Father #Synergy
-1 Leyline Binding #Removal
 1 Mogis, God of Slaughter #Synergy
 1 Mountain #Lands
 1 Nature's Lore #Ramp
+1 Negate #Protection
 1 Nylea, God of the Hunt #Synergy
+1 Nylea, Keen-Eyed #Ramp
 1 Overgrown Tomb #Lands
 1 Patchwork Banner #Ramp
 1 Path to Exile #Removal
 1 Pharika, God of Affliction #Removal
 4 Plains #Lands
 1 Plaza of Heroes #Lands
-1 Polluted Delta #Lands #UtilityLand
 1 Prairie Stream #Lands
-1 Purphoros, Bronze-Blooded #Synergy
 1 Reflecting Pool #Lands
+1 Reidane, God of the Worthy // Valkmira, Protector's Shield #Synergy
 1 Sab-Sunen, Luxa Embodied #Draw
 1 Sacred Foundry #Lands
 1 Sanctum Weaver #Synergy
+1 Secluded Courtyard #Lands
 1 Setessan Champion #Draw
-1 Shared Animosity #Synergy
-1 Smoldering Marsh #Lands
 1 Sol Ring #Ramp
 1 Starting Town #Lands
-1 Sterling Grove #Tutor
-1 Supreme Verdict #Wipe
+1 Stomping Ground #Lands
 1 Swamp #Lands
+1 Swan Song #Protection
 1 Swords to Plowshares #Removal
 1 Sythis, Harvest's Hand #Draw
 1 Temple Garden #Lands
 1 Tendo Ice Bridge #Lands
-1 Thassa, Deep-Dwelling #Synergy
 1 Thassa, God of the Sea #Synergy
+1 The Locust God #Draw #Finisher
 1 The Scorpion God #Draw
 1 The World Tree #Lands #UtilityLand
 1 Thor, God of Thunder #Finisher
+1 Thraben Charm #Removal #Finisher
 1 Thran Quarry #Lands
 1 Three Visits #Ramp
+1 Unclaimed Territory #Lands
 1 Urza's Incubator #Ramp
 1 Utopia Sprawl #Synergy
+1 Verdant Catacombs #Lands #UtilityLand
 1 Wild Growth #Synergy
 1 Windswept Heath #Lands #UtilityLand
 1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
 1 Wooded Foothills #Lands #UtilityLand
-1 Xenagos, God of Revels #Synergy
+1 Woodland Cemetery #Lands
+1 Wrath of God #Wipe
 
 SIDEBOARD:
 1 Underground Sea #UpgradeTarget #Lands
@@ -106,33 +106,32 @@ SIDEBOARD:
 1 Savannah #UpgradeTarget #Lands
 1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
 1 Cavern of Souls #UpgradeTarget #Lands
-1 Erebos, God of the Dead #MetaTech #Draw #HateTech
 1 Oversoul of Dusk #MetaTech #Protection
 1 The Scarab God #MetaTech #Removal #Finisher
 1 Teferi's Protection #MetaTech #Protection
 
 CONSIDERING:
+1 Magda, Brazen Outlaw #VerifiedAlt #Ramp #Tutor
 1 Purphoros, God of the Forge #VerifiedAlt #Synergy
-1 Yavimaya, Cradle of Growth #VerifiedAlt #Lands
-1 Spear of Heliod #VerifiedAlt #Removal
-1 Nykthos, Shrine to Nyx #VerifiedAlt #Lands
+1 Keranos, God of Storms #VerifiedAlt #Removal #Draw
+1 Pharika, God of Affliction #VerifiedAlt #Removal
+1 Heliod, God of the Sun #VerifiedAlt #Synergy
+1 Fist of Suns #RunnerUp #Synergy
+1 Jodah, Archmage Eternal #RunnerUp #Synergy
 1 Leyline of Mutation #RunnerUp #Synergy
 1 Altar of the Pantheon #RunnerUp #Ramp
 1 Leyline of the Guildpact #RunnerUp #Synergy
+1 Purphoros, Bronze-Blooded #RunnerUp #Synergy
+1 Xenagos, God of Revels #RunnerUp #Synergy
 1 Kruphix, God of Horizons #RunnerUp #Synergy
 1 Counterspell #RunnerUp #Protection
+1 Supreme Verdict #RunnerUp #Wipe
 1 Cultivate #RunnerUp #Ramp
-1 Chromatic Orrery #RunnerUp #Ramp #Draw
-1 Kodama's Reach #RunnerUp #Ramp
-1 Sphere of Safety #RunnerUp #Synergy
-1 Wrath of God #RunnerUp #Wipe
-1 Hall of Heliod's Generosity #RunnerUp #Lands
-1 Bow of Nylea #RunnerUp #Removal
 1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
 1 Anguished Unmaking #FromPrevious #Removal
 1 Arcane Signet #FromPrevious #Ramp
+1 Arid Mesa #FromPrevious #Lands #UtilityLand
 1 Authority of the Consuls #FromPrevious #Synergy
 1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
 1 Blasphemous Act #FromPrevious #Synergy
 1 Blind Obedience #FromPrevious #Synergy
-1 Blood Crypt #FromPrevious #Lands

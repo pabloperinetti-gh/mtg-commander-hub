@@ -1,6 +1,6 @@
 # Niv-Mizzet, Parun — Bracket 3 Clash Primer
 
-> Budget ($454.54) ahorra $1819.80 frente a Unlimited ($2274.34) reteniendo Score 84/100 (Δ -2.0 pts).
+> Unlimited rinde 18.75% vs Budget 12.5% en Forge 4v4 por +$1820.95 de diferencia (Score 86/100 vs 84/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (14 i
 - **[[Ragavan, Nimble Pilferer]]** (Ablation impact `7.57`)
 - **[[Sol Ring]]** (Ablation impact `4.84`)
 
-## Modular Budget Swap Guide (Unlimited $2274.34 ↔ Budget $454.54)
+## Modular Budget Swap Guide (Unlimited $2279.85 ↔ Budget $458.90)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Volcanic Island]] → `IN` [[Mountain]] (Tierras, Δ `$-1011.14`)
 - `OUT` [[Wheel of Fortune]] → `IN` [[Niv-Mizzet, the Firemind]] (Robo, Δ `$-399.48`)
@@ -53,8 +53,8 @@ See the **Sideboard** for the exact drop-in modular swaps:
 
 ## Rebuild Changelog (vs moxfield_previous)
 Conservadas: **64** cartas | Cambios: **36** slots.
-- `OUT` [[Jill, Shiva's Dominant // Shiva, Warden of Ice]] → `IN` [[Fiery Inscription]] — Upgrade directo en rol #Synergy para consistencia 4v4
-- `OUT` [[Chaos Warp]] → `IN` [[Vivi Ornitier]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Chaos Warp]] → `IN` [[Fiery Inscription]] — Upgrade directo en rol #Synergy para consistencia 4v4
+- `OUT` [[Jill, Shiva's Dominant // Shiva, Warden of Ice]] → `IN` [[Vivi Ornitier]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Blasphemous Act]] → `IN` [[Aetherize]] — Baja curva (ΔMV -5)
 - `OUT` [[Clout of the Dominus]] → `IN` [[Chain of Vapor]] — Upgrade directo en rol #Synergy para consistencia 4v4
 - `OUT` [[Swiftfoot Boots]] → `IN` [[Into the Flood Maw]] — Baja curva (ΔMV -1)

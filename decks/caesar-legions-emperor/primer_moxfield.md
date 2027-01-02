@@ -1,6 +1,6 @@
 # Caesar, Legion's Emperor — Bracket 3 Clash Primer
 
-> Budget ($468.22) ahorra $2241.39 frente a Unlimited ($2709.61) reteniendo Score 82/100 (Δ -3.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 25.0% vs Unlimited 25.0%, p=1.0). Conviene empezar por Budget ($468.22) y ahorrar $2241.39.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

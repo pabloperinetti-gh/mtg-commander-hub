@@ -1,6 +1,6 @@
 # Atraxa, Praetors' Voice — Bracket 3 Clash Primer
 
-> Budget ($461.68) ahorra $4362.59 frente a Unlimited ($4824.27) reteniendo Score 81/100 (Δ -4.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 18.75% vs Unlimited 0.0%, p=0.2258). Conviene empezar por Budget ($461.68) y ahorrar $4362.59.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

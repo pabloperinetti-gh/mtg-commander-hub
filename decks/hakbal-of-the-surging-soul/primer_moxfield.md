@@ -1,6 +1,6 @@
 # Hakbal of the Surging Soul — Bracket 3 Clash Primer
 
-> Budget ($469.19) ahorra $793.16 frente a Unlimited ($1262.35) reteniendo Score 86/100 (Δ +0.0 pts).
+> Unlimited rinde 37.5% vs Budget 18.75% en Forge 4v4 por +$793.16 de diferencia (Score 86/100 vs 86/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

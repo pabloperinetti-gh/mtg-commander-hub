@@ -3,75 +3,75 @@
 ## Lista Anterior (moxfield_previous) → Rebuild Nuevo (48 conservadas | 52 salidas → 52 entradas)
 | Rol | Sale (Anterior) | Entra (Rebuild) | ΔUSD | ΔMV | Justificación |
 |---|---|---|---:|---:|---|
-| #Wipe | [Damnation](https://scryfall.com/card/2x2/73/damnation) | [Golgari Charm](https://scryfall.com/card/uma/201/golgari-charm) | $-16.95 | -2 | Baja curva (ΔMV -2) |
+| #Wipe | [Damnation](https://scryfall.com/card/2x2/73/damnation) | [Golgari Charm](https://scryfall.com/card/uma/201/golgari-charm) | $-17.08 | -2 | Baja curva (ΔMV -2) |
 | #Synergy | [Revenge of Ravens](https://scryfall.com/card/eld/104/revenge-of-ravens) | [Dream Spoilers](https://scryfall.com/card/woe/85/dream-spoilers) | $-0.12 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Sandwurm Convergence](https://scryfall.com/card/dsc/195/sandwurm-convergence) | [Hazel's Brewmaster](https://scryfall.com/card/blc/17/hazels-brewmaster) | $+3.49 | -4 | Baja curva (ΔMV -4) |
+| #Synergy | [Sandwurm Convergence](https://scryfall.com/card/dsc/195/sandwurm-convergence) | [Hazel's Brewmaster](https://scryfall.com/card/blc/17/hazels-brewmaster) | $+3.61 | -4 | Baja curva (ΔMV -4) |
 | #Synergy | [Spidersilk Armor](https://scryfall.com/card/ddg/32/spidersilk-armor) | [Camellia, the Seedmiser](https://scryfall.com/card/blb/207/camellia-the-seedmiser) | $+1.76 | +0 | MVP empírico (Ablation +43.4) |
-| #Synergy | [Wrap in Vigor](https://scryfall.com/card/cns/183/wrap-in-vigor) | [Sylvan Library](https://scryfall.com/card/dmr/179/sylvan-library) | $+23.97 | +0 | MVP empírico (Ablation +4.8) |
-| #Synergy | [Syr Konrad, the Grim](https://scryfall.com/card/dsc/158/syr-konrad-the-grim) | [Rankle, Master of Pranks](https://scryfall.com/card/otc/148/rankle-master-of-pranks) | $+0.27 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +3.1) |
-| #Synergy | [Marionette Master](https://scryfall.com/card/afc/102/marionette-master) | [The Unbeatable Squirrel Girl](https://scryfall.com/card/msh/193/the-unbeatable-squirrel-girl) | $+0.12 | -2 | Baja curva (ΔMV -2) · MVP empírico (Ablation +2.9) |
-| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Chitterspitter](https://scryfall.com/card/mh2/153/chitterspitter) | $-1.48 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Scurry Oak](https://scryfall.com/card/mh2/172/scurry-oak) | [Endurance](https://scryfall.com/card/ecc/51/endurance) | $+1.72 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Wrap in Vigor](https://scryfall.com/card/cns/183/wrap-in-vigor) | [Sylvan Library](https://scryfall.com/card/dmr/179/sylvan-library) | $+24.27 | +0 | MVP empírico (Ablation +4.8) |
+| #Synergy | [Syr Konrad, the Grim](https://scryfall.com/card/dsc/158/syr-konrad-the-grim) | [Rankle, Master of Pranks](https://scryfall.com/card/otc/148/rankle-master-of-pranks) | $+0.20 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +3.1) |
+| #Synergy | [Marionette Master](https://scryfall.com/card/afc/102/marionette-master) | [The Unbeatable Squirrel Girl](https://scryfall.com/card/msh/193/the-unbeatable-squirrel-girl) | $+0.29 | -2 | Baja curva (ΔMV -2) · MVP empírico (Ablation +2.9) |
+| #Synergy | [Swiftfoot Boots](https://scryfall.com/card/msc/216/swiftfoot-boots) | [Chitterspitter](https://scryfall.com/card/mh2/153/chitterspitter) | $-1.50 | +1 | Upgrade directo en rol #Synergy para consistencia 4v4 |
+| #Synergy | [Scurry Oak](https://scryfall.com/card/mh2/172/scurry-oak) | [Endurance](https://scryfall.com/card/ecc/51/endurance) | $+1.81 | +0 | Upgrade directo en rol #Synergy para consistencia 4v4 |
 | #Synergy | [Elephant Grass](https://scryfall.com/card/vis/104/elephant-grass) | [Scurry of Squirrels](https://scryfall.com/card/sld/2585/scurry-of-squirrels) | $-1.11 | +2 | Upgrade directo en rol #Synergy para consistencia 4v4 |
-| #Synergy | [Blood Artist](https://scryfall.com/card/soc/209/blood-artist) | — | $-2.91 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Lightning Greaves](https://scryfall.com/card/soc/350/lightning-greaves) | — | $-3.87 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Scute Swarm](https://scryfall.com/card/dsc/197/scute-swarm) | — | $-4.58 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Toxic Deluge](https://scryfall.com/card/msc/161/toxic-deluge) | — | $-5.17 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Sylvan Safekeeper](https://scryfall.com/card/mh3/287/sylvan-safekeeper) | — | $-6.78 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Crawlspace](https://scryfall.com/card/dmr/217/crawlspace) | — | $-8.91 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Blood Artist](https://scryfall.com/card/soc/209/blood-artist) | — | $-2.95 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Lightning Greaves](https://scryfall.com/card/soc/350/lightning-greaves) | — | $-3.79 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Scute Swarm](https://scryfall.com/card/dsc/197/scute-swarm) | — | $-4.40 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Toxic Deluge](https://scryfall.com/card/msc/161/toxic-deluge) | — | $-4.62 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Sylvan Safekeeper](https://scryfall.com/card/mh3/287/sylvan-safekeeper) | — | $-6.43 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Crawlspace](https://scryfall.com/card/dmr/217/crawlspace) | — | $-8.83 | -3 | Recorte estructural en #Synergy para reforzar slots prioritarios |
 | #Synergy | [Essence Warden](https://scryfall.com/card/cma/106/essence-warden) | — | $-9.13 | -1 | Recorte estructural en #Synergy para reforzar slots prioritarios |
 | #Synergy | [Triumph of the Hordes](https://scryfall.com/card/td2/78/triumph-of-the-hordes) | — | $-10.38 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Awaken the Woods](https://scryfall.com/card/bro/170/awaken-the-woods) | — | $-12.26 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Awaken the Woods](https://scryfall.com/card/bro/170/awaken-the-woods) | — | $-12.33 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
 | #Synergy | [Bitterbloom Bearer](https://scryfall.com/card/ecl/88/bitterbloom-bearer) | — | $-14.38 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
 | #Synergy | [Dictate of Erebos](https://scryfall.com/card/jou/65/dictate-of-erebos) | — | $-15.87 | -5 | Recorte estructural en #Synergy para reforzar slots prioritarios |
 | #Synergy | [Koskun Falls](https://scryfall.com/card/hml/55/koskun-falls) | — | $-16.31 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Grave Pact](https://scryfall.com/card/cmm/165/grave-pact) | — | $-29.06 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Bitterblossom](https://scryfall.com/card/2x2/69/bitterblossom) | — | $-33.45 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Synergy | [Doubling Season](https://scryfall.com/card/fdn/216/doubling-season) | — | $-33.52 | -5 | Recorte estructural en #Synergy para reforzar slots prioritarios |
-| #Removal | [Tear Asunder](https://scryfall.com/card/eoc/109/tear-asunder) | [Heritage Reclamation](https://scryfall.com/card/tdm/145/heritage-reclamation) | $+0.09 | +0 | MVP empírico (Ablation +2.6) |
-| #Removal | [Beast Within](https://scryfall.com/card/msc/169/beast-within) | [Deadly Rollick](https://scryfall.com/card/cmm/147/deadly-rollick) | $+26.84 | +1 | MVP empírico (Ablation +2.7) |
-| #Removal | [Nature's Claim](https://scryfall.com/card/ima/177/natures-claim) | [Deathrite Shaman](https://scryfall.com/card/rvr/175/deathrite-shaman) | $+4.43 | +0 | MVP empírico (Ablation +10.8) |
-| #Ramp | [Prosperous Innkeeper](https://scryfall.com/card/afr/200/prosperous-innkeeper) | [Priest of Forgotten Gods](https://scryfall.com/card/soc/225/priest-of-forgotten-gods) | $+0.54 | +0 | MVP empírico (Ablation +8.6) |
-| #Ramp | [Golgari Signet](https://scryfall.com/card/dsc/246/golgari-signet) | [Thornvault Forager](https://scryfall.com/card/blb/197/thornvault-forager) | $+1.31 | +0 | MVP empírico (Ablation +10.8) |
-| #Ramp | [Bootleggers' Stash](https://scryfall.com/card/snc/134/bootleggers-stash) | [Disciple of Freyalise // Garden of Freyalise](https://scryfall.com/card/mh3/250/disciple-of-freyalise-garden-of-freyalise) | $+2.19 | +0 | MVP empírico (Ablation +3.6) |
-| #Ramp | [Talisman of Resilience](https://scryfall.com/card/dsc/255/talisman-of-resilience) | [Academy Manufactor](https://scryfall.com/card/otc/251/academy-manufactor) | $+7.42 | +1 | Upgrade directo en rol #Ramp para consistencia 4v4 |
-| #Ramp | [Gala Greeters](https://scryfall.com/card/snc/148/gala-greeters) | [Ashnod's Altar](https://scryfall.com/card/cmm/368/ashnods-altar) | $+12.06 | +1 | Upgrade directo en rol #Ramp para consistencia 4v4 |
-| #Ramp | [Jaheira, Friend of the Forest](https://scryfall.com/card/clb/237/jaheira-friend-of-the-forest) | [Boggart Trawler // Boggart Bog](https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog) | $-3.66 | +0 | MVP empírico (Ablation +3.5) |
-| #Ramp | [Bala Ged Recovery // Bala Ged Sanctuary](https://scryfall.com/card/znr/180/bala-ged-recovery-bala-ged-sanctuary) | [Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun](https://scryfall.com/card/lci/188/growing-rites-of-itlimoc-itlimoc-cradle-of-the-sun) | $+0.92 | +0 | Upgrade directo en rol #Ramp para consistencia 4v4 |
-| #Ramp | [Malakir Rebirth // Malakir Mire](https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire) | [Delighted Halfling](https://scryfall.com/card/ltr/158/delighted-halfling) | $+11.29 | +0 | MVP empírico (Ablation +4.6) |
-| #Ramp | [Warren Soultrader](https://scryfall.com/card/mh3/110/warren-soultrader) | [The Cabbage Merchant](https://scryfall.com/card/tle/134/the-cabbage-merchant) | $+11.86 | +0 | Upgrade directo en rol #Ramp para consistencia 4v4 |
-| #Ramp | [Agadeem's Awakening // Agadeem, the Undercrypt](https://scryfall.com/card/znr/90/agadeems-awakening-agadeem-the-undercrypt) | [Elvish Mystic](https://scryfall.com/card/hoc/205/elvish-mystic) | $-27.18 | -2 | Baja curva (ΔMV -2) · MVP empírico (Ablation +5.1) |
-| #Lands | [Swamp](https://scryfall.com/card/mdd/296/swamp) | [Bloodstained Mire](https://scryfall.com/card/mh3/216/bloodstained-mire) | $+20.44 | +0 | MVP empírico (Ablation +2.6) |
+| #Synergy | [Grave Pact](https://scryfall.com/card/cmm/165/grave-pact) | — | $-29.14 | -4 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Bitterblossom](https://scryfall.com/card/2x2/69/bitterblossom) | — | $-33.38 | -2 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Synergy | [Doubling Season](https://scryfall.com/card/fdn/216/doubling-season) | — | $-33.66 | -5 | Recorte estructural en #Synergy para reforzar slots prioritarios |
+| #Removal | [Tear Asunder](https://scryfall.com/card/eoc/109/tear-asunder) | [Heritage Reclamation](https://scryfall.com/card/tdm/145/heritage-reclamation) | $+0.11 | +0 | MVP empírico (Ablation +2.6) |
+| #Removal | [Beast Within](https://scryfall.com/card/msc/169/beast-within) | [Deadly Rollick](https://scryfall.com/card/cmm/147/deadly-rollick) | $+27.21 | +1 | MVP empírico (Ablation +2.7) |
+| #Removal | [Nature's Claim](https://scryfall.com/card/ima/177/natures-claim) | [Deathrite Shaman](https://scryfall.com/card/rvr/175/deathrite-shaman) | $+4.41 | +0 | MVP empírico (Ablation +10.8) |
+| #Ramp | [Prosperous Innkeeper](https://scryfall.com/card/afr/200/prosperous-innkeeper) | [Priest of Forgotten Gods](https://scryfall.com/card/soc/225/priest-of-forgotten-gods) | $+0.59 | +0 | MVP empírico (Ablation +8.6) |
+| #Ramp | [Golgari Signet](https://scryfall.com/card/dsc/246/golgari-signet) | [Thornvault Forager](https://scryfall.com/card/blb/197/thornvault-forager) | $+1.56 | +0 | MVP empírico (Ablation +10.8) |
+| #Ramp | [Bootleggers' Stash](https://scryfall.com/card/snc/134/bootleggers-stash) | [Disciple of Freyalise // Garden of Freyalise](https://scryfall.com/card/mh3/250/disciple-of-freyalise-garden-of-freyalise) | $+2.00 | +0 | MVP empírico (Ablation +3.6) |
+| #Ramp | [Talisman of Resilience](https://scryfall.com/card/dsc/255/talisman-of-resilience) | [Academy Manufactor](https://scryfall.com/card/otc/251/academy-manufactor) | $+7.54 | +1 | Upgrade directo en rol #Ramp para consistencia 4v4 |
+| #Ramp | [Gala Greeters](https://scryfall.com/card/snc/148/gala-greeters) | [Ashnod's Altar](https://scryfall.com/card/cmm/368/ashnods-altar) | $+12.30 | +1 | Upgrade directo en rol #Ramp para consistencia 4v4 |
+| #Ramp | [Jaheira, Friend of the Forest](https://scryfall.com/card/clb/237/jaheira-friend-of-the-forest) | [Boggart Trawler // Boggart Bog](https://scryfall.com/card/mh3/243/boggart-trawler-boggart-bog) | $-3.69 | +0 | MVP empírico (Ablation +3.5) |
+| #Ramp | [Bala Ged Recovery // Bala Ged Sanctuary](https://scryfall.com/card/znr/180/bala-ged-recovery-bala-ged-sanctuary) | [Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun](https://scryfall.com/card/lci/188/growing-rites-of-itlimoc-itlimoc-cradle-of-the-sun) | $+0.83 | +0 | Upgrade directo en rol #Ramp para consistencia 4v4 |
+| #Ramp | [Malakir Rebirth // Malakir Mire](https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire) | [Delighted Halfling](https://scryfall.com/card/ltr/158/delighted-halfling) | $+10.78 | +0 | MVP empírico (Ablation +4.6) |
+| #Ramp | [Warren Soultrader](https://scryfall.com/card/mh3/110/warren-soultrader) | [The Cabbage Merchant](https://scryfall.com/card/tle/134/the-cabbage-merchant) | $+11.98 | +0 | Upgrade directo en rol #Ramp para consistencia 4v4 |
+| #Ramp | [Agadeem's Awakening // Agadeem, the Undercrypt](https://scryfall.com/card/znr/90/agadeems-awakening-agadeem-the-undercrypt) | [Elvish Mystic](https://scryfall.com/card/hoc/205/elvish-mystic) | $-27.47 | -2 | Baja curva (ΔMV -2) · MVP empírico (Ablation +5.1) |
+| #Lands | [Swamp](https://scryfall.com/card/mdd/296/swamp) | [Bloodstained Mire](https://scryfall.com/card/mh3/216/bloodstained-mire) | $+20.55 | +0 | MVP empírico (Ablation +2.6) |
 | #Lands | [Forest](https://scryfall.com/card/mdd/301/forest) | [Darkbore Pathway // Slitherbore Pathway](https://scryfall.com/card/khm/254/darkbore-pathway-slitherbore-pathway) | $+5.34 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Lands | [High Market](https://scryfall.com/card/soc/380/high-market) | [Marsh Flats](https://scryfall.com/card/mh2/248/marsh-flats) | $+33.19 | +0 | MVP empírico (Ablation +2.2) |
-| #Lands | [Reflecting Pool](https://scryfall.com/card/frc/23/reflecting-pool) | [Misty Rainforest](https://scryfall.com/card/mh2/250/misty-rainforest) | $+31.20 | +0 | MVP empírico (Ablation +2.5) |
-| #Lands | [Takenuma, Abandoned Mire](https://scryfall.com/card/neo/278/takenuma-abandoned-mire) | [Polluted Delta](https://scryfall.com/card/mh3/224/polluted-delta) | $+10.28 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Lands | [Shizo, Death's Storehouse](https://scryfall.com/card/dmc/233/shizo-deaths-storehouse) | [Tainted Wood](https://scryfall.com/card/dsc/305/tainted-wood) | $-13.75 | +0 | MVP empírico (Ablation +2.0) |
-| #Lands | [Phyrexian Tower](https://scryfall.com/card/mh3/303/phyrexian-tower) | [The Shire](https://scryfall.com/card/ltr/260/the-shire) | $-16.76 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
-| #Finisher | [Nadier's Nightblade](https://scryfall.com/card/mh3/275/nadiers-nightblade) | [Beastmaster Ascension](https://scryfall.com/card/ncc/283/beastmaster-ascension) | $+4.56 | +0 | MVP empírico (Ablation +8.3) |
-| #Finisher | [Bastion of Remembrance](https://scryfall.com/card/tle/160/bastion-of-remembrance) | [Marionette Apprentice](https://scryfall.com/card/mh3/100/marionette-apprentice) | $+1.33 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +6.6) |
-| #Finisher | [Craterhoof Behemoth](https://scryfall.com/card/tdm/138/craterhoof-behemoth) | [Valley Rotcaller](https://scryfall.com/card/blb/119/valley-rotcaller) | $-22.40 | -6 | Baja curva (ΔMV -6) · MVP empírico (Ablation +7.0) |
-| #Draw | [Morbid Opportunist](https://scryfall.com/card/soc/219/morbid-opportunist) | [Peregrin Took](https://scryfall.com/card/ltr/181/peregrin-took) | $+0.22 | +0 | MVP empírico (Ablation +3.7) |
+| #Lands | [High Market](https://scryfall.com/card/soc/380/high-market) | [Marsh Flats](https://scryfall.com/card/mh2/248/marsh-flats) | $+33.26 | +0 | MVP empírico (Ablation +2.2) |
+| #Lands | [Reflecting Pool](https://scryfall.com/card/frc/23/reflecting-pool) | [Misty Rainforest](https://scryfall.com/card/mh2/250/misty-rainforest) | $+31.62 | +0 | MVP empírico (Ablation +2.5) |
+| #Lands | [Takenuma, Abandoned Mire](https://scryfall.com/card/neo/278/takenuma-abandoned-mire) | [Polluted Delta](https://scryfall.com/card/mh3/224/polluted-delta) | $+10.03 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Lands | [Shizo, Death's Storehouse](https://scryfall.com/card/dmc/233/shizo-deaths-storehouse) | [Tainted Wood](https://scryfall.com/card/dsc/305/tainted-wood) | $-14.20 | +0 | MVP empírico (Ablation +2.0) |
+| #Lands | [Phyrexian Tower](https://scryfall.com/card/mh3/303/phyrexian-tower) | [The Shire](https://scryfall.com/card/ltr/260/the-shire) | $-16.79 | +0 | Upgrade directo en rol #Lands para consistencia 4v4 |
+| #Finisher | [Nadier's Nightblade](https://scryfall.com/card/mh3/275/nadiers-nightblade) | [Beastmaster Ascension](https://scryfall.com/card/ncc/283/beastmaster-ascension) | $+4.54 | +0 | MVP empírico (Ablation +8.3) |
+| #Finisher | [Bastion of Remembrance](https://scryfall.com/card/tle/160/bastion-of-remembrance) | [Marionette Apprentice](https://scryfall.com/card/mh3/100/marionette-apprentice) | $+1.38 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +6.6) |
+| #Finisher | [Craterhoof Behemoth](https://scryfall.com/card/tdm/138/craterhoof-behemoth) | [Valley Rotcaller](https://scryfall.com/card/blb/119/valley-rotcaller) | $-22.52 | -6 | Baja curva (ΔMV -6) · MVP empírico (Ablation +7.0) |
+| #Draw | [Morbid Opportunist](https://scryfall.com/card/soc/219/morbid-opportunist) | [Peregrin Took](https://scryfall.com/card/ltr/181/peregrin-took) | $+0.23 | +0 | MVP empírico (Ablation +3.7) |
 | #Draw | [Corrupted Conviction](https://scryfall.com/card/otj/84/corrupted-conviction) | [Ravenous Squirrel](https://scryfall.com/card/mh2/211/ravenous-squirrel) | $-0.17 | +0 | MVP empírico (Ablation +8.0) |
-| #Draw | [Ohran Frostfang](https://scryfall.com/card/soc/279/ohran-frostfang) | [Tippy-Toe, Terrific Partner](https://scryfall.com/card/msc/734/tippy-toe-terrific-partner) | $-4.77 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +2.5) |
-| #Draw | [Species Specialist](https://scryfall.com/card/c20/47/species-specialist) | [Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel](https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel) | $+24.28 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +9.5) |
-| #Recursion | — | [Cauldron of Essence](https://scryfall.com/card/sos/179/cauldron-of-essence) | $+2.92 | +3 | Refuerzo estructural en #Recursion |
+| #Draw | [Ohran Frostfang](https://scryfall.com/card/soc/279/ohran-frostfang) | [Tippy-Toe, Terrific Partner](https://scryfall.com/card/msc/734/tippy-toe-terrific-partner) | $-4.35 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +2.5) |
+| #Draw | [Species Specialist](https://scryfall.com/card/c20/47/species-specialist) | [Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel](https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel) | $+23.96 | -1 | Baja curva (ΔMV -1) · MVP empírico (Ablation +9.5) |
+| #Recursion | — | [Cauldron of Essence](https://scryfall.com/card/sos/179/cauldron-of-essence) | $+3.02 | +3 | Refuerzo estructural en #Recursion |
 | #Protection | — | [Collective Resistance](https://scryfall.com/card/mh3/147/collective-resistance) | $+0.95 | +2 | MVP empírico (Ablation +2.7) |
-| #Tutor | — | [Diabolic Intent](https://scryfall.com/card/bro/89/diabolic-intent) | $+14.75 | +2 | MVP empírico (Ablation +7.6) |
-| #Removal | — | [Fell the Profane // Fell Mire](https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire) | $+5.30 | +4 | MVP empírico (Ablation +4.4) |
-| #Ramp | — | [Fyndhorn Elves](https://scryfall.com/card/cmr/228/fyndhorn-elves) | $+1.42 | +1 | MVP empírico (Ablation +5.3) |
-| #Ramp | — | [Gilded Goose](https://scryfall.com/card/soc/269/gilded-goose) | $+0.44 | +1 | Refuerzo estructural en #Ramp |
-| #Finisher | — | [Legolas's Quick Reflexes](https://scryfall.com/card/ltc/493/legolass-quick-reflexes) | $+47.19 | +1 | MVP empírico (Ablation +6.4) |
+| #Tutor | — | [Diabolic Intent](https://scryfall.com/card/bro/89/diabolic-intent) | $+15.00 | +2 | MVP empírico (Ablation +7.6) |
+| #Removal | — | [Fell the Profane // Fell Mire](https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire) | $+5.26 | +4 | MVP empírico (Ablation +4.4) |
+| #Ramp | — | [Fyndhorn Elves](https://scryfall.com/card/cmr/228/fyndhorn-elves) | $+1.47 | +1 | MVP empírico (Ablation +5.3) |
+| #Ramp | — | [Gilded Goose](https://scryfall.com/card/soc/269/gilded-goose) | $+0.45 | +1 | Refuerzo estructural en #Ramp |
+| #Finisher | — | [Legolas's Quick Reflexes](https://scryfall.com/card/ltc/493/legolass-quick-reflexes) | $+47.20 | +1 | MVP empírico (Ablation +6.4) |
 | #Tutor | — | [Nature's Rhythm](https://scryfall.com/card/tdm/150/natures-rhythm) | $+3.45 | +2 | MVP empírico (Ablation +4.0) |
-| #Removal | — | [Pawpatch Formation](https://scryfall.com/card/blb/186/pawpatch-formation) | $+0.33 | +2 | MVP empírico (Ablation +2.6) |
+| #Removal | — | [Pawpatch Formation](https://scryfall.com/card/blb/186/pawpatch-formation) | $+0.32 | +2 | MVP empírico (Ablation +2.6) |
 | #Removal | — | [Skyfisher Spider](https://scryfall.com/card/bro/221/skyfisher-spider) | $+0.21 | +4 | Refuerzo estructural en #Removal |
-| #Protection | — | [Veil of Summer](https://scryfall.com/card/m20/198/veil-of-summer) | $+2.91 | +1 | MVP empírico (Ablation +3.5) |
-| #Lands | — | [Wastewood Verge](https://scryfall.com/card/dft/268/wastewood-verge) | $+7.95 | +0 | Refuerzo estructural en #Lands |
-| #Lands | — | [Windswept Heath](https://scryfall.com/card/mh3/235/windswept-heath) | $+12.90 | +0 | MVP empírico (Ablation +2.5) |
+| #Protection | — | [Veil of Summer](https://scryfall.com/card/m20/198/veil-of-summer) | $+2.87 | +1 | MVP empírico (Ablation +3.5) |
+| #Lands | — | [Wastewood Verge](https://scryfall.com/card/dft/268/wastewood-verge) | $+7.68 | +0 | Refuerzo estructural en #Lands |
+| #Lands | — | [Windswept Heath](https://scryfall.com/card/mh3/235/windswept-heath) | $+13.13 | +0 | MVP empírico (Ablation +2.5) |
 | #Removal | — | [Witherbloom Charm](https://scryfall.com/card/sos/244/witherbloom-charm) | $+0.30 | +2 | MVP empírico (Ablation +2.6) |
-| #Protection | — | [Yawgmoth, Thran Physician](https://scryfall.com/card/dmr/110/yawgmoth-thran-physician) | $+21.72 | +4 | MVP empírico (Ablation +2.2) |
+| #Protection | — | [Yawgmoth, Thran Physician](https://scryfall.com/card/dmr/110/yawgmoth-thran-physician) | $+21.59 | +4 | MVP empírico (Ablation +2.2) |
 
-## Unlimited ($1352.50) → Budget ($464.92) — Comparador Emparejado por Rol (12 cambios | Δ neto: $-887.58)
+## Unlimited ($1354.16) → Budget ($468.78) — Comparador Emparejado por Rol (12 cambios | Δ neto: $-885.38)
 
 ### Cambios 1-a-1 dentro del mismo rol (8)
 | Rol | Sale (OUT) | USD | Entra (IN) | USD | ΔUSD | ΔMV | Justificación |

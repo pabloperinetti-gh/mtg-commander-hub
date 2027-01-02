@@ -1,135 +1,132 @@
 1 Vren, the Relentless #Commander
-1 Aboleth Spawn #Synergy
 1 Accursed Marauder #Synergy
 1 An Offer You Can't Refuse #Protection
 1 Arcane Denial #Protection #Draw
 1 Arcane Signet #Ramp
 1 Ashcoat of the Shadow Swarm #Recursion
-1 Ayara, First of Locthwain #Draw #Finisher
-1 Azure Beastbinder #Synergy
+1 Baleful Strix #Draw
+1 Bitterblossom #Synergy
 1 Black Market Connections #Ramp #Draw
-1 Bloodstained Mire #Lands #UtilityLand
 1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Bontu's Monument #Ramp #Finisher
 1 Braids, Arisen Nightmare #Draw
-1 Cavern of Souls #Lands
+1 Choked Estuary #Lands
+1 City of Brass #Lands
 1 Clearwater Pathway // Murkwater Pathway #Lands
 1 Command Tower #Lands
-1 Counterspell #Protection
-1 Cover of Darkness #Synergy
-1 Crippling Fear #Synergy
+1 Countersquall #Protection
 1 Dark Ritual #Ramp
 1 Darkslick Shores #Lands
+1 Darkwater Catacombs #Lands
 1 Deadly Rollick #Removal
 1 Dimir Signet #Ramp
 1 Drowned Catacomb #Lands
+1 Eldrazi Monument #Synergy
+1 Eradicator Valkyrie #Synergy
 1 Exotic Orchard #Lands
 1 Faerie Mastermind #Draw
 1 Feed the Swarm #Removal
 1 Fell the Profane // Fell Mire #MDFC #Removal
 1 Fellwar Stone #Ramp
-1 Flare of Malice #Synergy
 1 Flooded Strand #Lands #UtilityLand
 1 Flusterstorm #Protection
-1 Force of Despair #Wipe
+1 Foil #Protection
+1 Forbidden Orchard #Lands
 1 Force of Negation #Protection
 1 Gloomlake Verge #Lands
-1 Grave Pact #Synergy
-1 Innocent Blood #Synergy
+1 Gravelighter #Draw
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
 1 Into the Flood Maw #Synergy
-1 Island #Lands
+4 Island #Lands
 1 Jet Medallion #Ramp
 1 Karumonix, the Rat King #Draw
-1 Kindred Discovery #Draw
-1 Liliana's Triumph #Synergy
 1 Lord Skitter, Sewer King #Synergy
-1 Lotus Petal #Ramp
 1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
-1 Marrow-Gnawer #Synergy
+1 March of Swirling Mist #Protection
+1 Marionette Apprentice #Finisher
 1 Marsh Flats #Lands #UtilityLand
 1 Mind Stone #Ramp #Draw
-1 Misty Rainforest #Lands #UtilityLand
 1 Momentum Breaker #Synergy
 1 Morphic Pool #Lands
 1 Mystic Remora #Draw
+1 Negate #Protection
 1 Otawara, Soaring City #Lands #UtilityLand
+1 Pack Rat #Synergy
 1 Patchwork Banner #Ramp
-1 Phyrexian Tower #Lands
 1 Piper of the Swarm #Synergy
 1 Polluted Delta #Lands #UtilityLand
 1 Pollywog Prodigy #Draw
 1 Pongify #Removal
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Rankle, Master of Pranks #Synergy
+1 Rapid Hybridization #Removal
+1 Rat King, Pale Piper #Draw
 1 Rat King, Verminister #Recursion
+1 Reflecting Pool #Lands
 1 Resculpt #Removal
 1 Reservoir Kraken #Synergy
+1 River of Tears #Lands
 1 Roaming Throne #Synergy
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
 1 Sheoldred's Edict #Synergy
 1 Shipwreck Marsh #Lands
 1 Shoreline Looter #Draw
 1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Siren Stormtamer #Protection
 1 Skullclamp #Draw
-1 Slip Out the Back #Synergy
 1 Snuff Out #Synergy
 1 Sol Ring #Ramp
-1 Sothera, the Supervoid #Synergy
-1 Soul Shatter #Synergy
+1 Spell Pierce #Protection
+1 Strix Serenade #Protection
 1 Stubborn Denial #Protection
-1 Sunken Hollow #Lands
 1 Sunken Ruins #Lands
-1 Susur Secundi, Void Altar #Lands
-3 Swamp #Lands
+4 Swamp #Lands
 1 Swan Song #Protection
-1 Swarmyard #Lands
-1 Swarmyard Massacre #Synergy
-1 Swiftfoot Boots #Synergy
 1 Tainted Isle #Lands
 1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talion, the Kindly Lord #Draw
 1 Talisman of Dominance #Ramp
-1 Three Tree City #Lands #UtilityLand
-1 Toxic Deluge #Synergy
-1 Undercity Sewers #Lands
+1 Tithing Blade // Consuming Sepulcher #Finisher
 1 Underground River #Lands
 1 Underground Sea #Lands
-1 Urborg, Tomb of Yawgmoth #Lands
 1 Valley Rotcaller #Finisher
-1 Verdant Catacombs #Lands #UtilityLand
-1 Vona's Hunger #Synergy
+1 Volatile Stormdrake #Synergy
 1 Watery Grave #Lands
-1 Withering Torment #Removal
-1 Zero Point Ballad #Wipe
 
 SIDEBOARD:
-1 Darkwater Catacombs #BudgetSwap #Lands
-1 Agna Qel'a #BudgetSwap #Lands #UtilityLand
 1 Castle Locthwain #BudgetSwap #Lands #UtilityLand
-1 Foil #BudgetSwap #Protection
-1 Tidecaller Mentor #BudgetSwap #Synergy
-1 Thornplate Intimidator #BudgetSwap #Synergy
+1 Sunken Hollow #BudgetSwap #Lands
+1 Waste Not #BudgetSwap #Ramp #Draw
+1 Titan's Presence #BudgetSwap #Removal
+1 Ruin Rat #BudgetSwap #Synergy
+1 Teval's Judgment #BudgetSwap #Ramp #Draw
 1 Bojuka Bog #MetaTech #Lands #UtilityLand
-1 Tithing Blade // Consuming Sepulcher #MetaTech #Finisher
 1 The One Ring #MetaTech #Protection #Draw
 1 Extract a Confession #MetaTech #Synergy
+1 Feed the Cycle #MetaTech #Removal
 
 CONSIDERING:
-1 Plaza of Heroes #VerifiedAlt #Lands
-1 Forbidden Orchard #VerifiedAlt #Lands
-1 Mudflat Village #VerifiedAlt #Lands
-1 Lilypad Village #VerifiedAlt #Lands
-1 Castle Locthwain #VerifiedAlt #Lands #UtilityLand
-1 Talon Gates of Madara #VerifiedAlt #Lands
+1 Swarmyard #RunnerUp #Lands
+1 Marrow-Gnawer #RunnerUp #Synergy
+1 Soul Shatter #RunnerUp #Synergy
+1 Vona's Hunger #RunnerUp #Synergy
+1 Grave Pact #RunnerUp #Synergy
+1 Toxic Deluge #RunnerUp #Synergy
+1 Three Tree City #RunnerUp #Lands #UtilityLand
 1 Plaguecrafter #RunnerUp #Synergy
+1 Kindred Discovery #RunnerUp #Draw
+1 Swarmyard Massacre #RunnerUp #Synergy
+1 Force of Despair #RunnerUp #Wipe
 1 Rhystic Study #RunnerUp #Draw
-1 Fleshbag Marauder #RunnerUp #Synergy
-1 Kindred Dominance #RunnerUp #Wipe
-1 Pack Rat #RunnerUp #Synergy
-1 Fierce Guardianship #RunnerUp #Protection
-1 Dictate of Erebos #RunnerUp #Synergy
-1 Ogre Slumlord #RunnerUp #Synergy
-1 Rapid Hybridization #RunnerUp #Removal
-1 Demon's Disciple #RunnerUp #Synergy
+1 Counterspell #RunnerUp #Protection
+1 Liliana's Triumph #RunnerUp #Synergy
+1 Urborg, Tomb of Yawgmoth #RunnerUp #Lands
+1 Innocent Blood #RunnerUp #Synergy
 1 Archfiend of Depravity #FromPrevious #Synergy
 1 Bident of Thassa #FromPrevious #Draw
 1 Bitterbloom Bearer #FromPrevious #Synergy
 1 Bojuka Bog #FromPrevious #Lands #UtilityLand
 1 Cabal Coffers #FromPrevious #Lands
+1 Castle Locthwain #FromPrevious #Lands #UtilityLand
 1 Castle Vantress #FromPrevious #Lands
 1 Command Beacon #FromPrevious #Lands

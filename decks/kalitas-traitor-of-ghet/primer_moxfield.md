@@ -1,6 +1,6 @@
 # Kalitas, Traitor of Ghet — Bracket 3 Clash Primer
 
-> Budget ($474.79) ahorra $470.88 frente a Unlimited ($945.67) reteniendo Score 85/100 (Δ -1.0 pts).
+> Unlimited rinde 31.25% vs Budget 25.0% en Forge 4v4 por +$468.93 de diferencia (Score 86/100 vs 85/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (5 in
 - **[[Twilight Prophet]]** (Ablation impact `12.68`)
 - **[[Sol Ring]]** (Ablation impact `10.79`)
 
-## Modular Budget Swap Guide (Unlimited $945.67 ↔ Budget $474.79)
+## Modular Budget Swap Guide (Unlimited $946.06 ↔ Budget $477.13)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Lake of the Dead]] → `IN` [[Swamp]] (Tierras, Δ `$-131.39`)
 - `OUT` [[The Soul Stone]] → `IN` [[Mind Stone]] (Rampa, Δ `$-97.43`)

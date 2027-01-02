@@ -1,17 +1,16 @@
 # Felothar the Steadfast — Track Budget
 
-- **Cartas:** 100 | **Tierras:** 34 frontales + 4 MDFCs = **38 efectivas** | **Precio estimado (paper cheapest):** $421.38
-- **Estado:** `PASS` | **Score:** **79/100** | **WinT7:** 32.6% (c/Prot 24%) | **Resiliencia 4v4:** 77.3% | **Cast en curva:** 85.4%
+- **Cartas:** 100 | **Tierras:** 35 frontales + 4 MDFCs = **39 efectivas** | **Precio estimado (paper cheapest):** $434.02
+- **Estado:** `PASS` | **Score:** **82/100** | **WinT7:** 49.7% (c/Prot 38.5%) | **Resiliencia 4v4:** 85.3% | **Cast en curva:** 86%
 
 ## Commander (1)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
 | 1 | [Felothar the Steadfast](https://scryfall.com/card/tdc/4/felothar-the-steadfast) | `#Commander` | 4 | $1.53 |
 
-## Creatures (36)
+## Creatures (34)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
-| 1 | [Arbor Adherent](https://scryfall.com/card/tdc/42/arbor-adherent) | `#Ramp` | 4 | $3.24 |
 | 1 | [Arboreal Grazer](https://scryfall.com/card/tdc/245/arboreal-grazer) | `#Ramp` | 1 | $0.20 |
 | 1 | [Axebane Guardian](https://scryfall.com/card/tdc/248/axebane-guardian) | `#Synergy` | 3 | $0.13 |
 | 1 | [Baldin, Century Herdmaster](https://scryfall.com/card/tdc/110/baldin-century-herdmaster) | `#Finisher` | 6 | $0.27 |
@@ -24,11 +23,12 @@
 | 1 | [Carven Caryatid](https://scryfall.com/card/tdc/250/carven-caryatid) | `#Draw` | 3 | $0.22 |
 | 1 | [Crashing Drawbridge](https://scryfall.com/card/tdc/316/crashing-drawbridge) | `#Synergy` | 2 | $0.73 |
 | 1 | [Crystal Barricade](https://scryfall.com/card/fdn/7/crystal-barricade) | `#Synergy` | 2 | $2.53 |
-| 1 | [Doran, Besieged by Time](https://scryfall.com/card/ecl/215/doran-besieged-by-time) | `#Synergy` | 4 | $0.39 |
+| 1 | [Delighted Halfling](https://scryfall.com/card/ltr/158/delighted-halfling) | `#Ramp` | 1 | $24.54 |
 | 1 | [Doran, the Siege Tower](https://scryfall.com/card/2x2/201/doran-the-siege-tower) | `#Synergy` | 3 | $3.37 |
 | 1 | [Fecund Greenshell](https://scryfall.com/card/blb/171/fecund-greenshell) | `#Draw` `#Finisher` | 5 | $0.47 |
+| 1 | [Flumph](https://scryfall.com/card/afr/15/flumph) | `#Draw` | 2 | $2.21 |
 | 1 | [Great Forest Druid](https://scryfall.com/card/ecl/178/great-forest-druid) | `#Ramp` | 2 | $0.23 |
-| 1 | [Indomitable Ancients](https://scryfall.com/card/tdc/121/indomitable-ancients) | `#Synergy` | 4 | $0.38 |
+| 1 | [Ikra Shidiqi, the Usurper](https://scryfall.com/card/tdc/100/ikra-shidiqi-the-usurper) | `#Synergy` | 5 | $0.42 |
 | 1 | [MacCready, Lamplight Mayor](https://scryfall.com/card/pip/108/maccready-lamplight-mayor) | `#Synergy` | 2 | $3.29 |
 | 1 | [Ohran Frostfang](https://scryfall.com/card/soc/279/ohran-frostfang) | `#Draw` | 5 | $7.26 |
 | 1 | [Overgrown Battlement](https://scryfall.com/card/tdc/264/overgrown-battlement) | `#Ramp` | 2 | $0.28 |
@@ -37,9 +37,7 @@
 | 1 | [Sidar Kondo of Jamuraa](https://scryfall.com/card/tdc/303/sidar-kondo-of-jamuraa) | `#Synergy` | 4 | $0.30 |
 | 1 | [Stalwart Shield-Bearers](https://scryfall.com/card/roe/46/stalwart-shield-bearers) | `#Synergy` | 2 | $0.86 |
 | 1 | [Sylvan Caryatid](https://scryfall.com/card/tdc/272/sylvan-caryatid) | `#Ramp` | 2 | $1.05 |
-| 1 | [The Walls of Ba Sing Se](https://scryfall.com/card/tla/261/the-walls-of-ba-sing-se) | `#Finisher` | 8 | $29.01 |
-| 1 | [Tree of Perdition](https://scryfall.com/card/ecc/49/tree-of-perdition) | `#Synergy` | 4 | $4.52 |
-| 1 | [Tree of Redemption](https://scryfall.com/card/tdc/97/tree-of-redemption) | `#Synergy` | 4 | $0.58 |
+| 1 | [Vine Trellis](https://scryfall.com/card/gvl/4/vine-trellis) | `#Ramp` | 2 | $0.23 |
 | 1 | [Walking Bulwark](https://scryfall.com/card/tdc/334/walking-bulwark) | `#Synergy` | 1 | $0.25 |
 | 1 | [Wall of Blossoms](https://scryfall.com/card/tdc/277/wall-of-blossoms) | `#Draw` | 2 | $0.21 |
 | 1 | [Wall of Omens](https://scryfall.com/card/tdc/138/wall-of-omens) | `#Draw` | 2 | $0.27 |
@@ -53,7 +51,7 @@
 |---:|---|---|---:|---:|
 | 1 | [Huatli, the Sun's Heart](https://scryfall.com/card/war/230/huatli-the-suns-heart) | `#Synergy` | 3 | $0.35 |
 
-## Instants (13)
+## Instants (14)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
 | 1 | [Akroma's Will](https://scryfall.com/card/lcc/125/akromas-will) | `#Protection` `#Finisher` | 4 | $18.26 |
@@ -63,22 +61,22 @@
 | 1 | [Despark](https://scryfall.com/card/frc/50/despark) | `#Removal` | 2 | $0.30 |
 | 1 | [Fell the Profane // Fell Mire](https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire) `[MDFC Land]` | `#MDFC` `#Removal` | 4 | $5.26 |
 | 1 | [Flawless Maneuver](https://scryfall.com/card/frc/25/flawless-maneuver) | `#Protection` | 3 | $10.40 |
+| 1 | [Golgari Charm](https://scryfall.com/card/uma/201/golgari-charm) | `#Wipe` | 2 | $0.90 |
 | 1 | [Heroic Intervention](https://scryfall.com/card/cmm/295/heroic-intervention) | `#Protection` | 2 | $8.77 |
 | 1 | [Path to Exile](https://scryfall.com/card/frc/30/path-to-exile) | `#Removal` | 1 | $1.06 |
 | 1 | [Revitalizing Repast // Old-Growth Grove](https://scryfall.com/card/mh3/256/revitalizing-repast-old-growth-grove) `[MDFC Land]` | `#MDFC` `#Protection` | 1 | $1.03 |
 | 1 | [Swords to Plowshares](https://scryfall.com/card/frc/37/swords-to-plowshares) | `#Removal` | 1 | $1.45 |
 | 1 | [The Needs of the Many](https://scryfall.com/card/trk/25/the-needs-of-the-many) | `#Protection` | 2 | $3.22 |
-| 1 | [Tower Defense](https://scryfall.com/card/tdc/275/tower-defense) | `#Synergy` | 2 | $0.24 |
+| 1 | [Thraben Charm](https://scryfall.com/card/mh3/45/thraben-charm) | `#Removal` `#Finisher` | 2 | $0.28 |
 
-## Sorceries (6)
+## Sorceries (5)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
-| 1 | [Dusk // Dawn](https://scryfall.com/card/mkc/61/dusk-dawn) | `#Wipe` `#Recursion` | 9 | $0.27 |
-| 1 | [Expel the Interlopers](https://scryfall.com/card/tdc/115/expel-the-interlopers) | `#Wipe` | 5 | $0.26 |
 | 1 | [Farseek](https://scryfall.com/card/msc/173/farseek) | `#Ramp` | 2 | $0.48 |
-| 1 | [Fell the Mighty](https://scryfall.com/card/mkc/65/fell-the-mighty) | `#Wipe` | 5 | $0.26 |
 | 1 | [Nature's Lore](https://scryfall.com/card/msc/177/natures-lore) | `#Ramp` | 2 | $2.39 |
 | 1 | [Slaughter the Strong](https://scryfall.com/card/tdc/131/slaughter-the-strong) | `#Synergy` | 3 | $0.22 |
+| 1 | [The Battle of Bywater](https://scryfall.com/card/ltr/2/the-battle-of-bywater) | `#Wipe` | 3 | $2.44 |
+| 1 | [Three Visits](https://scryfall.com/card/msc/181/three-visits) | `#Ramp` | 2 | $5.24 |
 
 ## Artifacts (5)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
@@ -89,15 +87,16 @@
 | 1 | [Sol Ring](https://scryfall.com/card/frc/21/sol-ring) | `#Ramp` | 1 | $1.45 |
 | 1 | [Staff of Compleation](https://scryfall.com/card/tdc/326/staff-of-compleation) | `#Removal` `#Ramp` | 3 | $4.66 |
 
-## Enchantments (4)
+## Enchantments (5)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
+| 1 | [Arguel's Blood Fast // Temple of Aclazotz](https://scryfall.com/card/xln/90/arguels-blood-fast-temple-of-aclazotz) | `#Ramp` `#Draw` | 2 | $0.33 |
 | 1 | [Assault Formation](https://scryfall.com/card/tdc/246/assault-formation) | `#Synergy` | 2 | $0.32 |
 | 1 | [Behind the Scenes](https://scryfall.com/card/tdc/172/behind-the-scenes) | `#Synergy` | 3 | $0.27 |
 | 1 | [Guardian Project](https://scryfall.com/card/rvr/146/guardian-project) | `#Draw` | 4 | $5.21 |
-| 1 | [Stoneskin](https://scryfall.com/card/clb/45/stoneskin) | `#Synergy` | 3 | $0.91 |
+| 1 | [Smile at Death](https://scryfall.com/card/tdm/24/smile-at-death) | `#Recursion` | 5 | $2.52 |
 
-## Lands (34)
+## Lands (35)
 | Qty | Carta (Scryfall) | Tags Moxfield | MV | USD |
 |---:|---|---|---:|---:|
 | 1 | [Bleachbone Verge](https://scryfall.com/card/dft/250/bleachbone-verge) | `#Lands` | 0 | $8.71 |
@@ -130,6 +129,7 @@
 | 1 | [Verdant Catacombs](https://scryfall.com/card/mh2/260/verdant-catacombs) | `#Lands` `#UtilityLand` | 0 | $32.07 |
 | 1 | [Wastewood Verge](https://scryfall.com/card/dft/268/wastewood-verge) | `#Lands` | 0 | $7.68 |
 | 1 | [Windswept Heath](https://scryfall.com/card/mh3/235/windswept-heath) | `#Lands` `#UtilityLand` | 0 | $13.13 |
+| 1 | [Wooded Bastion](https://scryfall.com/card/2xm/332/wooded-bastion) | `#Lands` | 0 | $13.59 |
 | 1 | [Yavimaya, Cradle of Growth](https://scryfall.com/card/mh2/261/yavimaya-cradle-of-growth) | `#Lands` | 0 | $14.03 |
 
 ## Bloque Limpio para Moxfield (Copiar y Pegar)
@@ -137,9 +137,9 @@
 1 Felothar the Steadfast
 1 Akroma's Will
 1 Anguished Unmaking
-1 Arbor Adherent
 1 Arboreal Grazer
 1 Arcane Signet
+1 Arguel's Blood Fast // Temple of Aclazotz
 1 Assassin's Trophy
 1 Assault Formation
 1 Axebane Guardian
@@ -162,27 +162,26 @@
 1 Crashing Drawbridge
 1 Crystal Barricade
 1 Dawn's Truce
+1 Delighted Halfling
 1 Despark
-1 Doran, Besieged by Time
 1 Doran, the Siege Tower
-1 Dusk // Dawn
 1 Exotic Orchard
-1 Expel the Interlopers
 1 Farseek
 1 Fecund Greenshell
-1 Fell the Mighty
 1 Fell the Profane // Fell Mire
 1 Fetid Heath
 1 Flawless Maneuver
+1 Flumph
 3 Forest
 1 Godless Shrine
+1 Golgari Charm
 1 Great Forest Druid
 1 Guardian Project
 1 Heroic Intervention
 1 Horizon Canopy
 1 Huatli, the Sun's Heart
 1 Hushwood Verge
-1 Indomitable Ancients
+1 Ikra Shidiqi, the Usurper
 1 Isolated Chapel
 1 Llanowar Wastes
 1 MacCready, Lamplight Mayor
@@ -202,25 +201,25 @@
 1 Shield Sphere
 1 Sidar Kondo of Jamuraa
 1 Slaughter the Strong
+1 Smile at Death
 1 Sol Ring
 1 Staff of Compleation
 1 Stalwart Shield-Bearers
-1 Stoneskin
 1 Sungrass Prairie
 1 Sunpetal Grove
 1 Swamp
 1 Swords to Plowshares
 1 Sylvan Caryatid
 1 Temple Garden
+1 The Battle of Bywater
 1 The Needs of the Many
-1 The Walls of Ba Sing Se
-1 Tower Defense
-1 Tree of Perdition
-1 Tree of Redemption
+1 Thraben Charm
+1 Three Visits
 1 Twilight Mire
 1 Undergrowth Stadium
 1 Vault of Champions
 1 Verdant Catacombs
+1 Vine Trellis
 1 Walking Bulwark
 1 Wall of Blossoms
 1 Wall of Omens
@@ -230,5 +229,6 @@
 1 Welcoming Vampire
 1 Windswept Heath
 1 Witch Enchanter // Witch-Blessed Meadow
+1 Wooded Bastion
 1 Yavimaya, Cradle of Growth
 ```

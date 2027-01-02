@@ -1,14 +1,16 @@
 # Reporte Ejecutivo 3 Capas — Anikthea, Hand of Erebos
 
 ## Capa 1 — Resumen Ejecutivo (30 segundos, lenguaje de mesa)
-> **¿Unlimited o Budget?** Budget **$467.63** ahorra **$2061.32** frente a Unlimited **$2528.95** manteniendo Score **81/100** (Δ -4.0 pts vs Unlimited).
+> **¿Unlimited o Budget?** Empate real en mesa 4v4 (Forge: Budget **31.25%** vs Unlimited **18.75%**, p=0.6851). **Conviene empezar por Budget ($467.63) y ahorrar $2061.32** (o proxy libre si tu mesa lo permite).
 - **Veredicto Bracket 3 Clash (0 Game Changers · 0 combos 2 cartas · 0 MLD):** **`PASS`** — Score **85/100**.
 - **Ritmo de cierre (Turno 7):** cerrás o dejás mesa letal en **~4 de cada 10 partidas (36.2%)** (con protección en mano: **~3 de cada 10 partidas (29.6%)**; turno letal promedio: **T7.83**).
 - **Maná y curva:** jugás en curva en **~8 de cada 10 partidas (84.3%)** (retraso medio **0.28 turnos**, **38 tierras efectivas**, **1 taplands**).
 - **Resiliencia 1v3 (Archenemy):** te recuperás tras focus/wipes en **~6 de cada 10 partidas (64.8%)** (re-cast comandante **74.3%**, sobrevivís wipes **13.4%**).
+- **Partidas 4v4 reales en MTG Forge:** **18.75% de victorias** (3/16 vs 25% base · ~5.05 rondas/mesa).
+- **Comparativo 4v4 Unlimited vs Budget:** Unlimited **18.75%** (3/16) vs Budget **31.25%** (5/16) · Δ=12.5 pp (p=0.6851).
 - **Experiencia en mesa física:** Fricción **80/100** (DFCs=4, Shuffles=10, Contadores=4) | Cartas de alto Salt: **0** | Volatilidad de precio 7d: **±$56.34**.
 - **Track Budget:** **$467.63** | Score **81/100** | Cierre T7 **29%** | Resiliencia **61.2%**.
-- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,780,000 manos simuladas** · *Forge no ejecutado en esta pasada* · **66.66 s**.
+- **Esfuerzo de Cómputo:** `AMD Ryzen 5 5600X 6-Core Processor` (6C/12T · 31.9 GB) · **2,780,000 manos simuladas** · **32 partidas Forge 4v4** · **68.24 s**.
 
 ## Capa 2 — Plan de Juego 4v4 y Cambios Verificados
 ### Plan de Juego en Mesa (Guía Rápida)
@@ -42,7 +44,9 @@
 | Apply Confirmed Swaps | `OK` | 0.01 s | 0 confirmed upgrades (deck already local optimum) |
 | Final Deep Validation | `OK` | 16.62 s | Deep Goldfish + Pressure + Ablation |
 | Budget MILP + Gate | `OK` | 26.34 s | HiGHS MILP <= $500 + Portfolio-VaR + Bipartite Diff |
-| Forge 360 A/B Comparison | `SKIPPED` | 0 s | CompareForgeAB not requested |
+| Forge 360 A/B Comparison | `OK` | 373.93 s | Single-pass 16 g/deck (Pod both, Fisher Exact) |
+| Export 3-Layer Deliverables | `OK` | 0.67 s | Markdown + Chat Summary + Role-Paired Diff |
+| Render Studio Dashboard | `OK` | 0.88 s | Zero-CDN v9.5.0 HTML |
 </details>
 
 ### Entregables Generados
@@ -55,7 +59,7 @@
 ## Capa 3 — Anexo Técnico (Colapsable)
 <details><summary>Ver métricas técnicas completas (Calibración, Karsten, PPR, Louvain, Ablation, VaR, Auto-Rulings)</summary>
 
-- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$56.34` (`parametric_corr_ewma`) | Forge Cobertura=`N/A` Pod=`N/A` CI95=`N/A`
+- **Calibración & Modelos:** pesos=`canonical_prior_guarded` | VaR95=`$56.34` (`parametric_corr_ewma`) | Forge Cobertura=`360_CR_FULL` Pod=`both (A+B)` CI95=`[6.6, 43.0]`
 - **Karsten Delta:** `0.3` | **U_max:** `0` | **Colorless Headroom:** `0` | **F2F T7:** `0%`
 - **Grafo de Sinergia:** PPR connected=`0.767`, Louvain Q=`0.1596`, Compression=`0.52`, CES=`1.41`
 - **Top MVPs (Ablation):** Deathrite Shaman (21.07), Akroma's Will (17.41), Sol Ring (13.48), Weaver of Harmony (10.77), Delighted Halfling (7.74), Avacyn's Pilgrim (7.4)

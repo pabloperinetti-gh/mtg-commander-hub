@@ -1,6 +1,6 @@
 # Blech, Loafing Pest — Bracket 3 Clash Primer
 
-> Budget ($464.28) ahorra $654.43 frente a Unlimited ($1118.71) reteniendo Score 86/100 (Δ +0.0 pts).
+> Unlimited rinde 31.25% vs Budget 12.5% en Forge 4v4 por +$650.86 de diferencia (Score 86/100 vs 86/100).
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano
@@ -23,7 +23,7 @@ Cuando te vuelvas el foco 1v3, retené al menos una respuesta instantánea (6 in
 - **[[Fanatic of Rhonas]]** (Ablation impact `9.3`)
 - **[[Blex, Vexing Pest // Search for Blex]]** (Ablation impact `8.13`)
 
-## Modular Budget Swap Guide (Unlimited $1118.71 ↔ Budget $464.28)
+## Modular Budget Swap Guide (Unlimited $1117.51 ↔ Budget $466.65)
 See the **Sideboard** for the exact drop-in modular swaps:
 - `OUT` [[Bayou]] → `IN` [[Tainted Wood]] (Tierras, Δ `$-512.14`)
 - `OUT` [[Urborg, Tomb of Yawgmoth]] → `IN` [[Artificial Anomaly]] (Tierras, Δ `$-57.68`)

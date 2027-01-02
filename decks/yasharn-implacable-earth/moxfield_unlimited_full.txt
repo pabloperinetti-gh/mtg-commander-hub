@@ -4,7 +4,6 @@
 1 Arbor Elf #Synergy
 1 Archivist of Oghma #Draw
 1 Archon of Emeria #HateTech
-1 Archon of Valor's Reach #HateTech #Finisher
 1 Avacyn's Pilgrim #Ramp
 1 Aven Interrupter #Synergy
 1 Aven Mindcensor #Synergy
@@ -19,11 +18,8 @@
 1 City of Brass #Lands
 1 Collector Ouphe #Synergy
 1 Command Tower #Lands
-1 Dauntless Dismantler #Synergy
 1 Delighted Halfling #Ramp
 1 Disciple of Freyalise // Garden of Freyalise #MDFC #Ramp
-1 Dryad Arbor #Lands
-1 Eerie Interlude #Synergy
 1 Eiganjo, Seat of the Empire #Lands #UtilityLand
 1 Elesh Norn, Grand Cenobite #Finisher
 1 Elvish Mystic #Ramp
@@ -32,14 +28,11 @@
 1 Exotic Orchard #Lands
 1 Exploration #Synergy
 1 Fanatic of Rhonas #Ramp
-1 Fauna Shaman #Tutor
 1 Finale of Devastation #Finisher
 1 Flawless Maneuver #Protection
-7 Forest #Lands
-1 Formidable Speaker #Tutor
+5 Forest #Lands
 1 Fortified Village #Lands
 1 Fyndhorn Elves #Ramp
-1 Grand Abolisher #HateTech
 1 Green Sun's Zenith #Synergy
 1 Guardian Project #Draw
 1 Heroic Intervention #Protection
@@ -48,34 +41,26 @@
 1 Linvala, Keeper of Silence #Synergy
 1 Llanowar Elves #Ramp
 1 Loran of the Third Path #Draw
-1 Loyal Warhound #Ramp
 1 Manglehorn #Removal
-1 Mother of Runes #Protection
-1 Nature's Claim #Removal
-1 Nature's Lore #Ramp
-1 Nature's Rhythm #Tutor
+1 Knight of Autumn #Removal
+1 Lotus Cobra #Ramp
+1 Skyclave Apparition #Synergy
 1 Ohran Frostfang #Draw
 1 Overgrown Farmland #Lands
 1 Path to Exile #Removal
-7 Plains #Lands
+11 Plains #Lands
 1 Razorverge Thicket #Lands
-1 Recruiter of the Guard #Tutor
 1 Reflecting Pool #Lands
 1 Reidane, God of the Worthy // Valkmira, Protector's Shield #Synergy
-1 Return of the Wildspeaker #Draw #Finisher
-1 Sanctum Prelate #Synergy
 1 Savannah #Lands
 1 Scavenging Ooze #Synergy
 1 Shalai, Voice of Plenty #Synergy
 1 Solitude #Synergy
-1 Stony Silence #Synergy
 1 Sungrass Prairie #Lands
 1 Sunpetal Grove #Lands
 1 Swords to Plowshares #Removal
-1 Sylvan Safekeeper #Synergy
 1 Temple Garden #Lands
 1 Thalia, Guardian of Thraben #Synergy
-1 Thalia, Heretic Cathar #Synergy
 1 The Queen of Dale #Synergy
 1 Toski, Bearer of Secrets #Draw
 1 Trouble in Pairs #Draw
@@ -85,35 +70,43 @@
 1 Wild Growth #Synergy
 1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
 1 Wooded Bastion #Lands
-1 Yavimaya, Cradle of Growth #Lands
+1 Elesh Norn, Mother of Machines #Synergy
+1 Phelia, Exuberant Shepherd #Synergy
+1 Touch the Spirit Realm #Removal
+1 Ephemerate #Removal
+1 Felidar Retreat #Synergy
+1 Outcaster Trailblazer #Ramp #Draw
+1 Blind Obedience #Synergy
+1 Deafening Silence #HateTech
+1 Winds of Abandon #Removal
+1 Dawn's Truce #Protection
+1 Forbidden Orchard #Lands
+1 Restoration Angel #Synergy
+1 Sigarda's Vanguard #Finisher
+1 Final Showdown #Wipe #Protection
 
 SIDEBOARD:
-1 Castle Ardenvale #BudgetSwap #Lands
 1 Flagstones of Trokair #BudgetSwap #Lands #UtilityLand
-1 Ephemerate #BudgetSwap #Removal
-1 Worthy Knight #BudgetSwap #Synergy
-1 Ixalli's Lorekeeper #BudgetSwap #Ramp
-1 Touch the Spirit Realm #BudgetSwap #Removal
-1 Intrepid Paleontologist #BudgetSwap #Ramp
+1 Vexing Bauble #BudgetSwap #Draw
+1 Folk Hero #BudgetSwap #Draw
+1 Sol Ring #BudgetSwap #Ramp
+1 Rest in Peace #BudgetSwap #HateTech
 1 Force of Vigor #BudgetSwap #Synergy
 1 Duplicant #BudgetSwap #Synergy
-1 Edgewall Innkeeper #BudgetSwap #Draw
-1 Outcaster Trailblazer #BudgetSwap #Ramp #Draw
-1 Folk Hero #BudgetSwap #Draw
+1 Nature's Claim #BudgetSwap #Removal
 1 Drannith Magistrate #MetaTech #HateTech
-1 Rest in Peace #MetaTech #HateTech
+1 Grand Abolisher #MetaTech #HateTech
 1 Silence #MetaTech #HateTech
 1 The One Ring #MetaTech #Protection #Draw
 
 CONSIDERING:
-1 Neverwinter Dryad #VerifiedAlt #Ramp
+1 Eladamri's Call #VerifiedAlt #Tutor
 1 Ranger-Captain of Eos #VerifiedAlt #Tutor #HateTech
-1 Radioactive Spider #VerifiedAlt #Synergy
-1 Intrepid Paleontologist #VerifiedAlt #Ramp
-1 Cavern of Souls #VerifiedAlt #Lands
-1 Deafening Silence #RunnerUp #HateTech
-1 Eladamri's Call #RunnerUp #Tutor
-1 Sol Ring #RunnerUp #Ramp
+1 Fauna Shaman #VerifiedAlt #Tutor
+1 Formidable Speaker #VerifiedAlt #Tutor
+1 Recruiter of the Guard #VerifiedAlt #Tutor
+1 Archdruid's Charm #VerifiedAlt #Removal #Finisher
+1 Bushwhack #VerifiedAlt #Ramp
 1 Chord of Calling #RunnerUp #Tutor
 1 Ancient Tomb #RunnerUp #Lands
 1 Worldly Tutor #RunnerUp #Tutor
@@ -122,11 +115,12 @@ CONSIDERING:
 1 Gaea's Cradle #RunnerUp #Lands #UtilityLand
 1 Eidolon of Rhetoric #RunnerUp #HateTech
 1 Gemstone Caverns #RunnerUp #Lands
+1 Ethersworn Canonist #RunnerUp #Synergy
 1 Arcane Signet #FromPrevious #Ramp
+1 Archon of Valor's Reach #FromPrevious #HateTech #Finisher
 1 Avenger of Zendikar #FromPrevious #Synergy
 1 Azusa, Lost but Seeking #FromPrevious #Synergy
 1 Beast Within #FromPrevious #Removal
 1 Containment Priest #FromPrevious #Synergy
 1 Cultivate #FromPrevious #Ramp
 1 Destiny Spinner #FromPrevious #Finisher
-1 Doorkeeper Thrull #FromPrevious #Synergy

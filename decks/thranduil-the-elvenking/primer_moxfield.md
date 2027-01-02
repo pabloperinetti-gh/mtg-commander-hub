@@ -1,6 +1,6 @@
 # Thranduil, the Elvenking — Bracket 3 Clash Primer
 
-> Budget ($475.63) ahorra $2711.61 frente a Unlimited ($3187.24) reteniendo Score 87/100 (Δ +3.0 pts).
+> Empate real en mesa 4v4 (Forge: Budget 31.25% vs Unlimited 31.25%, p=1.0). Conviene empezar por Budget ($475.63) y ahorrar $2711.61.
 
 ## Gameplan & Timeline (4v4)
 ### Mano Inicial (Mulligan Londres) — Priorizá 3+ tierras (o 2 + rampa MV ≤2) y un motor temprano

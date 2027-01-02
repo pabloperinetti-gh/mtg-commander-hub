@@ -1,9 +1,9 @@
 1 Felothar the Steadfast #Commander
 1 Akroma's Will #Protection #Finisher
 1 Anguished Unmaking #Removal
-1 Arbor Adherent #Ramp
 1 Arboreal Grazer #Ramp
 1 Arcane Signet #Ramp
+1 Arguel's Blood Fast // Temple of Aclazotz #Ramp #Draw
 1 Assassin's Trophy #Removal
 1 Assault Formation #Synergy
 1 Axebane Guardian #Synergy
@@ -26,27 +26,26 @@
 1 Crashing Drawbridge #Synergy
 1 Crystal Barricade #Synergy
 1 Dawn's Truce #Protection
+1 Delighted Halfling #Ramp
 1 Despark #Removal
-1 Doran, Besieged by Time #Synergy
 1 Doran, the Siege Tower #Synergy
-1 Dusk // Dawn #Wipe #Recursion
 1 Exotic Orchard #Lands
-1 Expel the Interlopers #Wipe
 1 Farseek #Ramp
 1 Fecund Greenshell #Draw #Finisher
-1 Fell the Mighty #Wipe
 1 Fell the Profane // Fell Mire #MDFC #Removal
 1 Fetid Heath #Lands
 1 Flawless Maneuver #Protection
+1 Flumph #Draw
 3 Forest #Lands
 1 Godless Shrine #Lands
+1 Golgari Charm #Wipe
 1 Great Forest Druid #Ramp
 1 Guardian Project #Draw
 1 Heroic Intervention #Protection
 1 Horizon Canopy #Lands #UtilityLand
 1 Huatli, the Sun's Heart #Synergy
 1 Hushwood Verge #Lands
-1 Indomitable Ancients #Synergy
+1 Ikra Shidiqi, the Usurper #Synergy
 1 Isolated Chapel #Lands
 1 Llanowar Wastes #Lands
 1 MacCready, Lamplight Mayor #Synergy
@@ -66,25 +65,25 @@
 1 Shield Sphere #Synergy
 1 Sidar Kondo of Jamuraa #Synergy
 1 Slaughter the Strong #Synergy
+1 Smile at Death #Recursion
 1 Sol Ring #Ramp
 1 Staff of Compleation #Removal #Ramp
 1 Stalwart Shield-Bearers #Synergy
-1 Stoneskin #Synergy
 1 Sungrass Prairie #Lands
 1 Sunpetal Grove #Lands
 1 Swamp #Lands
 1 Swords to Plowshares #Removal
 1 Sylvan Caryatid #Ramp
 1 Temple Garden #Lands
+1 The Battle of Bywater #Wipe
 1 The Needs of the Many #Protection
-1 The Walls of Ba Sing Se #Finisher
-1 Tower Defense #Synergy
-1 Tree of Perdition #Synergy
-1 Tree of Redemption #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
 1 Twilight Mire #Lands
 1 Undergrowth Stadium #Lands
 1 Vault of Champions #Lands
 1 Verdant Catacombs #Lands #UtilityLand
+1 Vine Trellis #Ramp
 1 Walking Bulwark #Synergy
 1 Wall of Blossoms #Draw
 1 Wall of Omens #Draw
@@ -94,20 +93,27 @@
 1 Welcoming Vampire #Draw
 1 Windswept Heath #Lands #UtilityLand
 1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Bastion #Lands
 1 Yavimaya, Cradle of Growth #Lands
 
 SIDEBOARD:
 1 Bayou #UpgradeTarget #Lands
 1 Scrubland #UpgradeTarget #Lands
 1 Savannah #UpgradeTarget #Lands
-1 Three Visits #UpgradeTarget #Ramp
 1 Triumph of the Hordes #UpgradeTarget #Synergy
 1 Bojuka Bog #MetaTech #Lands #UtilityLand
 1 Teferi's Protection #MetaTech #Protection
 1 Dragonlord Dromoka #MetaTech #HateTech #Finisher
 
 CONSIDERING:
+1 Tree of Perdition #RunnerUp #Synergy
+1 The Walls of Ba Sing Se #RunnerUp #Finisher
+1 Doran, Besieged by Time #RunnerUp #Synergy
+1 Tree of Redemption #RunnerUp #Synergy
+1 Arbor Adherent #RunnerUp #Ramp
 1 Jaws of Defeat #RunnerUp #Synergy
+1 Tower Defense #RunnerUp #Synergy
+1 Expel the Interlopers #RunnerUp #Wipe
 1 Ghalta the Immovable #RunnerUp #Synergy
 1 Last March of the Ents #RunnerUp #Draw
 1 Indatha Triome #RunnerUp #Lands
@@ -116,13 +122,6 @@ CONSIDERING:
 1 Access Tunnel #RunnerUp #Lands
 1 Seedborn Muse #RunnerUp #Synergy
 1 Fortified Village #RunnerUp #Lands
-1 Smile at Death #RunnerUp #Recursion
-1 Ikra Shidiqi, the Usurper #RunnerUp #Synergy
-1 Towering Titan #RunnerUp #Finisher
-1 Woodland Cemetery #RunnerUp #Lands
-1 Reliquary Tower #RunnerUp #Lands
-1 Temple of Plenty #RunnerUp #Lands
-1 Temple of Silence #RunnerUp #Lands
 1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
 1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
 1 Beast Within #FromPrevious #Removal
