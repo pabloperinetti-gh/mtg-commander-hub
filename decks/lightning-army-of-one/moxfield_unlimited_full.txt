@@ -1,0 +1,134 @@
+1 Lightning, Army of One #Commander
+1 Akiri, Fearless Voyager #Protection #Draw
+1 Akroma's Will #Protection #Finisher
+1 Arcane Signet #Ramp
+1 Archivist of Oghma #Draw
+1 Arena of Glory #Lands
+1 Arid Mesa #Lands #UtilityLand
+1 Aurelia, the Warleader #Finisher
+1 Battlefield Forge #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boros Charm #Protection #Removal
+1 Brotherhood Regalia #Synergy
+1 Buster Sword #Draw
+1 Cavern of Souls #Lands
+1 Cid, Freeflier Pilot #Ramp #Recursion
+1 City of Brass #Lands
+1 Clifftop Retreat #Lands
+1 Cloud, Midgar Mercenary #Tutor
+1 Codsworth, Handy Helper #Ramp
+1 Command Tower #Lands
+1 Commander's Plate #Protection
+1 Dawn's Truce #Protection
+1 Deflecting Swat #Synergy
+1 Dismantling Wave #Wipe
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Embercleave #Finisher
+1 Esper Sentinel #Draw
+1 Everett K. Ross, Hapless Attaché #Draw
+1 Exotic Orchard #Lands
+1 Firemane Commando #Draw
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Forge Anew #Recursion
+1 Full Throttle #Synergy
+1 Generous Gift #Removal
+1 Genji Glove #Finisher
+1 Ghost Vacuum #Synergy
+1 Inspiring Vantage #Lands
+1 Karlach, Fury of Avernus #Synergy
+1 Kíli the Resourceful #Draw
+1 Lion Sash #Synergy
+1 Lizard Blades #Finisher
+1 Loran of the Third Path #Draw
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Mask of Memory #Draw
+1 Minas Tirith #Lands #UtilityLand
+1 Mithril Coat #Synergy
+1 Mjölnir, Hammer of Thor #Synergy
+1 Mother of Runes #Protection
+3 Mountain #Lands
+1 Needleverge Pathway // Pillarverge Pathway #Lands
+1 Overload #Removal
+1 Path to Exile #Removal
+6 Plains #Lands
+1 Plateau #Lands
+1 Plaza of Heroes #Lands
+1 Professional Face-Breaker #Ramp #Draw
+1 Puresteel Paladin #Draw
+1 Ragavan, Nimble Pilferer #Ramp
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Restoration Magic #Protection
+1 Reyav, Master Smith #Finisher
+1 Sacred Foundry #Lands
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass #MDFC #Ramp
+1 Sigarda's Aid #Synergy
+1 Sol Ring #Ramp
+1 Spectator Seating #Lands
+1 Spiritual Focus #Draw
+1 Sram, Senior Edificer #Draw
+1 Starting Town #Lands
+1 Steelshaper's Gift #Tutor
+1 Stoneforge Mystic #Tutor
+1 Sunbaked Canyon #Lands #UtilityLand
+1 Sunbillow Verge #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sundown Pass #Lands
+1 Sunforger #Synergy
+1 Swiftfoot Boots #Synergy
+1 Sword of Feast and Famine #Protection
+1 Sword of Fire and Ice #Protection #Removal
+1 Sword of the Animist #Ramp
+1 Swords to Plowshares #Removal
+1 Talisman of Conviction #Ramp
+1 The Reaver Cleaver #Ramp
+1 Thraben Charm #Removal #Finisher
+1 Trouble in Pairs #Draw
+1 Twinflame Tyrant #Synergy
+1 Untimely Malfunction #Protection #Removal
+1 Voice of Victory #HateTech
+1 Wear // Tear #Removal
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Humble Defector #BudgetSwap #Draw
+1 Subira, Tulzidi Caravanner #BudgetSwap #Draw
+1 Sunscorched Divide #BudgetSwap #Lands
+1 Castle Ardenvale #BudgetSwap #Lands
+1 Rugged Prairie #BudgetSwap #Lands
+1 Seifer Almasy #BudgetSwap #Recursion #Finisher
+1 Relic Seeker #BudgetSwap #Tutor
+1 Radiant Summit #BudgetSwap #Lands
+1 Heliod's Pilgrim #BudgetSwap #Tutor
+1 Teferi's Protection #MetaTech #Protection
+1 Grand Abolisher #MetaTech #HateTech
+1 Giver of Runes #MetaTech #Protection
+1 The One Ring #MetaTech #Protection #Draw
+
+CONSIDERING:
+1 Gleaming Splendor #VerifiedAlt #Ramp #Draw
+1 Convalescent Care #VerifiedAlt #Draw
+1 Aggravated Assault #RunnerUp #Synergy
+1 Kediss, Emberclaw Familiar #RunnerUp #Synergy
+1 Duelist's Heritage #RunnerUp #Finisher
+1 Rogue's Passage #RunnerUp #Lands
+1 Jeska's Will #RunnerUp #Ramp #Draw
+1 Seize the Day #RunnerUp #Recursion
+1 Hammer of Nazahn #RunnerUp #Synergy
+1 Combat Celebrant #RunnerUp #Synergy
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Slayers' Stronghold #RunnerUp #Lands
+1 Halvar, God of Battle // Sword of the Realms #RunnerUp #Finisher
+1 Smothering Tithe #RunnerUp #Ramp
+1 Elegant Parlor #RunnerUp #Lands
+1 Lightning Greaves #RunnerUp #Synergy
+1 Austere Command #FromPrevious #Wipe
+1 Blasphemous Act #FromPrevious #Synergy
+1 Boros Signet #FromPrevious #Ramp
+1 Chandra's Ignition #FromPrevious #Finisher
+1 Chaos Warp #FromPrevious #Synergy
+1 Chivalric Alliance #FromPrevious #Draw
+1 Clever Concealment #FromPrevious #Protection
+1 Colossus Hammer #FromPrevious #Synergy

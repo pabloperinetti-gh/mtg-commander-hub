@@ -1,0 +1,134 @@
+1 Arabella, Abandoned Doll #Commander
+1 Adeline, Resplendent Cathar #Synergy
+1 Agate Instigator #Synergy
+1 Ainok Strike Leader #Protection
+1 Anim Pakal, Thousandth Moon #Synergy
+1 Arcane Signet #Ramp
+1 Archivist of Oghma #Draw
+1 Arena of Glory #Lands
+1 Arid Mesa #Lands #UtilityLand
+1 Battlefield Forge #Lands
+1 Bennie Bracks, Zoologist #Draw
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boros Charm #Protection #Removal
+1 Castle Ardenvale #Lands
+1 Charismatic Conqueror #Synergy
+1 Clever Concealment #Protection
+1 Clifftop Retreat #Lands
+1 Command Tower #Lands
+1 Dalkovan Encampment #Lands
+1 Dawn of Hope #Draw
+1 Dawnbringer Cleric #Removal
+1 Delney, Streetwise Lookout #Synergy
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light #Removal
+1 Dusk // Dawn #Wipe #Recursion
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elegant Parlor #Lands
+1 Endless Foot Assault #Synergy
+1 Enduring Innocence #Draw
+1 Exotic Orchard #Lands
+1 Flawless Maneuver #Protection
+1 Folk Hero #Draw
+1 General Kreat, the Boltbringer #Synergy
+1 Haazda Marshal #Synergy
+1 Humble Defector #Draw
+1 Impact Tremors #Synergy
+1 Imperial Recruiter #Tutor
+1 Inspiring Vantage #Lands
+1 Krenko, Tin Street Kingpin #Synergy
+1 Loran of the Third Path #Draw
+1 Loyal Apprentice #Synergy
+1 Marsh Flats #Lands #UtilityLand
+1 Minas Tirith #Lands #UtilityLand
+1 Mirror Entity #Synergy
+1 Moogles' Valor #Protection
+1 Mother of Runes #Protection
+5 Mountain #Lands
+1 Needleverge Pathway // Pillarverge Pathway #Lands
+1 Oketra's Monument #Ramp
+1 Ornithopter of Paradise #Ramp
+1 Palace Jailer #Removal #Draw
+1 Path to Exile #Removal
+6 Plains #Lands
+1 Professional Face-Breaker #Ramp #Draw
+1 Psemilla, Meletian Poet #Synergy
+1 Purphoros, God of the Forge #Synergy
+1 Ragavan, Nimble Pilferer #Ramp
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Reconnaissance #Synergy
+1 Remorseful Cleric #HateTech
+1 Rugged Prairie #Lands
+1 Sacred Foundry #Lands
+1 Secure the Wastes #Synergy
+1 Selfless Spirit #Protection
+1 Sheltered by Ghosts #Removal
+1 Skrelv's Hive #Synergy
+1 Skullclamp #Draw
+1 Sokenzan, Crucible of Defiance #Lands #UtilityLand
+1 Sol Ring #Ramp
+1 Song of Totentanz #Synergy
+1 Speaker of the Heavens #Synergy
+1 Spectator Seating #Lands
+1 Stroke of Midnight #Removal
+1 Sunbaked Canyon #Lands #UtilityLand
+1 Sunbillow Verge #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+1 Sundown Pass #Lands
+1 Sunscorched Divide #Lands
+1 Swords to Plowshares #Removal
+1 Syndic of Tithes #Synergy
+1 Talisman of Conviction #Ramp
+1 The Battle of Bywater #Wipe
+1 The Queen of Dale #Synergy
+1 Thraben Charm #Removal #Finisher
+1 Unwanted Remake #Removal
+1 Voice of Victory #HateTech
+1 Warleader's Call #Synergy
+1 Wear // Tear #Removal
+1 Welcoming Vampire #Draw
+1 Will of the Mardu #Synergy
+1 Windcrag Siege #Synergy
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+
+SIDEBOARD:
+1 Plateau #UpgradeTarget #Lands
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Elspeth, Storm Slayer #UpgradeTarget #Removal
+1 Trouble in Pairs #UpgradeTarget #Draw
+1 Myrel, Shield of Argive #UpgradeTarget #HateTech
+1 Access Tunnel #UpgradeTarget #Lands
+1 Mondrak, Glory Dominus #UpgradeTarget #Synergy
+1 Ocelot Pride #UpgradeTarget #Synergy
+1 Dolmen Gate #UpgradeTarget #Protection
+1 Hexing Squelcher #UpgradeTarget #Synergy
+1 City on Fire #UpgradeTarget #Synergy
+1 Dawn's Truce #UpgradeTarget #Protection
+1 Teferi's Protection #MetaTech #Protection
+1 Grand Abolisher #MetaTech #HateTech
+1 Giver of Runes #MetaTech #Protection
+1 Drannith Magistrate #MetaTech #HateTech
+
+CONSIDERING:
+1 Mana Confluence #VerifiedAlt #Lands
+1 Mirrex #VerifiedAlt #Lands
+1 City of Brass #VerifiedAlt #Lands
+1 Exotic Orchard #VerifiedAlt #Lands
+1 Fountainport #VerifiedAlt #Lands #UtilityLand
+1 Molten Gatekeeper #RunnerUp #Recursion
+1 Deflecting Swat #RunnerUp #Synergy
+1 Mentor of the Meek #RunnerUp #Draw
+1 Lightning Greaves #RunnerUp #Synergy
+1 Grand Crescendo #RunnerUp #Protection
+1 Maze of Ith #RunnerUp #Lands #UtilityLand
+1 Siege-Gang Lieutenant #RunnerUp #Removal
+1 Anointed Procession #RunnerUp #Synergy
+1 Recruiter of the Guard #RunnerUp #Tutor
+1 Jacked Rabbit #RunnerUp #Synergy
+1 The Jolly Balloon Man #RunnerUp #Synergy
+1 Basri, Tomorrow's Champion #FromPrevious #Protection
+1 Boros Signet #FromPrevious #Ramp
+1 Caretaker's Talent #FromPrevious #Draw
+1 Castle Embereth #FromPrevious #Lands #UtilityLand
+1 Cavalcade of Calamity #FromPrevious #Synergy
+1 Cavern of Souls #FromPrevious #Lands
+1 Deep Gnome Terramancer #FromPrevious #Ramp

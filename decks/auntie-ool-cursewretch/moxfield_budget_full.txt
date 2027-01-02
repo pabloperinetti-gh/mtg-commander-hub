@@ -1,0 +1,137 @@
+1 Auntie Ool, Cursewretch #Commander
+1 Arcane Signet #Ramp
+1 Archfiend of Ifnir #Synergy
+1 Assassin's Trophy #Removal
+1 Atomize #Removal
+1 Beast Within #Removal
+1 Birds of Paradise #Ramp
+1 Black Sun's Zenith #Synergy
+1 Blazemire Verge #Lands
+1 Blood Crypt #Lands
+1 Bloodstained Mire #Lands #UtilityLand
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Bristlebane Battler #Synergy
+1 Cankerbloom #Removal
+1 Carnifex Demon #Finisher
+1 Channeler Initiate #Ramp
+1 Chimil, the Inner Sun #Synergy
+1 City of Brass #Lands
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Contagion Clasp #Synergy
+1 Dawnhand Dissident #Synergy
+1 Deadly Rollick #Removal
+1 Deathrite Shaman #Removal #Ramp
+1 Delighted Halfling #Ramp
+1 Devoted Druid #Ramp
+1 Dragonskull Summit #Lands
+1 Dread Tiller #Synergy
+1 Dusk Urchins #Draw
+1 Evolution Sage #Synergy
+1 Exotic Orchard #Lands
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fire-Lit Thicket #Lands
+1 Flourishing Defenses #Synergy
+3 Forest #Lands
+1 Generous Patron #Draw
+1 Glissa Sunslayer #Removal #Draw
+1 Golgari Charm #Wipe
+1 Graven Cairns #Lands
+1 Gristle Glutton #Draw
+1 Hapatra, Vizier of Poisons #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Hexing Squelcher #Synergy
+1 Ignoble Hierarch #Ramp
+1 Kulrath Knight #Synergy
+1 Lasting Tarfire #Synergy
+1 Luxury Suite #Lands
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Marsh Flats #Lands #UtilityLand
+1 Massacre Girl, Known Killer #Draw
+1 Moonshadow #Synergy
+1 Mossfire Valley #Lands
+1 Mountain #Lands
+1 Nature's Lore #Ramp
+1 Necroskitter #Synergy
+1 Nest of Scarabs #Synergy
+1 Obelisk Spider #Finisher
+1 Oft-Nabbed Goat #Draw
+1 Overgrown Tomb #Lands
+1 Overload #Removal
+1 Persistent Constrictor #Synergy
+1 Polluted Delta #Lands #UtilityLand
+1 Reflecting Pool #Lands
+1 Scuzzback Scrounger #Ramp
+1 Shadow Urchin #Synergy
+1 Shadowblood Ridge #Lands
+1 Sinister Gnarlbark #Draw
+1 Skullclamp #Draw
+1 Smoldering Marsh #Lands
+1 Sol Ring #Ramp
+1 Soul Snuffers #Synergy
+1 Spire Garden #Lands
+1 Spitting Dilophosaurus #Synergy
+1 Starting Town #Lands
+1 Stomping Ground #Lands
+1 Sundering Eruption // Volcanic Fissure #MDFC #Ramp
+3 Swamp #Lands
+1 The Great Goblin #Removal #Draw
+1 The Reaper, King No More #Synergy
+1 The Scorpion God #Draw
+1 Thornspire Verge #Lands
+1 Three Visits #Ramp
+1 Triumph of the Hordes #Synergy
+1 Twilight Mire #Lands
+1 Undergrowth Stadium #Lands
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Village Pillagers #Ramp
+1 Viridescent Bog #Lands
+1 Wastewood Verge #Lands
+1 Wickerbough Elder #Removal
+1 Wooded Foothills #Lands #UtilityLand
+1 Woodland Cemetery #Lands
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Badlands #UpgradeTarget #Lands
+1 Bayou #UpgradeTarget #Lands
+1 Taiga #UpgradeTarget #Lands
+1 Boseiju, Who Endures #UpgradeTarget #Lands #UtilityLand
+1 Cavern of Souls #UpgradeTarget #Lands
+1 Misty Rainforest #UpgradeTarget #Lands #UtilityLand
+1 Mana Confluence #UpgradeTarget #Lands
+1 The Meathook Massacre #UpgradeTarget #Finisher
+1 Sylvan Library #UpgradeTarget #Synergy
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 Craterhoof Behemoth #UpgradeTarget #Finisher
+1 Black Market Connections #UpgradeTarget #Ramp #Draw
+1 Yawgmoth, Thran Physician #MetaTech #Protection #Draw
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Blowfly Infestation #RunnerUp #Synergy
+1 Everlasting Torment #RunnerUp #HateTech
+1 Nesting Grounds #RunnerUp #Lands
+1 Maha, Its Feathers Night #RunnerUp #Synergy
+1 All Will Be One #RunnerUp #Synergy
+1 Persist #RunnerUp #Recursion
+1 Ziatora's Proving Ground #RunnerUp #Lands
+1 Karn's Bastion #RunnerUp #Lands
+1 Aberrant Return #RunnerUp #Synergy
+1 Midnight Banshee #RunnerUp #Synergy
+1 Mikaeus, the Unhallowed #RunnerUp #Synergy
+1 Quillspike #RunnerUp #Synergy
+1 Contagion Engine #RunnerUp #Synergy
+1 Tree of Perdition #RunnerUp #Synergy
+1 Crumbling Ashes #RunnerUp #Removal
+1 Darkness Descends #RunnerUp #Synergy
+1 Agadeem's Awakening // Agadeem, the Undercrypt #FromPrevious #MDFC #Ramp
+1 Ammit Eternal #FromPrevious #Synergy
+1 Animate Dead #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Baleful Mastery #FromPrevious #Removal
+1 Blood Artist #FromPrevious #Synergy
+1 Bloom Tender #FromPrevious #Ramp

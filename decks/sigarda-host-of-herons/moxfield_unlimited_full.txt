@@ -1,0 +1,124 @@
+1 Sigarda, Host of Herons #Commander
+1 Akroma's Will #Protection #Finisher
+1 All That Glitters #Synergy
+1 Ancestral Mask #Synergy
+1 Armadillo Cloak #Synergy
+1 Audacity #Draw
+1 Avacyn, Angel of Hope #Finisher
+1 Battle Mastery #Finisher
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Branchloft Pathway // Boulderloft Pathway #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Brushland #Lands
+1 Calix, Guided by Fate #Synergy
+1 Canopy Vista #Lands
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Darksteel Mutation #Synergy
+1 Daybreak Coronet #Synergy
+1 Delighted Halfling #Ramp
+1 Destiny Spinner #Finisher
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Enchantress's Presence #Draw
+1 Esper Sentinel #Draw
+1 Ethereal Armor #Synergy
+1 Federation Resupply #Tutor
+1 Fertile Ground #Synergy
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+5 Forest #Lands
+1 Galadriel's Dismissal #Synergy
+1 Generous Gift #Removal
+1 Genji Glove #Finisher
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Horizon Canopy #Lands #UtilityLand
+1 Hushwood Verge #Lands
+1 Hyena Umbra #Synergy
+1 Idyllic Tutor #Tutor
+1 Jukai Naturalist #Ramp
+1 Kor Spiritdancer #Draw
+1 Kutzil, Malamet Exemplar #Draw #HateTech
+1 Light-Paws, Emperor's Voice #Tutor
+1 Mana Confluence #Lands
+1 Marsh Flats #Lands #UtilityLand
+1 Nature's Claim #Removal
+1 Nature's Lore #Ramp
+1 Open the Armory #Tutor
+1 Overgrown Farmland #Lands
+1 Path to Exile #Removal
+1 Pearl-Ear, Imperial Advisor #Draw
+5 Plains #Lands
+1 Plaza of Heroes #Lands
+1 Rancor #Synergy
+1 Razorgrass Ambush // Razorgrass Field #MDFC #Removal
+1 Razorverge Thicket #Lands
+1 Return of the Wildspeaker #Draw #Finisher
+1 Sage's Reverie #Draw
+1 Sanctum Weaver #Synergy
+1 Satyr Enchanter #Draw
+1 Savannah #Lands
+1 Setessan Champion #Draw
+1 Sheltered by Ghosts #Removal
+1 Shield of the Oversoul #Synergy
+1 Shielded by Faith #Synergy
+1 Shimmerwilds Growth #Synergy
+1 Sigarda's Aid #Synergy
+1 Sol Ring #Ramp
+1 Spirit Mantle #Protection
+1 Sram, Senior Edificer #Draw
+1 Sunpetal Grove #Lands
+1 Swords to Plowshares #Removal
+1 Sylvan Library #Synergy
+1 Sythis, Harvest's Hand #Draw
+1 Talon Gates of Madara #Lands
+1 Temple Garden #Lands
+1 Thraben Charm #Removal #Finisher
+1 Three Visits #Ramp
+1 Timely Ward #Synergy
+1 True Conviction #Finisher
+1 Twinblade Blessing #Finisher
+1 Utopia Sprawl #Synergy
+1 Vigorbloom Charm #Protection #Draw
+1 Wild Growth #Synergy
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Bastion #Lands
+1 Wooded Foothills #Lands #UtilityLand
+1 Wrath of God #Wipe
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Sungrass Prairie #BudgetSwap #Lands
+1 Eidolon of Blossoms #BudgetSwap #Draw
+1 Kenrith's Transformation #BudgetSwap #Draw
+1 Teferi's Protection #MetaTech #Protection
+1 Unquestioned Authority #MetaTech #Protection #Draw
+1 Grand Abolisher #MetaTech #HateTech
+1 Holy Mantle #MetaTech #Protection
+
+CONSIDERING:
+1 Cavern of Souls #VerifiedAlt #Lands
+1 Sterling Grove #RunnerUp #Tutor
+1 Bear Umbra #RunnerUp #Synergy
+1 Argothian Enchantress #RunnerUp #Draw
+1 Hall of Heliod's Generosity #RunnerUp #Lands
+1 Enlightened Tutor #RunnerUp #Tutor
+1 Mesa Enchantress #RunnerUp #Draw
+1 Verduran Enchantress #RunnerUp #Draw
+1 Serra's Sanctum #RunnerUp #Lands
+1 Dueling Grounds #RunnerUp #Synergy
+1 Replenish #RunnerUp #Recursion
+1 Unflinching Courage #RunnerUp #Synergy
+1 Mantle of the Ancients #RunnerUp #Recursion
+1 Song of the Dryads #RunnerUp #Synergy
+1 Strength of the Harvest // Haven of the Harvest #RunnerUp #MDFC #Ramp
+1 Winds of Rath #RunnerUp #Wipe
+1 Arcane Signet #FromPrevious #Ramp
+1 Boar Umbra #FromPrevious #Synergy
+1 Danitha Capashen, Paragon #FromPrevious #Ramp
+1 Danitha, New Benalia's Light #FromPrevious #Recursion
+1 Divine Reckoning #FromPrevious #Recursion

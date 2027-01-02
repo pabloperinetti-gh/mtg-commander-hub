@@ -1,0 +1,127 @@
+1 Tadeas, Juniper Ascendant #Commander
+1 Akroma's Will #Protection #Finisher
+1 Arachnogenesis #Protection
+1 Arasta of the Endless Web #Synergy
+1 Arboreal Grazer #Ramp
+1 Assault Formation #Synergy
+1 Assemble the Players #Synergy
+1 Avacyn's Pilgrim #Ramp
+1 Baldin, Century Herdmaster #Finisher
+1 Beast Within #Removal
+1 Beastmaster Ascension #Finisher
+1 Bedrock Tortoise #Synergy
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Bountiful Promenade #Lands
+1 Branchloft Pathway // Boulderloft Pathway #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Brushland #Lands
+1 Bugenhagen, Wise Elder #Ramp #Draw
+1 Canopy Vista #Lands
+1 Captain America's Shield #Synergy
+1 Chivalric Alliance #Draw
+1 City of Brass #Lands
+1 Clever Concealment #Protection
+1 Collective Resistance #Protection #Removal
+1 Command Tower #Lands
+1 Delney, Streetwise Lookout #Synergy
+1 Dragon Sniper #Synergy
+1 Dusk // Dawn #Wipe #Recursion
+1 Earthshape #Protection
+1 Edgewall Innkeeper #Draw
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Endurance #Synergy
+1 Enduring Innocence #Draw
+1 Fecund Greenshell #Draw #Finisher
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Folk Hero #Draw
+7 Forest #Lands
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Horizon Canopy #Lands #UtilityLand
+1 Horizon Explorer #Synergy
+1 Huatli, the Sun's Heart #Synergy
+1 Hushwood Verge #Lands
+1 Jaspera Sentinel #Ramp
+1 Kutzil, Malamet Exemplar #Draw #HateTech
+1 Legolas Greenleaf #Draw
+1 Llanowar Elves #Ramp
+1 Minas Tirith #Lands #UtilityLand
+1 Misty Rainforest #Lands #UtilityLand
+1 Odric, Lunarch Marshal #Finisher
+1 Ohran Frostfang #Draw
+1 Overgrown Farmland #Lands
+1 Path to Exile #Removal
+4 Plains #Lands
+1 Poison Dart Frog #Ramp
+1 Radioactive Spider #Synergy
+1 Rasaad yn Bashir #Synergy
+1 Razorverge Thicket #Lands
+1 Reflecting Pool #Lands
+1 Restoration Magic #Protection
+1 Return to Nature #Removal
+1 Selfless Spirit #Protection
+1 Sidar Kondo of Jamuraa #Synergy
+1 Six #Synergy
+1 Slaughter the Strong #Synergy
+1 Smile at Death #Recursion
+1 Sol Ring #Ramp
+1 Sporeweb Weaver #Synergy
+1 Stonecoil Serpent #Protection
+1 Sungrass Prairie #Lands
+1 Sunpetal Grove #Lands
+1 Swords to Plowshares #Removal
+1 Sylvan Library #Synergy
+1 Tapestry Warden #Synergy
+1 Temple Garden #Lands
+1 The Battle of Bywater #Wipe
+1 Thraben Charm #Removal #Finisher
+1 Toski, Bearer of Secrets #Draw
+1 Tower Defense #Synergy
+1 Veil of Summer #Protection #Draw
+1 Verdant Catacombs #Lands #UtilityLand
+1 Vigorbloom Charm #Protection #Draw
+1 Webstrike Elite #Synergy
+1 Welcoming Vampire #Draw
+1 Windswept Heath #Lands #UtilityLand
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Wooded Bastion #Lands
+1 Wooded Foothills #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Savannah #UpgradeTarget #Lands
+1 Esper Sentinel #UpgradeTarget #Draw
+1 Mana Confluence #UpgradeTarget #Lands
+1 Finale of Devastation #UpgradeTarget #Finisher
+1 Craterhoof Behemoth #UpgradeTarget #Finisher
+1 Nature's Will #UpgradeTarget #Synergy
+1 Sphere Grid #UpgradeTarget #Synergy
+1 Teferi's Protection #MetaTech #Protection
+1 Chainweb Aracnir #MetaTech #Recursion #Finisher
+1 Drannith Magistrate #MetaTech #HateTech
+1 Grand Abolisher #MetaTech #HateTech
+
+CONSIDERING:
+1 Gleaming Splendor #VerifiedAlt #Ramp #Draw
+1 Norn's Decree #VerifiedAlt #Synergy
+1 Gideon's Triumph #VerifiedAlt #Synergy
+1 Final Showdown #VerifiedAlt #Wipe #Protection
+1 Deadly Recluse #RunnerUp #Synergy
+1 Tower Winder #RunnerUp #Synergy
+1 Reliquary Tower #RunnerUp #Lands
+1 Arcane Signet #RunnerUp #Ramp
+1 Ezuri's Archers #RunnerUp #Synergy
+1 Twin-Silk Spider #RunnerUp #Synergy
+1 Twitching Doll #RunnerUp #Ramp
+1 Nature's Lore #RunnerUp #Ramp
+1 Eladamri's Call #RunnerUp #Tutor
+1 Meekstone #RunnerUp #Synergy
+1 Clifftop Lookout #RunnerUp #Synergy
+1 Spidersilk Armor #RunnerUp #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Belligerent Brontodon #FromPrevious #Synergy
+1 Bower Passage #FromPrevious #Synergy
+1 Canopy Vista #FromPrevious #Lands
+1 Cultivate #FromPrevious #Ramp

@@ -1,0 +1,94 @@
+1 Sythis, Harvest's Hand
+1 Wild Growth
+1 Utopia Sprawl
+1 Abundant Growth
+1 Exploration
+1 Fertile Ground
+1 Shimmerwilds Growth
+1 Sanctum Weaver
+1 Jukai Naturalist
+1 Enduring Vitality
+1 Gleaming Splendor
+1 Sol Ring
+1 Birds of Paradise
+1 Enchantress's Presence
+1 Setessan Champion
+1 Eidolon of Blossoms
+1 Mesa Enchantress
+1 Satyr Enchanter
+1 Verduran Enchantress
+1 Sylvan Library
+1 Esper Sentinel
+1 Enduring Innocence
+1 Whip Silk
+1 Flickering Ward
+1 Hallowed Haunting
+1 Archon of Sun's Grace
+1 Sigil of the Empty Throne
+1 Elspeth, Storm Slayer
+1 Destiny Spinner
+1 Calix, Guided by Fate
+1 Ellivere of the Wild Court
+1 All That Glitters
+1 Beastmaster Ascension
+1 Concordant Crossroads
+1 Akroma's Will
+1 Craterhoof Behemoth
+1 Finale of Devastation
+1 Nature's Rhythm
+1 Yuna, Hope of Spira
+1 Brightglass Gearhulk
+1 Idyllic Tutor
+1 Heroic Intervention
+1 Clever Concealment
+1 Dawn's Truce
+1 Flawless Maneuver
+1 Vigorbloom Charm
+1 Collective Resistance
+1 Restoration Magic
+1 Veil of Summer
+1 Sigarda, Font of Blessings
+1 Selfless Spirit
+1 Swords to Plowshares
+1 Path to Exile
+1 Beast Within
+1 Thraben Charm
+1 Heritage Reclamation
+1 Endurance
+1 Seam Rip
+1 Darksteel Mutation
+1 Kenrith's Transformation
+1 Seal of Primordium
+1 Winds of Rath
+1 The Battle of Bywater
+1 Savannah
+1 Temple Garden
+1 Bountiful Promenade
+1 Brushland
+1 Horizon Canopy
+1 Razorverge Thicket
+1 Sunpetal Grove
+1 Overgrown Farmland
+1 Wooded Bastion
+1 Hushwood Verge
+1 Canopy Vista
+1 Branchloft Pathway // Boulderloft Pathway
+1 Command Tower
+1 City of Brass
+1 Mana Confluence
+1 Reflecting Pool
+1 Windswept Heath
+1 Misty Rainforest
+1 Verdant Catacombs
+1 Wooded Foothills
+1 Flooded Strand
+1 Yavimaya, Cradle of Growth
+1 Boseiju, Who Endures
+1 Eiganjo, Seat of the Empire
+1 Minas Tirith
+1 Witch Enchanter // Witch-Blessed Meadow
+1 Bridgeworks Battle // Tanglespan Bridgeworks
+1 Hall of Heliod's Generosity
+1 Nykthos, Shrine to Nyx
+5 Forest
+3 Plains

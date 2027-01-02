@@ -1,0 +1,131 @@
+1 Teysa Karlov #Commander
+1 Agadeem's Awakening // Agadeem, the Undercrypt #MDFC #Ramp
+1 Ainok Strike Leader #Protection
+1 Anguished Unmaking #Removal
+1 Arcane Signet #Ramp
+1 Arid Mesa #Lands #UtilityLand
+1 Ashnod's Altar #Ramp
+1 Bartolomé del Presidio #Synergy
+1 Bastion of Remembrance #Finisher
+1 Bitterblossom #Synergy
+1 Black Market Connections #Ramp #Draw
+1 Bleachbone Verge #Lands
+1 Blood Artist #Synergy
+1 Bloodline Recollector // Ancestral Craving #Synergy
+1 Boggart Trawler // Boggart Bog #MDFC #Ramp
+1 Braids, Arisen Nightmare #Draw
+1 Brightclimb Pathway // Grimclimb Pathway #Lands
+1 Carrion Feeder #Synergy
+1 Cathar Commando #Removal
+1 Caves of Koilos #Lands
+1 Clever Concealment #Protection
+1 Command Tower #Lands
+1 Concealed Courtyard #Lands
+1 Cruel Celebrant #Finisher
+1 Dalkovan Encampment #Lands
+1 Dark Ritual #Ramp
+1 Dawn's Truce #Protection
+1 Deadly Dispute #Ramp #Draw
+1 Deadly Rollick #Removal
+1 Despark #Removal
+1 Diabolic Intent #Tutor
+1 Dictate of Erebos #Synergy
+1 Doomed Traveler #Synergy
+1 Eiganjo, Seat of the Empire #Lands #UtilityLand
+1 Elas il-Kor, Sadistic Pilgrim #Finisher
+1 Elenda, the Dusk Rose #Synergy
+1 Esper Sentinel #Draw
+1 Fell the Profane // Fell Mire #MDFC #Removal
+1 Fetid Heath #Lands
+1 Flawless Maneuver #Protection
+1 Flooded Strand #Lands #UtilityLand
+1 Galadriel's Dismissal #Synergy
+1 Godless Shrine #Lands
+1 Grim Haruspex #Draw
+1 Hallowed Spiritkeeper #Synergy
+1 Hela's Arcanum #Synergy
+1 High Market #Lands
+1 Hunted Witness #Synergy
+1 Isolated Chapel #Lands
+1 Kozilek's Command #Removal #Ramp
+1 Loran of the Third Path #Draw
+1 Lotho, Corrupt Shirriff #Ramp
+1 Malakir Rebirth // Malakir Mire #MDFC #Ramp
+1 Mana Confluence #Lands
+1 Marionette Apprentice #Finisher
+1 Marsh Flats #Lands #UtilityLand
+1 Midnight Reaper #Draw
+1 Ophiomancer #Synergy
+1 Orzhov Signet #Ramp
+1 Path to Exile #Removal
+1 Pawn of Ulamog #Ramp
+1 Phyrexian Tower #Lands
+1 Pitiless Plunderer #Ramp
+4 Plains #Lands
+1 Polluted Delta #Lands #UtilityLand
+1 Priest of Forgotten Gods #Ramp #Draw
+1 Reanimate #Synergy
+1 Scrubland #Lands
+1 Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel #Draw
+1 Shattered Sanctum #Lands
+1 Silent Clearing #Lands #UtilityLand
+1 Skullclamp #Draw
+1 Sol Ring #Ramp
+5 Swamp #Lands
+1 Swords to Plowshares #Removal
+1 Syr Vondam, Sunstar Exemplar #Synergy
+1 Tainted Field #Lands
+1 Takenuma, Abandoned Mire #Lands #UtilityLand
+1 Talisman of Hierarchy #Ramp
+1 Teysa, Orzhov Scion #Removal
+1 The Meathook Massacre #Finisher
+1 The Needs of the Many #Protection
+1 Thraben Charm #Removal #Finisher
+1 Umbral Collar Zealot #Synergy
+1 Urborg, Tomb of Yawgmoth #Lands
+1 Vault of Champions #Lands
+1 Village Rites #Draw
+1 Viscera Seer #Synergy
+1 Voice of Victory #HateTech
+1 Warren Soultrader #Ramp
+1 Witch Enchanter // Witch-Blessed Meadow #MDFC #Removal
+1 Yawgmoth, Thran Physician #Protection #Draw
+1 Zulaport Cutthroat #Finisher
+
+SIDEBOARD:
+1 Gravecrawler #BudgetSwap #Recursion
+1 Desolate Mire #BudgetSwap #Lands
+1 Castle Ardenvale #BudgetSwap #Lands
+1 Greedy Freebooter #BudgetSwap #Ramp
+1 Skirsdag High Priest #BudgetSwap #Synergy
+1 Folk Hero #BudgetSwap #Draw
+1 Priest of the Blessed Graf #BudgetSwap #Synergy
+1 Disciple of Perdition #BudgetSwap #Draw
+1 Drivnod, Carnage Dominus #MetaTech #Synergy
+1 Bojuka Bog #MetaTech #Lands #UtilityLand
+1 Teferi's Protection #MetaTech #Protection
+1 Woe Strider #MetaTech #Recursion
+
+CONSIDERING:
+1 Erode #VerifiedAlt #Removal
+1 Dismantling Wave #VerifiedAlt #Wipe
+1 Damn #VerifiedAlt #Removal
+1 Fake Your Own Death #VerifiedAlt #Ramp
+1 Phyrexian Altar #RunnerUp #Ramp
+1 Grave Pact #RunnerUp #Synergy
+1 Reassembling Skeleton #RunnerUp #Recursion
+1 Smothering Tithe #RunnerUp #Ramp
+1 Liliana, Dreadhorde General #RunnerUp #Draw
+1 Luminous Broodmoth #RunnerUp #Synergy
+1 Demonic Tutor #RunnerUp #Tutor
+1 Athreos, God of Passage #RunnerUp #Synergy
+1 Toxic Deluge #RunnerUp #Synergy
+1 Funeral Room // Awakening Hall #RunnerUp #Recursion #Finisher
+1 Vampiric Tutor #RunnerUp #Tutor
+1 Bolas's Citadel #RunnerUp #Finisher
+1 Bojuka Bog #FromPrevious #Lands #UtilityLand
+1 Cabal Coffers #FromPrevious #Lands
+1 Corrupted Conviction #FromPrevious #Draw
+1 Daxos, Blessed by the Sun #FromPrevious #Synergy
+1 Fellwar Stone #FromPrevious #Ramp
+1 Ghostly Prison #FromPrevious #Synergy

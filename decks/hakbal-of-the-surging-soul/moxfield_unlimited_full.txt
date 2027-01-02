@@ -1,0 +1,127 @@
+1 Hakbal of the Surging Soul #Commander
+1 An Offer You Can't Refuse #Protection
+1 Arcane Denial #Protection #Draw
+1 Attuma, Atlantean Warlord #Draw
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Beast Within #Removal
+1 Benthic Biomancer #Draw
+1 Birds of Paradise #Ramp
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Botanical Sanctum #Lands
+1 Branching Evolution #Synergy
+1 Breeding Pool #Lands
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+1 Cavern of Souls #Lands
+1 Cenote Scout #Synergy
+1 Cold-Eyed Selkie #Synergy
+1 Command Tower #Lands
+1 Counterspell #Protection
+1 Daughter of the Deep #Synergy
+1 Deeproot Elite #Synergy
+1 Deeproot Pilgrimage #Synergy
+1 Delighted Halfling #Ramp
+1 Dreamroot Cascade #Lands
+1 Eclipsed Realms #Lands
+1 Emperor Mihail II #Synergy
+1 Endurance #Synergy
+1 Exploration #Synergy
+1 Farseek #Ramp
+1 Flare of Denial #Protection
+1 Flooded Grove #Lands
+1 Flooded Strand #Lands #UtilityLand
+4 Forest #Lands
+1 Hardened Scales #Synergy
+1 Harmonized Trio // Brainstorm #Draw
+1 Herald of Secret Streams #Synergy
+1 Heritage Reclamation #Removal #Draw
+1 Heroic Intervention #Protection
+1 Hinterland Harbor #Lands
+1 Inspiring Call #Protection #Draw
+6 Island #Lands
+1 Kiora's Follower #Synergy
+1 Kopala, Warden of Waves #Synergy
+1 Kumena, Tyrant of Orazca #Draw
+1 Lord of Atlantis #Synergy
+1 Master of the Pearl Trident #Synergy
+1 Merfolk Mistbinder #Synergy
+1 Merrow Reejerey #Synergy
+1 Mindspring Merfolk #Draw
+1 Misty Rainforest #Lands #UtilityLand
+1 Namor, Scourge of the Seas #Draw
+1 Nature's Lore #Ramp
+1 Nicanzil, Current Conductor #Ramp
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Ozolith, the Shattered Spire #Synergy
+1 Polluted Delta #Lands #UtilityLand
+1 Raise the Palisade #Wipe
+1 Rapid Hybridization #Removal
+1 Rejuvenating Springs #Lands
+1 Return of the Wildspeaker #Draw #Finisher
+1 Return to Nature #Removal
+1 Ripples of Potential #Protection
+1 Roaming Throne #Synergy
+1 Sage of Fables #Draw
+1 Scalding Tarn #Lands #UtilityLand
+1 Sea Gate Restoration // Sea Gate, Reborn #MDFC #Ramp
+1 Seafloor Oracle #Draw
+1 Secluded Courtyard #Lands
+1 Simic Ascendancy #Finisher
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Sol Ring #Ramp
+1 Sphere Grid #Synergy
+1 Stonybrook Banneret #Ramp
+1 Stubborn Denial #Protection
+1 Svyelun of Sea and Sky #Draw
+1 Swan Song #Protection
+1 Terrasymbiosis #Synergy
+1 Thieving Skydiver #Synergy
+1 Thrasios, Triton Hero #Draw
+1 Three Tree City #Lands #UtilityLand
+1 Three Visits #Ramp
+1 Tishana's Tidebinder #Synergy
+1 Topography Tracker #Synergy
+1 Triumph of the Hordes #Synergy
+1 Tropical Island #Lands
+1 Unclaimed Territory #Lands
+1 Vodalian Hexcatcher #Protection
+1 Waterlogged Grove #Lands #UtilityLand
+1 Wave Goodbye #Synergy
+1 Willowrush Verge #Lands
+1 Windswept Heath #Lands #UtilityLand
+1 Yavimaya Coast #Lands
+1 Yavimaya, Cradle of Growth #Lands
+
+SIDEBOARD:
+1 Agna Qel'a #BudgetSwap #Lands #UtilityLand
+1 Overflowing Basin #BudgetSwap #Lands
+1 Kishla Village #BudgetSwap #Lands
+1 Zegana, Utopian Speaker #BudgetSwap #Draw
+1 Surgespanner #BudgetSwap #Synergy
+1 Disruptor of Currents #BudgetSwap #Synergy
+1 Mist Dancer #MetaTech #Recursion
+1 Force of Negation #MetaTech #Protection
+
+CONSIDERING:
+1 Shapers of Nature #VerifiedAlt #Draw
+1 Nakia, Wakandan Operative #VerifiedAlt #Draw
+1 Mist Dancer #VerifiedAlt #Recursion
+1 Tributary Instructor #VerifiedAlt #Draw
+1 Zegana, Utopian Speaker #VerifiedAlt #Draw
+1 Merfolk Skydiver #VerifiedAlt #Synergy
+1 Merfolk Sovereign #RunnerUp #Synergy
+1 Deeproot Waters #RunnerUp #Synergy
+1 Singer of Swift Rivers #RunnerUp #Synergy
+1 Arcane Signet #RunnerUp #Ramp
+1 Kindred Discovery #RunnerUp #Draw
+1 Merrow Commerce #RunnerUp #Synergy
+1 Reliquary Tower #RunnerUp #Lands
+1 Tatyova, Benthic Druid #RunnerUp #Draw
+1 Deeproot Historian #RunnerUp #Synergy
+1 Realmwalker #RunnerUp #Synergy
+1 Alchemist's Refuge #FromPrevious #Lands
+1 Bident of Thassa #FromPrevious #Draw
+1 Burgeoning #FromPrevious #Ramp
+1 Doubling Season #FromPrevious #Synergy
+1 Evolution Sage #FromPrevious #Synergy
+1 Exotic Orchard #FromPrevious #Lands
+1 Fabled Passage #FromPrevious #Lands #UtilityLand

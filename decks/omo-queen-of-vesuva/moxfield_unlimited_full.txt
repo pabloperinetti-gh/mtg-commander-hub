@@ -1,0 +1,132 @@
+1 Omo, Queen of Vesuva #Commander
+1 Sol Ring #Ramp
+1 Birds of Paradise #Ramp
+1 Delighted Halfling #Ramp
+1 Llanowar Elves #Ramp
+1 Elvish Reclaimer #Ramp
+1 Magus of the Candelabra #Synergy
+1 Exploration #Synergy
+1 Lotus Cobra #Ramp
+1 Priest of Titania #Ramp
+1 Nature's Lore #Ramp
+1 Three Visits #Ramp
+1 Elvish Archdruid #Ramp
+1 Dryad of the Ilysian Grove #Synergy
+1 Spelunking #Ramp #Draw
+1 Sage of the Maze #Synergy
+1 Tireless Provisioner #Ramp
+1 Nissa, Resurgent Animist #Ramp
+1 Oracle of Mul Daya #Synergy
+1 Icetill Explorer #Synergy
+1 Mystic Remora #Draw
+1 Sylvan Library #Synergy
+1 Growth Spiral #Ramp #Draw
+1 Planar Genesis #Draw
+1 Uro, Titan of Nature's Wrath #Ramp #Draw
+1 Hakbal of the Surging Soul #Ramp #Draw
+1 Beast Whisperer #Draw
+1 Toski, Bearer of Secrets #Draw
+1 Tatyova, Benthic Druid #Draw
+1 Kindred Discovery #Draw
+1 Return of the Wildspeaker #Draw #Finisher
+1 Aesi, Tyrant of Gyre Strait #Draw
+1 Seshiro the Anointed #Draw #Finisher
+1 Finale of Revelation #Draw
+1 Hydroid Krasis #Synergy
+1 Galerider Sliver #Synergy
+1 Aven Courier #Synergy
+1 Full Moon's Rise #Synergy
+1 Springheart Nantuko #Synergy
+1 Scute Swarm #Synergy
+1 Maskwood Nexus #Synergy
+1 Timber Protector #Synergy
+1 Beorn the Fierce #Draw
+1 Avenger of Zendikar #Synergy
+1 Triumph of the Hordes #Synergy
+1 Overwhelming Stampede #Synergy
+1 Finale of Devastation #Finisher
+1 Craterhoof Behemoth #Finisher
+1 Swan Song #Protection
+1 An Offer You Can't Refuse #Protection
+1 Arcane Denial #Protection #Draw
+1 Evasive Action #Protection
+1 Mana Sculpt #Protection
+1 Heroic Intervention #Protection
+1 Ripples of Potential #Protection
+1 Pongify #Removal
+1 Beast Within #Removal
+1 Nature's Claim #Removal
+1 Heritage Reclamation #Removal #Draw
+1 Endurance #Synergy
+1 Whelming Wave #Wipe
+1 Evacuation #Wipe
+1 Cloudpost #Lands
+1 Urza's Tower #Lands
+1 Planar Nexus #Lands
+1 Talon Gates of Madara #Lands
+1 Baldur's Gate #Lands
+1 Tropical Island #Lands
+1 Breeding Pool #Lands
+1 Rejuvenating Springs #Lands
+1 Willowrush Verge #Lands
+1 Dreamroot Cascade #Lands
+1 Hinterland Harbor #Lands
+1 Yavimaya Coast #Lands
+1 Flooded Grove #Lands
+1 Waterlogged Grove #Lands #UtilityLand
+1 Botanical Sanctum #Lands
+1 Barkchannel Pathway // Tidechannel Pathway #Lands
+1 Command Tower #Lands
+1 Horizon of Progress #Lands #UtilityLand
+1 City of Brass #Lands
+1 Mana Confluence #Lands
+1 Exotic Orchard #Lands
+1 Misty Rainforest #Lands #UtilityLand
+1 Flooded Strand #Lands #UtilityLand
+1 Windswept Heath #Lands #UtilityLand
+1 Yavimaya, Cradle of Growth #Lands
+1 Boseiju, Who Endures #Lands #UtilityLand
+1 Otawara, Soaring City #Lands #UtilityLand
+1 Sink into Stupor // Soporific Springs #MDFC #Ramp
+1 Hydroelectric Specimen // Hydroelectric Laboratory #MDFC #Protection
+1 Bridgeworks Battle // Tanglespan Bridgeworks #MDFC #Ramp
+4 Island #Lands
+4 Forest #Lands
+
+SIDEBOARD:
+1 Sodden Verdure #BudgetSwap #Lands
+1 Kozilek's Command #BudgetSwap #Removal #Ramp
+1 Tato Farmer #BudgetSwap #Synergy
+1 Overflowing Basin #BudgetSwap #Lands
+1 Essence Flux #BudgetSwap #Removal
+1 Trailtracker Scout #BudgetSwap #Ramp #Recursion
+1 Vivien Reid #BudgetSwap #Removal #Draw
+1 Lazotep Quarry #MetaTech #Lands #UtilityLand
+1 Feline Sovereign #MetaTech #Protection
+1 Scavenger Grounds #MetaTech #Lands #UtilityLand
+1 Sunken Palace #MetaTech #Lands #UtilityLand
+
+CONSIDERING:
+1 Urza's Cave #VerifiedAlt #Lands #UtilityLand
+1 Glimmerpost #VerifiedAlt #Lands
+1 Basilisk Gate #VerifiedAlt #Lands
+1 Thespian's Stage #VerifiedAlt #Lands
+1 Urza's Mine #VerifiedAlt #Lands
+1 Urza's Power Plant #VerifiedAlt #Lands
+1 Vesuva #RunnerUp #Lands
+1 Maze's End #RunnerUp #Lands #UtilityLand
+1 Crop Rotation #RunnerUp #Ramp
+1 Sylvan Scrying #RunnerUp #Ramp
+1 Expedition Map #RunnerUp #Ramp
+1 Lord of the Unreal #RunnerUp #Synergy
+1 Dark Depths #RunnerUp #Lands
+1 Hour of Promise #RunnerUp #Ramp
+1 Maze of Ith #RunnerUp #Lands #UtilityLand
+1 Field of the Dead #RunnerUp #Lands
+1 Arcane Signet #FromPrevious #Ramp
+1 Azusa, Lost but Seeking #FromPrevious #Synergy
+1 Bala Ged Recovery // Bala Ged Sanctuary #FromPrevious #MDFC #Ramp
+1 Constant Mists #FromPrevious #Protection
+1 Counterspell #FromPrevious #Protection
+1 Crucible of Worlds #FromPrevious #Synergy
+1 Curse of the Swine #FromPrevious #Synergy
